@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/cache/
+data/auction_alpha.sqlite
+data/auction_alpha.sqlite-journal
+docs/data/demo.json
+.env
+.DS_Store

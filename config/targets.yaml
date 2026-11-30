@@ -1,0 +1,54 @@
+# Search universe. Keep it narrow enough that a scheduled run stays polite.
+# `tier: core` runs every cycle; `tier: rotating` runs on a schedule by index.
+defaults:
+  regions: [hu, sk, at, cz, de, nl, be, pl]
+  max_bid_eur: 3000
+  min_bid_eur: 0
+
+search_terms:
+  - {term: "siemens simatic", category: industrial_automation, tier: core, ebay: "Siemens SIMATIC S7"}
+  - {term: "siemens s7-1200", category: industrial_automation, tier: core, ebay: "Siemens S7-1200"}
+  - {term: "siemens s7-300", category: industrial_automation, tier: rotating, ebay: "Siemens S7-300"}
+  - {term: "plc", category: industrial_automation, tier: rotating, ebay: "PLC module"}
+  - {term: "servo drive", category: industrial_automation, tier: rotating, ebay: "servo drive"}
+  - {term: "festo", category: industrial_automation, tier: rotating, ebay: "Festo valve"}
+  - {term: "keyence", category: sensors, tier: core, ebay: "Keyence sensor"}
+  - {term: "sick sensor", category: sensors, tier: rotating, ebay: "SICK sensor"}
+  - {term: "fluke", category: measurement, tier: core, ebay: "Fluke multimeter"}
+  - {term: "mitutoyo", category: measurement, tier: core, ebay: "Mitutoyo Messschieber"}
+  - {term: "messschieber", category: measurement, tier: rotating, ebay: "Mitutoyo Messschieber"}
+  - {term: "sandvik", category: cnc_tooling, tier: core, ebay: "Sandvik Wendeschneidplatten"}
+  - {term: "wendeschneidplatten", category: cnc_tooling, tier: rotating, ebay: "Wendeschneidplatten"}
+  - {term: "knipex", category: hand_tools, tier: rotating, ebay: "Knipex Zange"}
+  - {term: "wera", category: hand_tools, tier: rotating, ebay: "Wera Schraubendreher"}
+  - {term: "festool", category: power_tools, tier: core, ebay: "Festool"}
+  - {term: "hilti", category: power_tools, tier: rotating, ebay: "Hilti"}
+  - {term: "makita", category: power_tools, tier: rotating, ebay: "Makita"}
+  - {term: "shimano ultegra", category: cycling, tier: rotating, ebay: "Shimano Ultegra"}
+  - {term: "sennheiser", category: audio, tier: rotating, ebay: "Sennheiser"}
+  - {term: "shure", category: audio, tier: rotating, ebay: "Shure microphone"}
+  - {term: "canon lens", category: photography, tier: rotating, ebay: "Canon EF lens"}
+  - {term: "xeon", category: enterprise_it, tier: rotating, ebay: "Intel Xeon"}
+  - {term: "server", category: enterprise_it, tier: rotating, ebay: "rack server"}
+  - {term: "geberit", category: plumbing, tier: rotating, ebay: "Geberit"}
+  - {term: "carbide inserts", category: cnc_tooling, tier: rotating, ebay: "carbide inserts"}
+
+# Categories crawled on the shared TBA surface (matched by title at runtime,
+# so stale category UUIDs cannot break the adapter).
+category_targets:
+  - {title: "Measuring instruments", within: "Tools"}
+  - {title: "Battery tools", within: "Tools"}
+  - {title: "Manual tools", within: "Tools"}
+  - {title: "Tools supplies", within: "Tools"}
+  - {title: "Power tools", within: "Tools"}
+  - {title: "Electricity installation material", within: "Installation material"}
+  - {title: "Machine parts, tools & accessories", within: "Metalworking"}
+  - {title: "Measureing & testing", within: "Metalworking"}
+  - {title: "Photo & video", within: "Electronics"}
+  - {title: "Memory & storage", within: "Electronics"}
+  - {title: "Servers", within: "Retail and office"}
+  - {title: "Computers & tablets", within: "Electronics"}
+  - {title: "Audio Equipment", within: "Events"}
+  - {title: "Musical instruments", within: "Retail and office"}
+  - {title: "Batches", within: "Bulk trade"}
+  - {title: "Warehouse inventory", within: "Transport and logistics"}

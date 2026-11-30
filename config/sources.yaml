@@ -1,0 +1,41 @@
+# Auction platforms on the shared TBA/Titan surface.
+# They expose server-rendered Next.js pages containing __NEXT_DATA__, which is
+# read directly. No login, no API key. Keep the request rate low: this is a
+# personal research tool, not a load test.
+sources:
+  troostwijk:
+    label: Troostwijk Auctions
+    base_url: https://www.troostwijkauctions.com
+    locale: en
+    enabled: true
+    priority: 1
+    requests_per_minute: 20
+  surplex:
+    label: Surplex
+    base_url: https://www.surplex.com
+    locale: en
+    enabled: true
+    priority: 2
+    requests_per_minute: 20
+  vavato:
+    label: Vavato
+    base_url: https://www.vavato.com
+    locale: en
+    enabled: true
+    priority: 3
+    requests_per_minute: 20
+
+markets:
+  ebay_de:
+    label: eBay Germany (active listings)
+    base_url: https://www.ebay.de
+    enabled: true
+    # Sold listings require a signed-in session (verified: 302 -> signin).
+    # Active asks are collected instead and tagged ACTIVE_ASK.
+    sold_requires_login: true
+  manual:
+    label: Manual comparable sales / dealer quotes
+    enabled: true
+    files:
+      comps: data/seed/comps.csv
+      quotes: data/seed/quotes.csv

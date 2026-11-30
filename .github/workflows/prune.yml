@@ -1,0 +1,36 @@
+name: prune
+
+# Keep the append-only history small enough to live in git. Snapshots are
+# deduplicated by (lot_id, raw_hash), so this only removes old months.
+on:
+  schedule:
+    - cron: "23 4 1 * *"        # monthly
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  prune:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Drop snapshot/observation files older than 6 months
+        run: |
+          cutoff=$(date -u -d '6 months ago' +%Y-%m)
+          for f in data/snapshots/lots-*.jsonl data/observations/obs-*.jsonl; do
+            [ -e "$f" ] || continue
+            month=$(basename "$f" | grep -oE '[0-9]{4}-[0-9]{2}')
+            if [[ "$month" < "$cutoff" ]]; then
+              echo "removing $f"
+              git rm -q "$f"
+            fi
+          done
+          if git diff --cached --quiet; then
+            echo "nothing to prune"
+          else
+            git config user.name "auction-alpha-bot"
+            git config user.email "actions@users.noreply.github.com"
+            git commit -m "prune history before $cutoff [skip ci]"
+            git push
+          fi

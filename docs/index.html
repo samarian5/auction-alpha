@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auction Alpha — undervalued lots, priced with evidence</title>
+<meta name="description" content="Auction arbitrage engine: identifies products in liquidation lots, values them from market evidence, and computes a conservative maximum bid.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230b0d0c'/><text y='72' x='50' font-size='62' text-anchor='middle' fill='%23c8f560'>A</text></svg>">
+</head>
+<body>
+<div id="demo-banner" class="banner hidden">
+  <strong>DEMO DATA</strong> — these lots and comparables are synthetic, generated to exercise the engine. Run a live scan to replace them.
+</div>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="mark">A</span>
+    <span class="wordmark">AUCTION<span>ALPHA</span></span>
+    <span class="tag">evidence-based bid ceilings</span>
+  </div>
+  <div class="topmeta">
+    <div class="meta-item"><span class="k">last scan</span><span id="generated" class="v">—</span></div>
+    <div class="meta-item"><span class="k">model</span><span id="model" class="v">—</span></div>
+    <div class="meta-item"><span class="k">policy</span><span id="policy" class="v">—</span></div>
+  </div>
+</header>
+
+<main>
+  <section class="kpis" id="kpis"></section>
+
+  <section class="insight" id="insight"></section>
+
+  <section class="workspace">
+    <aside class="filters">
+      <div class="filter-head">
+        <h2>Filter</h2>
+        <button id="reset" class="ghost">reset</button>
+      </div>
+      <label class="field">
+        <span>Search</span>
+        <input id="q" type="search" placeholder="title, MPN, brand…" autocomplete="off">
+      </label>
+      <div class="field">
+        <span>Status</span>
+        <div id="status-chips" class="chips"></div>
+      </div>
+      <label class="field">
+        <span>Country</span>
+        <select id="country"><option value="">all</option></select>
+      </label>
+      <label class="field">
+        <span>Source</span>
+        <select id="source"><option value="">all</option></select>
+      </label>
+      <label class="field">
+        <span>Minimum score <b id="score-val">0</b></span>
+        <input id="score" type="range" min="0" max="100" value="0" step="5">
+      </label>
+      <div class="field">
+        <span>Sort</span>
+        <select id="sort">
+          <option value="score">score</option>
+          <option value="profit">expected profit</option>
+          <option value="roi">ROI</option>
+          <option value="headroom">headroom vs ceiling</option>
+          <option value="closing">closing soonest</option>
+          <option value="confidence">valuation confidence</option>
+        </select>
+      </div>
+      <div class="legend">
+        <h3>Evidence tiers</h3>
+        <ol>
+          <li><b>1</b> buyer / dealer quote</li>
+          <li><b>2</b> confirmed sale</li>
+          <li><b>3</b> auction hammer</li>
+          <li><b>4</b> active asking</li>
+          <li><b>5</b> retail offer</li>
+          <li><b>6</b> salvage</li>
+          <li><b>7</b> estimate only</li>
+        </ol>
+      </div>
+    </aside>
+
+    <div class="table-wrap">
+      <div class="table-head">
+        <div id="result-count" class="result-count">—</div>
+        <div class="table-actions">
+          <button id="export" class="ghost">export CSV</button>
+        </div>
+      </div>
+      <div class="table-scroll">
+        <table id="table">
+          <thead>
+            <tr>
+              <th class="c-score">score</th>
+              <th class="c-lot">lot</th>
+              <th class="c-num">closes</th>
+              <th class="c-num">current</th>
+              <th class="c-num">ceiling</th>
+              <th class="c-num">profit</th>
+              <th class="c-num">ROI</th>
+              <th class="c-conf">confidence</th>
+              <th class="c-status">status</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+        <div id="empty" class="empty hidden">
+          <h3>No lots match</h3>
+          <p>Relax a filter, or run a scan to bring in fresh lots.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="method">
+    <div>
+      <h3>How a ceiling is computed</h3>
+      <p>Landed cost = hammer + premium + non-recoverable VAT + freight + handling + payment fees. Net proceeds use a conservative P25/P50 resale price, sell-through for 90 days, selling fees, outbound shipping, salvage on unsold units and a risk reserve. The ceiling is the largest hammer bid that still clears the target ROI and minimum profit, rounded <em>down</em> to a legal increment and cut by a safety buffer.</p>
+    </div>
+    <div>
+      <h3>What “ACTIONABLE” means</h3>
+      <p>Only lots with a confirmed sale or a verified buyer quote, at least five comparables, a defensible identity, feasible collection, positive profit and no failed gate. Everything else is transparently <b>VALUED</b>, <b>WATCHING</b> or <b>NEEDS REVIEW</b>. A low current bid is never sufficient on its own.</p>
+    </div>
+    <div>
+      <h3>Data honesty</h3>
+      <p>eBay sold listings are login-gated, so active asking prices are tagged <b>ACTIVE_ASK</b> and discounted, never presented as sales. Auction sources are read from robots-allowed category pages. Every valuation stores its evidence IDs and the config version that produced it.</p>
+    </div>
+  </section>
+</main>
+
+<div id="drawer" class="drawer" aria-hidden="true">
+  <div class="drawer-scrim" data-close></div>
+  <aside class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="d-title">
+    <button class="drawer-close" data-close aria-label="Close">×</button>
+    <div id="drawer-body"></div>
+  </aside>
+</div>
+
+<footer>
+  <span>Auction Alpha 0.1.0</span>
+  <span>Human-in-the-loop. Verify condition, terms and tax before bidding.</span>
+  <span id="footer-stamp"></span>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

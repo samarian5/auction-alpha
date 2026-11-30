@@ -1,0 +1,73 @@
+# Auction Alpha — financial and risk assumptions.
+# Every value here is an explicit assumption, not a verified marketplace rate.
+# Verify against your own seller account, auction terms and tax advice.
+currency: EUR
+fx:
+  EUR_HUF: 395.0
+
+policy:
+  target_roi: 0.50                 # required return on landed cost
+  min_profit_eur: 75               # absolute profit floor per lot
+  min_score: 55                    # ranking cut-off for the watchlist
+  max_bid_buffer_pct: 0.05         # extra safety margin below the theoretical ceiling
+  require_confirmed_evidence_for_actionable: true
+  min_comps: 5                     # confirmed sales before "high confidence"
+  min_sellers: 3
+  max_lot_capital_eur: 2500
+  min_valuation_confidence: 0.45
+  unknown_value_policy: zero       # unidentified contents are valued at zero, never guessed
+
+fees:
+  ebay_de:
+    final_value_pct: 0.11          # assumption: most categories
+    fixed_cents: 0
+  payment_pct: 0.019
+  packaging_per_unit_cents: 120
+
+shipping:
+  domestic_cents: 690
+  eu_cents: 1450
+  per_kg_cents: 110
+  default_unit_weight_kg: 1.5
+
+logistics:
+  inbound_base_cents: 2500         # per-lot collection/handling allowance
+  inbound_per_kg_cents: 85
+  handling_per_unit_cents: 200     # labour: receiving, photos, listing
+  risk_reserve_pct_of_proceeds: 0.05
+  max_unit_weight_kg: 25.0
+
+premium:
+  default_pct: 0.18                # auction buyer's premium when terms are unknown
+  vat_pct: 0.0                     # NON-RECOVERABLE purchase VAT only; 0 for a VAT-registered reseller
+
+scoring:
+  weights:
+    roi: 0.25
+    profit: 0.20
+    velocity: 0.20
+    valuation_confidence: 0.15
+    identification_confidence: 0.10
+    logistics: 0.10
+  roi_full_marks: 1.5
+  profit_full_marks_eur: 1000
+  logistics_full_marks_kg: 2.0
+
+liquidity:
+  default_sell_through_90d: 0.45
+  max_sell_through: 0.95
+  min_sell_through: 0.05
+  seller_share: 0.35               # your expected share of observed market sales
+
+regions:
+  home: [hu, sk, at, cz, de]
+  extended: [nl, be, pl, it, fr, ro, si, hr]
+
+# Bid increments used to round a ceiling DOWN to a legal bid (EUR thresholds).
+increments:
+  - [0, 1000, 500]
+  - [1000, 5000, 1000]
+  - [5000, 20000, 2500]
+  - [20000, 100000, 5000]
+  - [100000, 500000, 10000]
+  - [500000, null, 25000]

@@ -1,0 +1,36 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Unit tests
+        run: python -m pytest -q
+      - name: Demo smoke test (synthetic data only)
+        run: python -m auction_alpha.cli demo
+      - name: Validate dashboard payload
+        run: |
+          python - <<'PY'
+          import json
+          d = json.load(open("docs/data/opportunities.json"))
+          assert d["meta"]["mode"] == "demo"
+          assert d["stats"]["lots"] >= 4
+          for r in d["opportunities"]:
+              assert "max_bid" in r and "gates" in r and "views" in r
+          print("payload ok:", d["stats"])
+          PY
