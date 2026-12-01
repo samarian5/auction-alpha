@@ -62,6 +62,8 @@ def _opp_row(opp: Opportunity, observations: list[Observation], now: datetime) -
         "source": opp.lot.source,
         "country": opp.lot.country,
         "city": opp.lot.city,
+        "auction": opp.lot.auction_name,
+        "auction_id": opp.lot.auction_id,
         "closing_at": opp.lot.closing_at,
         "hours_left": _hours_left(opp.lot.closing_at, now),
         "current_bid": round((opp.lot.current_bid_cents or 0) / 100, 2),
@@ -111,6 +113,7 @@ def build_payload(cfg: Config, opportunities: list[Opportunity], observations: l
     sources: dict[str, int] = {}
     for r in rows:
         sources[r["source"]] = sources.get(r["source"], 0) + 1
+    auctions = {o.lot.auction_id or o.lot.auction_name for o in opportunities if o.lot.auction_id or o.lot.auction_name}
     confidences = [r["confidence"] for r in rows if r["confidence"]]
     return {
         "meta": {
@@ -138,6 +141,7 @@ def build_payload(cfg: Config, opportunities: list[Opportunity], observations: l
             "median_confidence": round(statistics.median(confidences), 3) if confidences else 0.0,
             "status_counts": status_counts,
             "sources": sources,
+            "auctions": len(auctions),
         },
         "opportunities": rows,
     }

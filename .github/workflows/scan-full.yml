@@ -10,7 +10,7 @@ on:
     inputs:
       max_auctions:
         description: "Max auctions per host"
-        default: "500"
+        default: "300"
       auction_pages:
         description: "Lot pages per auction"
         default: "2"
@@ -25,7 +25,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
         with:
@@ -46,7 +46,7 @@ jobs:
         run: |
           python -m auction_alpha.cli run \
             --all --all-regions \
-            --max-auctions "${{ github.event.inputs.max_auctions || '500' }}" \
+            --max-auctions "${{ github.event.inputs.max_auctions || '300' }}" \
             --auction-pages "${{ github.event.inputs.auction_pages || '2' }}" \
             --max-lots 20000 \
             --details 120 \

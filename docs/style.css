@@ -133,6 +133,7 @@ tbody td{padding:10px;vertical-align:middle}
   color:var(--muted);width:30px;height:30px;border-radius:50%;font-size:19px;line-height:1;z-index:2}
 .d-head h2{font-size:19px;line-height:1.3;margin:6px 0 8px;max-width:640px}
 .d-meta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.d-sub{font-size:12px;color:var(--muted);margin:-2px 0 10px;letter-spacing:.02em}
 .d-meta a{color:var(--lime);text-decoration:none;font-size:12px}
 .d-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:7px;padding:12px 14px}

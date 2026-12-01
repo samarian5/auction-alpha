@@ -89,7 +89,7 @@
 
   function renderKPIs(s) {
     const kpis = [
-      { label: "lots evaluated", value: s.lots, sub: `${s.shown ?? s.lots} shown · ${Object.entries(s.sources || {}).map(([k, v]) => `${k} ${v}`).join(" · ")}`, hot: false },
+      { label: "lots evaluated", value: s.lots, sub: `${s.auctions ? `${s.auctions} auctions · ` : ""}${s.shown ?? s.lots} shown · ${Object.entries(s.sources || {}).map(([k, v]) => `${k} ${v}`).join(" · ")}`, hot: false },
       { label: "actionable", value: s.actionable, sub: "all hard gates passed", hot: s.actionable > 0 },
       { label: "expected profit", value: money(s.expected_profit), sub: "if won at current bids", hot: false },
       { label: "capital at ceilings", value: money(s.capital_at_ceilings), sub: "sum of max bids", hot: false },
@@ -259,6 +259,7 @@
           <span class="badge">${esc((r.country || "").toUpperCase())}</span>
         </div>
         <h2 id="d-title">${esc(r.title)}</h2>
+        ${r.auction ? `<div class="d-sub">${esc(r.auction)}</div>` : ""}
         <div class="d-meta">
           ${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">open lot ↗</a>` : ""}
           <span class="closes ${r.hours_left < 12 ? "urgent" : ""}">closes in ${relTime(r.hours_left)}</span>

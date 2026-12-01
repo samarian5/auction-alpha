@@ -293,8 +293,10 @@ class TbaAdapter:
             condition_raw=str(merged.get("condition") or ""),
             sale_term=str(merged.get("saleTerm") or ""),
             images=images,
-            auction_name=auction.get("name") or "",
-            auction_id=str(merged.get("auctionId") or auction.get("id") or ""),
+            auction_name=(auction.get("name") or merged.get("auctionName") or row.get("_auction_name") or ""),
+            auction_id=str(
+                merged.get("auctionId") or auction.get("id") or row.get("_auction_slug") or ""
+            ),
             pickup_by_appointment=any(
                 d.get("isByAppointment") for d in (detail.get("collectionDays") or {}).get("days", [])
             ),
