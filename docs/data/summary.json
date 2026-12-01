@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-01T09:06:43+00:00",
+  "generated_at": "2026-12-01T10:04:17+00:00",
   "model_version": "0.1.0",
   "currency": "EUR",
   "horizon_days": 90,
@@ -11,28 +11,28 @@
   "evidence_policy": "ACTIONABLE requires confirmed sale or verified buyer quote"
  },
  "stats": {
-  "lots": 12191,
+  "lots": 15139,
   "shown": 400,
   "actionable": 0,
-  "review": 13,
+  "review": 0,
   "watching": 0,
   "valued": 1,
-  "discovery": 377,
-  "rejected": 9,
+  "discovery": 389,
+  "rejected": 10,
   "capital_at_ceilings": 0,
   "expected_profit": 0,
   "median_confidence": 0.1,
   "status_counts": {
-   "REJECTED": 9,
+   "REJECTED": 10,
    "VALUED": 1,
-   "DISCOVERY": 377,
-   "NEEDS_REVIEW": 13
+   "DISCOVERY": 389
   },
   "sources": {
-   "troostwijk": 225,
-   "vavato": 77,
-   "surplex": 98
-  }
+   "troostwijk": 244,
+   "vavato": 60,
+   "surplex": 96
+  },
+  "auctions": 374
  },
  "top": [
   {
@@ -126,14 +126,14 @@
    "closing_at": "2026-12-09T09:34:00+00:00"
   },
   {
-   "id": "vavato:A1-52339-135:resale",
-   "title": "Fluke 1663 Multifunction Installation Tester",
+   "id": "troostwijk:A1-50471-25:resale",
+   "title": "FLUKE 1507 Insulation Resistance Tester",
    "max_bid": 0.0,
-   "profit": -518.38,
-   "roi": -0.9506,
+   "profit": -289.92,
+   "roi": -0.915,
    "score": 26.2,
    "status": "REJECTED",
-   "closing_at": "2026-12-09T09:17:00+00:00"
+   "closing_at": "2026-12-03T19:23:00+00:00"
   }
  ]
 }

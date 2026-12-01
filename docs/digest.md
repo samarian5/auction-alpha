@@ -1,6 +1,6 @@
-# Auction Alpha — 2026-12-01 09:06 UTC
+# Auction Alpha — 2026-12-01 10:04 UTC
 
-12191 lots evaluated · **0 actionable** · 13 need review · 0 watching
+15139 lots evaluated · **0 actionable** · 0 need review · 0 watching
 
 1. **Makita DMP180Z Compressor on battery** — REJECTED · score 28 · bid €50 → ceiling €0 · profit €-84 (-95%) · conf 28%
    - Inferred from cheapest retail offer (EUR 82) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
@@ -29,6 +29,6 @@
 9. **Fluke 922 Airflow Meter** — REJECTED · score 26 · bid €200 → ceiling €0 · profit €-242 (-90%) · conf 30%
    - Inferred from cheapest retail offer (EUR 472) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
    - https://www.vavato.com/en/l/fluke-922-airflow-meter-A1-52339-81
-10. **Fluke 1663 Multifunction Installation Tester** — REJECTED · score 26 · bid €430 → ceiling €0 · profit €-518 (-95%) · conf 30%
+10. **FLUKE 1507 Insulation Resistance Tester** — REJECTED · score 26 · bid €240 → ceiling €0 · profit €-290 (-92%) · conf 30%
    - Inferred from cheapest retail offer (EUR 472) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
-   - https://www.vavato.com/en/l/fluke-1663-multifunction-installation-tester-A1-52339-135
+   - https://www.troostwijkauctions.com/en/l/fluke-1507-insulation-resistance-tester-A1-50471-25
