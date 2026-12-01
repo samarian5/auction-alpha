@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-11-30T20:46:34+00:00",
+  "generated_at": "2026-12-01T08:29:37+00:00",
   "model_version": "0.1.0",
   "currency": "EUR",
   "horizon_days": 90,
@@ -11,28 +11,68 @@
   "evidence_policy": "ACTIONABLE requires confirmed sale or verified buyer quote"
  },
  "stats": {
-  "lots": 1215,
+  "lots": 1895,
   "shown": 400,
   "actionable": 0,
-  "review": 53,
+  "review": 0,
   "watching": 0,
   "valued": 0,
-  "discovery": 347,
-  "rejected": 0,
+  "discovery": 396,
+  "rejected": 4,
   "capital_at_ceilings": 0,
   "expected_profit": 0,
   "median_confidence": 0.1,
   "status_counts": {
-   "DISCOVERY": 347,
-   "NEEDS_REVIEW": 53
+   "REJECTED": 4,
+   "DISCOVERY": 396
   },
   "sources": {
-   "troostwijk": 282,
-   "surplex": 30,
-   "vavato": 88
+   "vavato": 92,
+   "troostwijk": 276,
+   "surplex": 32
   }
  },
  "top": [
+  {
+   "id": "vavato:A1-47884-145:resale",
+   "title": "Makita DMP180Z Compressor on battery",
+   "max_bid": 0.0,
+   "profit": -80.45,
+   "roi": -0.9102,
+   "score": 28.2,
+   "status": "REJECTED",
+   "closing_at": "2026-12-01T19:14:00+00:00"
+  },
+  {
+   "id": "vavato:A1-47884-116:resale",
+   "title": "Makita DMP180Z Compressor on battery",
+   "max_bid": 0.0,
+   "profit": -92.48,
+   "roi": -0.9209,
+   "score": 28.2,
+   "status": "REJECTED",
+   "closing_at": "2026-12-01T19:25:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-47884-132:resale",
+   "title": "Makita DGA452Z Battery grinder / angle grinder",
+   "max_bid": 0.0,
+   "profit": -127.09,
+   "roi": -0.9311,
+   "score": 28.2,
+   "status": "REJECTED",
+   "closing_at": "2026-12-01T18:09:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-47884-149:resale",
+   "title": "Makita DGA452Z Battery grinder / angle grinder",
+   "max_bid": 0.0,
+   "profit": -127.09,
+   "roi": -0.9311,
+   "score": 28.2,
+   "status": "REJECTED",
+   "closing_at": "2026-12-01T18:12:00+00:00"
+  },
   {
    "id": "troostwijk:A1-51911-294:resale",
    "title": "TOPCON DT-10SP Digital Theodolite",
@@ -92,46 +132,6 @@
    "score": 25.4,
    "status": "DISCOVERY",
    "closing_at": "2026-12-01T13:03:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-51911-37:resale",
-   "title": "Makita DDF470 Screw Drill",
-   "max_bid": 0.0,
-   "profit": 0.0,
-   "roi": 0.0,
-   "score": 25.4,
-   "status": "DISCOVERY",
-   "closing_at": "2026-12-01T15:45:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-51911-36:resale",
-   "title": "Makita DDF480 Screw Drill",
-   "max_bid": 0.0,
-   "profit": 0.0,
-   "roi": 0.0,
-   "score": 25.4,
-   "status": "DISCOVERY",
-   "closing_at": "2026-12-01T16:42:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-51259-53:resale",
-   "title": "Makita DHP482, DGA511, DCG180 Other cordless tools",
-   "max_bid": 0.0,
-   "profit": 0.0,
-   "roi": 0.0,
-   "score": 25.4,
-   "status": "DISCOVERY",
-   "closing_at": "2026-12-01T18:05:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-47884-132:resale",
-   "title": "Makita DGA452Z Battery grinder / angle grinder",
-   "max_bid": 0.0,
-   "profit": 0.0,
-   "roi": 0.0,
-   "score": 25.4,
-   "status": "DISCOVERY",
-   "closing_at": "2026-12-01T18:09:00+00:00"
   }
  ]
 }
