@@ -48,7 +48,7 @@ jobs:
             --all --all-regions \
             --max-auctions "${{ github.event.inputs.max_auctions || '500' }}" \
             --auction-pages "${{ github.event.inputs.auction_pages || '2' }}" \
-            --details 120 --days 30 \
+            --details 120 \
             --retail --retail-queries 25 \
             --ebay --ebay-queries 25
 
