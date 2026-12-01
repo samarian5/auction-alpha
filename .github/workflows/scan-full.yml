@@ -10,10 +10,10 @@ on:
     inputs:
       max_auctions:
         description: "Max auctions per host"
-        default: "300"
+        default: "600"
       auction_pages:
         description: "Lot pages per auction"
-        default: "2"
+        default: "6"
 
 permissions:
   contents: write
@@ -46,9 +46,10 @@ jobs:
         run: |
           python -m auction_alpha.cli run \
             --all --all-regions \
-            --max-auctions "${{ github.event.inputs.max_auctions || '300' }}" \
-            --auction-pages "${{ github.event.inputs.auction_pages || '2' }}" \
-            --max-lots 20000 \
+            --max-auctions "${{ github.event.inputs.max_auctions || '600' }}" \
+            --auction-pages "${{ github.event.inputs.auction_pages || '6' }}" \
+            --max-lots 60000 \
+            --budget-min 150 --days 0 \
             --details 120 \
             --retail --retail-queries 25 \
             --ebay --ebay-queries 25

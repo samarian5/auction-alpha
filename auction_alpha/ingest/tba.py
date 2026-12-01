@@ -13,6 +13,7 @@ from __future__ import annotations
 import json
 import logging
 import re
+import time
 from datetime import timezone
 from typing import Any, Iterable
 from urllib.parse import urlencode, urljoin
@@ -153,43 +154,79 @@ class TbaAdapter:
 
     def discover_all(
         self,
-        max_auctions: int = 500,
-        max_pages_per_auction: int = 1,
-        max_lots_per_auction: int = 200,
-        max_lots: int = 50000,
+        max_auctions: int = 900,
+        max_pages_per_auction: int = 6,
+        max_lots_per_auction: int = 1000,
+        max_lots: int = 200000,
         category_targets: list[dict[str, Any]] | None = None,
         max_pages_per_category: int = 1,
         include_categories: bool = True,
+        budget_s: float | None = None,
     ) -> list[dict[str, Any]]:
-        """Full-catalog discovery: every live auction, plus (optionally) target categories."""
+        """Full-catalog discovery.
+
+        Breadth first: page 1 of every live auction is fetched before any auction
+        is deepened, so one run always touches the whole index. Deeper lot pages
+        are then taken round-robin, so large auctions get their remaining lots
+        too. Stops at max_lots or after budget_s seconds (Actions safety valve).
+        """
+        t0 = time.monotonic()
+
+        def expired() -> bool:
+            return budget_s is not None and (time.monotonic() - t0) >= budget_s
+
         rows: list[dict] = []
         seen: set[str] = set()
 
-        def add(row: dict, tag: str) -> bool:
+        def add(row: dict, tag: str, auction: dict | None = None) -> None:
             key = row.get("displayId") or row.get("id")
             if not key or key in seen:
-                return False
+                return
             seen.add(key)
             row["_discovery"] = tag
+            if auction:
+                row["_auction_name"] = auction.get("name") or ""
+                row["_auction_slug"] = auction.get("urlSlug") or ""
             rows.append(row)
-            return len(rows) < max_lots
 
-        for auction in self.list_auctions(max_auctions=max_auctions):
-            slug = auction.get("urlSlug")
-            if not slug:
-                continue
-            try:
-                for row in self.iter_auction_lots(
-                    slug, max_pages=max_pages_per_auction, max_lots=max_lots_per_auction
-                ):
-                    if not add(row, "auction"):
-                        return rows
-            except Exception as exc:
-                log.warning("%s: auction %s failed: %s", self.source, slug, exc)
-            if len(rows) >= max_lots:
-                return rows
+        auctions = [a for a in self.list_auctions(max_auctions=max_auctions) if a.get("urlSlug")]
+        by_slug = {a["urlSlug"]: a for a in auctions}
+        state = {slug: {"depth": 1, "done": False, "page_size": 48} for slug in by_slug}
+        log.info("%s: walking %d auctions", self.source, len(state))
 
-        if include_categories and category_targets:
+        for depth in range(1, max_pages_per_auction + 1):
+            if expired() or len(rows) >= max_lots:
+                break
+            for slug, st in state.items():
+                if st["done"] or st["depth"] != depth:
+                    continue
+                if expired() or len(rows) >= max_lots:
+                    break
+                try:
+                    items, total = self.auction_page(slug, depth)
+                except Exception as exc:  # noqa: BLE001
+                    log.warning("%s: auction %s page %s failed: %s", self.source, slug, depth, exc)
+                    st["done"] = True
+                    continue
+                if not items:
+                    st["done"] = True
+                    continue
+                if depth == 1:
+                    st["page_size"] = len(items)
+                for row in items:
+                    add(row, "auction", by_slug[slug])
+                    if len(rows) >= max_lots:
+                        break
+                cap = int(total) if total else None
+                fetched = depth * st["page_size"]
+                if cap and fetched < cap and depth < max_pages_per_auction and st["page_size"]:
+                    st["depth"] = depth + 1
+                else:
+                    st["done"] = True
+
+        log.info("%s: %d auction lots from %d auctions", self.source, len(rows), len(state))
+
+        if include_categories and category_targets and not expired():
             for cat in self.find_categories(category_targets):
                 try:
                     for row in self.iter_category_lots(
@@ -207,7 +244,11 @@ class TbaAdapter:
     ) -> Iterable[dict[str, Any]]:
         seen = 0
         for page in range(1, max_pages + 1):
-            results, total = self.category_page(slug, page)
+            try:
+                results, total = self.category_page(slug, page)
+            except Exception as exc:  # noqa: BLE001 - past the last page is a 404
+                log.debug("%s: category %s page %s stopped: %s", self.source, slug, page, exc)
+                return
             if not results:
                 return
             for row in results:

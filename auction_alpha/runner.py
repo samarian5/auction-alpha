@@ -157,6 +157,7 @@ def scan(
     include_categories: bool = True,
     all_regions: bool = False,
     max_bid_eur: int | None = None,
+    budget_min: float | None = None,
 ) -> dict:
     now = utcnow()
     client = HttpClient(cache_dir=cfg.root / "data/cache", min_interval=1.0, ttl_seconds=900)
@@ -181,11 +182,12 @@ def scan(
                 rows = adapter.discover_all(
                     max_auctions=max_auctions,
                     max_pages_per_auction=pages_per_auction,
-                    max_lots_per_auction=200,
+                    max_lots_per_auction=max_lots,
                     max_lots=max_lots,
                     category_targets=cfg.targets.get("category_targets", []),
                     max_pages_per_category=max_pages,
                     include_categories=include_categories,
+                    budget_s=None if not budget_min else budget_min * 60,
                 )
             else:
                 rows = adapter.discover(cfg.targets.get("category_targets", []), max_pages=max_pages, max_lots=max_lots)
@@ -206,7 +208,7 @@ def scan(
             if lot.external_id and lot.external_id in seen_external:
                 continue
             closing = parse_iso(lot.closing_at)
-            if closing and (closing - now).total_seconds() > days_ahead * 86400:
+            if days_ahead and closing and (closing - now).total_seconds() > days_ahead * 86400:
                 continue
             if closing and closing < now:
                 continue

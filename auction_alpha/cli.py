@@ -48,6 +48,7 @@ def cmd_scan(args: argparse.Namespace) -> int:
         all_regions=getattr(args, "all_regions", False),
         max_bid_eur=getattr(args, "max_bid", None),
         max_lots=getattr(args, "max_lots", 20000),
+        budget_min=getattr(args, "budget_min", None),
     )
     console.print_json(json.dumps({k: v for k, v in res["stats"].items() if k != "lots"}))
     if res["lots"]:
@@ -130,12 +131,14 @@ def cmd_evaluate(args: argparse.Namespace) -> int:
 def cmd_run(args: argparse.Namespace) -> int:
     cfg = load_config()
     scan(cfg, max_pages=args.pages, max_details=args.details, with_details=not args.no_details,
+         days_ahead=getattr(args, "days", 21),
          full=getattr(args, "all", False), max_auctions=getattr(args, "max_auctions", 200),
          pages_per_auction=getattr(args, "auction_pages", 1),
          include_categories=not getattr(args, "no_categories", False),
          all_regions=getattr(args, "all_regions", False),
          max_bid_eur=getattr(args, "max_bid", None),
-         max_lots=getattr(args, "max_lots", 400))
+         max_lots=getattr(args, "max_lots", 400),
+         budget_min=getattr(args, "budget_min", None))
     lots = load_latest_lots(cfg.root)
     if args.ebay:
         queries = []
@@ -207,6 +210,7 @@ def build_parser() -> argparse.ArgumentParser:
     s.add_argument("--max-auctions", type=int, default=200, help="max auctions to walk in --all mode")
     s.add_argument("--auction-pages", type=int, default=1, help="lot pages per auction in --all mode")
     s.add_argument("--max-lots", type=int, default=20000, help="max lots kept per source")
+    s.add_argument("--budget-min", type=float, help="wall-clock budget for --all discovery, in minutes")
     s.add_argument("--max-bid", type=int, help="drop lots whose current bid exceeds this EUR amount")
     s.add_argument("--no-categories", action="store_true", help="skip category pages in --all mode")
     s.set_defaults(func=cmd_scan)
@@ -242,6 +246,8 @@ def build_parser() -> argparse.ArgumentParser:
     r.add_argument("--max-bid", type=int, help="drop lots whose current bid exceeds this EUR amount")
     r.add_argument("--no-categories", action="store_true")
     r.add_argument("--max-lots", type=int, default=400, help="max lots kept per source in --all mode")
+    r.add_argument("--budget-min", type=float, help="wall-clock budget for --all discovery, in minutes")
+    r.add_argument("--days", type=int, default=21, help="closing window in days; 0 = no limit")
     r.add_argument("--no-details", action="store_true")
     r.add_argument("--top", type=int, default=15)
     r.set_defaults(func=cmd_run)
