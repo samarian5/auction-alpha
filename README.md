@@ -78,7 +78,8 @@ cd docs && python -m http.server 8080
 
 | Command | Purpose |
 |---|---|
-| `scan --pages 1 --details 40` | Discover lots and snapshot them |
+| `scan --all --max-auctions 500 --auction-pages 1` | Discover **every live auction** (not just target categories) and snapshot every lot |
+| `scan --pages 1 --details 40` | Discover lots from the configured category targets |
 | `ebay --queries "Fluke 179|..."` | Fetch active asks (Browse API when configured) |
 | `retail --queries "Makita DGA452Z"` | Fetch distributor replacement anchors |
 | `evaluate` | Value every lot, rebuild SQLite + `docs/data/opportunities.json` |
@@ -86,6 +87,26 @@ cd docs && python -m http.server 8080
 | `stats` | Row counts from SQLite |
 | `serve` | Read-only FastAPI + static dashboard |
 | `demo` | Synthetic dataset for tests and first run |
+
+### Full-catalog discovery
+
+By default `scan` walks the curated `category_targets` list, which is cheap but
+blind to everything outside it. `--all` switches to full enumeration:
+
+1. `GET /en/auctions?page=N` → every live auction (`allAuctionsListing.initialPage`,
+   `items` + `totalCount`), until `--max-auctions` or the end.
+2. For each auction: `GET /en/a/<slug>?page=N` → that auction's lots
+   (`auctionListing.initialPage`), up to `--auction-pages` pages per auction.
+3. Target categories are still walked as a safety net unless `--no-categories`.
+
+Lots are deduplicated by `displayId` and by `external_id` across the three
+mirrored hosts, so the same lot listed on Troostwijk, Surplex and Vavato is kept
+once. Use `--all-regions` to keep lots outside the configured collection
+countries and `--max-bid N` to drop lots already above your budget.
+
+The nightly `scan-full` workflow does this automatically for the whole catalog
+(`--all --all-regions --max-auctions 500 --auction-pages 2`, ~90 min timeout);
+`scan` still runs every three hours for the fast targeted pass.
 
 ## Data sources and the rules they impose
 
@@ -156,7 +177,8 @@ reseller, €25 inbound base. Change them to match your own accounting.
 | Workflow | Schedule | What it does |
 |---|---|---|
 | `ci.yml` | push / PR | 22 unit tests + synthetic demo smoke test |
-| `scan.yml` | every 3 hours + manual | scan → evidence → evaluate → commit → Pages |
+| `scan.yml` | every 3 hours + manual | targeted scan → evidence → evaluate → commit → Pages |
+| `scan-full.yml` | daily 03:00 UTC + manual | **full-catalog** scan (every auction) → evidence → evaluate → commit |
 | `prune.yml` | monthly | drop snapshot files older than 6 months |
 
 `scan.yml` appends only new or changed lots (deduplicated by `lot_id` +
