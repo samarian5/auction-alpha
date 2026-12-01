@@ -62,7 +62,9 @@
 
   async function load() {
     try {
-      const res = await fetch("data/opportunities.json?v=" + Date.now(), { cache: "no-store" });
+      const demo = new URLSearchParams(location.search).has("demo");
+      const file = demo ? "data/demo.json" : "data/opportunities.json";
+      const res = await fetch(file + "?v=" + Date.now(), { cache: "no-store" });
       if (!res.ok) throw new Error("HTTP " + res.status);
       state.data = await res.json();
     } catch (err) {
@@ -113,7 +115,7 @@
     } else if (s.actionable === 0) {
       pill = "review needed";
       text =
-        `<b>No lot passes every gate yet.</b> ${s.discovery || 0} discovered lots have no market evidence for their exact model and are hidden below (<b>discovery</b> chip). Lots with only active asking prices are capped at 40% confidence and never become actionable. Add verified sold prices or a dealer quote to <code>data/seed/comps.csv</code> / <code>quotes.csv</code>, or set eBay API secrets, then re-run <code>evaluate</code>.`;
+        `<b>No lot passes every gate yet.</b> ${s.discovery || 0} discovered lots have no market evidence for their exact model; they are listed with the <b>discovery</b> chip and no profit figure. Adding verified sold prices or a dealer quote to <code>data/seed/comps.csv</code> / <code>quotes.csv</code>, or eBay API secrets, is what turns them into real valuations.`;
     } else {
       const top = state.data.opportunities.find((r) => r.status === "ACTIONABLE");
       text = `<b>${s.actionable} lot${s.actionable > 1 ? "s" : ""} pass every gate.</b> Highest-ranked: ${esc(
@@ -167,7 +169,12 @@
       closing: (a, b) => (a.hours_left ?? 1e9) - (b.hours_left ?? 1e9),
       confidence: (a, b) => b.confidence - a.confidence,
     };
-    rows.sort(by[state.sort] || by.score);
+    const rank = { ACTIONABLE: 0, VALUED: 1, WATCHING: 2, NEEDS_REVIEW: 3, REJECTED: 4, DISCOVERY: 5 };
+    if (state.sort === "score") {
+      rows.sort((a, b) => (rank[a.status] ?? 9) - (rank[b.status] ?? 9) || b.score - a.score);
+    } else {
+      rows.sort(by[state.sort] || by.score);
+    }
     return rows;
   }
 
@@ -195,8 +202,8 @@
           <td class="c-num"><span class="closes ${closed ? "closed" : urgent ? "urgent" : ""}">${relTime(r.hours_left)}</span></td>
           <td class="c-num money">${money(r.current_bid)}</td>
           <td class="c-num money ceil">${r.max_bid ? money(r.max_bid) : "—"}</td>
-          <td class="c-num money ${profitClass}">${money(r.profit)}</td>
-          <td class="c-num money ${profitClass}">${pct(r.roi)}</td>
+          <td class="c-num money ${profitClass}">${r.max_bid || r.profit ? money(r.profit) : "—"}</td>
+          <td class="c-num money ${profitClass}">${r.max_bid || r.profit ? pct(r.roi) : "—"}</td>
           <td class="c-conf"><div class="conf">
             <div class="conf-track"><div class="conf-fill" style="width:${Math.round(r.confidence * 100)}%"></div></div>
             <span class="conf-num">${pct(r.confidence)}</span></div></td>

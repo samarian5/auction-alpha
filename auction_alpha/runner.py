@@ -151,6 +151,12 @@ def scan(
     max_lots: int = 400,
     days_ahead: int = 21,
     with_details: bool = True,
+    full: bool = False,
+    max_auctions: int = 200,
+    pages_per_auction: int = 1,
+    include_categories: bool = True,
+    all_regions: bool = False,
+    max_bid_eur: int | None = None,
 ) -> dict:
     now = utcnow()
     client = HttpClient(cache_dir=cfg.root / "data/cache", min_interval=1.0, ttl_seconds=900)
@@ -171,7 +177,18 @@ def scan(
             allow_search=bool(conf.get("allow_search", False)),
         )
         try:
-            rows = adapter.discover(cfg.targets.get("category_targets", []), max_pages=max_pages, max_lots=max_lots)
+            if full:
+                rows = adapter.discover_all(
+                    max_auctions=max_auctions,
+                    max_pages_per_auction=pages_per_auction,
+                    max_lots_per_auction=200,
+                    max_lots=max_lots,
+                    category_targets=cfg.targets.get("category_targets", []),
+                    max_pages_per_category=max_pages,
+                    include_categories=include_categories,
+                )
+            else:
+                rows = adapter.discover(cfg.targets.get("category_targets", []), max_pages=max_pages, max_lots=max_lots)
         except Exception as exc:  # noqa: BLE001
             log.error("%s discovery failed: %s", name, exc)
             stats[name] = {"error": str(exc), "lots": 0}
@@ -186,7 +203,6 @@ def scan(
                 continue
             if lot.lot_id in seen_ids:
                 continue
-            # The three TBA hosts mirror the same inventory; keep one canonical copy.
             if lot.external_id and lot.external_id in seen_external:
                 continue
             closing = parse_iso(lot.closing_at)
@@ -194,10 +210,10 @@ def scan(
                 continue
             if closing and closing < now:
                 continue
-            if lot.country and lot.country not in cfg.settings.allowed_regions:
+            if (not all_regions) and lot.country and lot.country not in cfg.settings.allowed_regions:
                 continue
-            max_bid_cents = int(cfg.targets.get("defaults", {}).get("max_bid_eur", 3000)) * 100
-            if (lot.current_bid_cents or 0) > max_bid_cents:
+            bid_cap = (max_bid_eur if max_bid_eur is not None else cfg.targets.get("defaults", {}).get("max_bid_eur", 3000)) * 100
+            if bid_cap and (lot.current_bid_cents or 0) > bid_cap:
                 continue
             seen_ids.add(lot.lot_id)
             if lot.external_id:
@@ -217,7 +233,6 @@ def scan(
     stats["_total"] = {"lots": len(all_lots), "new_snapshots": added, "http": client.stats}
     log.info("scan complete: %s", json.dumps(stats["_total"]))
     return {"lots": all_lots, "stats": stats, "generated_at": iso(now)}
-
 
 # ---------------------------------------------------------------------------
 # market evidence
@@ -267,10 +282,17 @@ def refresh_retail(
 
 
 def retail_queries(lots: list[Lot], limit: int = 15) -> list[tuple[str, str, str | None, str]]:
-    """Build deduplicated replacement-price queries from identified lots."""
+    """Build deduplicated replacement-price queries, best retail coverage first."""
     from .identify import identify, search_query
 
-    out: list[tuple[str, str, str | None, str]] = []
+    # Brands Reichelt actually stocks. Everything else is still tried, later.
+    priority = {
+        "fluke": 0, "knipex": 1, "wera": 2, "makita": 3, "bosch professional": 3,
+        "bosch": 4, "metabo": 4, "hilti": 5, "gedore": 5, "dewalt": 6,
+        "siemens": 6, "schneider electric": 7, "abb": 7, "omron": 7, "sick": 7,
+        "festo": 7, "phoenix contact": 7, "wago": 7, "mitutoyo": 8,
+    }
+    candidates = []
     seen: set[str] = set()
     for lot in lots:
         item = identify(lot)
@@ -280,10 +302,10 @@ def retail_queries(lots: list[Lot], limit: int = 15) -> list[tuple[str, str, str
         if not q or q.lower() in seen:
             continue
         seen.add(q.lower())
-        out.append((q, item.brand, item.mpn, item.family))
-        if len(out) >= limit:
-            break
-    return out
+        rank = priority.get(item.brand.lower(), 9)
+        candidates.append((rank, 0 if item.mpn else 1, q, item.brand, item.mpn, item.family))
+    candidates.sort(key=lambda c: (c[0], c[1]))
+    return [(q, brand, mpn, family) for _, _, q, brand, mpn, family in candidates[:limit]]
 
 
 # ---------------------------------------------------------------------------

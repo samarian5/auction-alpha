@@ -1,0 +1,62 @@
+name: scan-full
+
+# Nightly full-catalog crawl: walks every live auction on each connected host,
+# not just the hand-picked category targets. Slower (up to ~90 minutes) but
+# gives complete coverage. Append-only dedup keeps the history clean.
+on:
+  schedule:
+    - cron: "0 3 * * *"        # daily 03:00 UTC
+  workflow_dispatch:
+    inputs:
+      max_auctions:
+        description: "Max auctions per host"
+        default: "500"
+      auction_pages:
+        description: "Lot pages per auction"
+        default: "2"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auction-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Full catalog scan + evaluate
+        env:
+          EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+          EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
+          EBAY_MARKETPLACE_ID: EBAY_DE
+        run: |
+          python -m auction_alpha.cli run \
+            --all --all-regions \
+            --max-auctions "${{ github.event.inputs.max_auctions || '500' }}" \
+            --auction-pages "${{ github.event.inputs.auction_pages || '2' }}" \
+            --details 120 --days 30 \
+            --retail --retail-queries 25 \
+            --ebay --ebay-queries 25
+
+      - name: Publish results
+        run: |
+          git config user.name "auction-alpha-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs data/snapshots data/observations
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "full scan $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
+          git push

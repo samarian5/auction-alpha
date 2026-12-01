@@ -41,6 +41,12 @@ def cmd_scan(args: argparse.Namespace) -> int:
         max_details=args.details,
         days_ahead=args.days,
         with_details=not args.no_details,
+        full=getattr(args, "all", False),
+        max_auctions=getattr(args, "max_auctions", 200),
+        pages_per_auction=getattr(args, "auction_pages", 1),
+        include_categories=not getattr(args, "no_categories", False),
+        all_regions=getattr(args, "all_regions", False),
+        max_bid_eur=getattr(args, "max_bid", None),
     )
     console.print_json(json.dumps({k: v for k, v in res["stats"].items() if k != "lots"}))
     if res["lots"]:
@@ -122,7 +128,12 @@ def cmd_evaluate(args: argparse.Namespace) -> int:
 
 def cmd_run(args: argparse.Namespace) -> int:
     cfg = load_config()
-    scan(cfg, max_pages=args.pages, max_details=args.details, with_details=not args.no_details)
+    scan(cfg, max_pages=args.pages, max_details=args.details, with_details=not args.no_details,
+         full=getattr(args, "all", False), max_auctions=getattr(args, "max_auctions", 200),
+         pages_per_auction=getattr(args, "auction_pages", 1),
+         include_categories=not getattr(args, "no_categories", False),
+         all_regions=getattr(args, "all_regions", False),
+         max_bid_eur=getattr(args, "max_bid", None))
     lots = load_latest_lots(cfg.root)
     if args.ebay:
         queries = []
@@ -189,6 +200,12 @@ def build_parser() -> argparse.ArgumentParser:
     s.add_argument("--details", type=int, default=80, help="max detail pages per run")
     s.add_argument("--days", type=int, default=21, help="only lots closing within N days")
     s.add_argument("--no-details", action="store_true")
+    s.add_argument("--all", action="store_true", help="discover the full auction catalog, not just target categories")
+    s.add_argument("--all-regions", action="store_true", help="keep lots outside the target collection region")
+    s.add_argument("--max-auctions", type=int, default=200, help="max auctions to walk in --all mode")
+    s.add_argument("--auction-pages", type=int, default=1, help="lot pages per auction in --all mode")
+    s.add_argument("--max-bid", type=int, help="drop lots whose current bid exceeds this EUR amount")
+    s.add_argument("--no-categories", action="store_true", help="skip category pages in --all mode")
     s.set_defaults(func=cmd_scan)
 
     e = sub.add_parser("ebay", help="refresh eBay active-listing evidence")
@@ -215,6 +232,12 @@ def build_parser() -> argparse.ArgumentParser:
     r.add_argument("--ebay-queries", type=int, default=12)
     r.add_argument("--retail", action="store_true", help="fetch distributor replacement prices")
     r.add_argument("--retail-queries", type=int, default=15)
+    r.add_argument("--all", action="store_true", help="discover the full auction catalog")
+    r.add_argument("--all-regions", action="store_true", help="keep lots outside the target collection region")
+    r.add_argument("--max-auctions", type=int, default=200)
+    r.add_argument("--auction-pages", type=int, default=1)
+    r.add_argument("--max-bid", type=int, help="drop lots whose current bid exceeds this EUR amount")
+    r.add_argument("--no-categories", action="store_true")
     r.add_argument("--no-details", action="store_true")
     r.add_argument("--top", type=int, default=15)
     r.set_defaults(func=cmd_run)

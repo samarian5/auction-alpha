@@ -1,0 +1,1160 @@
+{
+ "meta": {
+  "generated_at": "2026-11-30T21:55:12+00:00",
+  "model_version": "0.1.0",
+  "currency": "EUR",
+  "horizon_days": 90,
+  "target_roi": 0.5,
+  "min_profit_eur": 75,
+  "premium_pct": 0.18,
+  "vat_pct": 0.0,
+  "evidence_policy": "ACTIONABLE requires confirmed sale or verified buyer quote",
+  "mode": "demo"
+ },
+ "stats": {
+  "lots": 6,
+  "shown": 6,
+  "actionable": 2,
+  "review": 1,
+  "watching": 0,
+  "valued": 1,
+  "discovery": 1,
+  "rejected": 1,
+  "capital_at_ceilings": 290.0,
+  "expected_profit": 370.88,
+  "median_confidence": 0.714,
+  "status_counts": {
+   "ACTIONABLE": 2,
+   "VALUED": 1,
+   "REJECTED": 1,
+   "DISCOVERY": 1,
+   "NEEDS_REVIEW": 1
+  },
+  "sources": {
+   "demo": 6
+  }
+ },
+ "opportunities": [
+  {
+   "id": "demo:2:resale",
+   "status": "ACTIONABLE",
+   "strategy": "resale",
+   "score": 61.8,
+   "title": "Fluke 179 True RMS Multimeter (6 pcs)",
+   "url": "https://example.invalid/demo",
+   "source": "demo",
+   "country": "at",
+   "city": "Demo City",
+   "closing_at": "2026-12-01T09:55:12+00:00",
+   "hours_left": 12.0,
+   "current_bid": 90.0,
+   "next_bid": 95.0,
+   "max_bid": 175.0,
+   "max_bid_raw": 185.86,
+   "profit": 249.34,
+   "roi": 1.6311,
+   "headroom": 0.486,
+   "confidence": 0.9,
+   "identification_confidence": 0.94,
+   "score_parts": {
+    "valuation": 0.9,
+    "identification": 0.94,
+    "velocity": 0.45,
+    "logistics": 0.94
+   },
+   "quantity": 6,
+   "condition": "used_untested",
+   "product": {
+    "brand": "Fluke",
+    "family": "Fluke 179",
+    "mpn": "179",
+    "candidate_mpns": [
+     "179"
+    ],
+    "quantity_min": 6,
+    "quantity_max": 6,
+    "condition": "used_untested",
+    "identity_confidence": 0.94,
+    "evidence": [
+     "brand match: Fluke ('fluke')",
+     "part number candidate: 179",
+     "model family: Fluke 179"
+    ],
+    "missing_information": [],
+    "category": "Tools / Measuring instruments"
+   },
+   "views": {
+    "salvage_cents": 2456,
+    "buyback_cents": null,
+    "quick_cents": 19624,
+    "normal_cents": 20467,
+    "replacement_cents": null,
+    "p25_cents": 19624,
+    "p50_cents": 20467,
+    "p75_cents": 21180,
+    "sample_size": 5,
+    "sellers": 5,
+    "effective_sample_size": 4.96,
+    "dispersion": 0.076,
+    "confidence": 0.9,
+    "tier": 2,
+    "evidence_ids": [
+     "demo:f1:179:10",
+     "demo:f2:179:18",
+     "demo:f3:179:25",
+     "demo:f4:179:33",
+     "demo:f5:179:40"
+    ],
+    "as_of": "2026-11-30T21:55:12+00:00",
+    "warnings": [
+     "Salvage value estimated at 12% of normal resale"
+    ]
+   },
+   "costs": {
+    "bid_cents": 9000,
+    "premium_cents": 1620,
+    "vat_cents": 0,
+    "inbound_cents": 3265,
+    "handling_cents": 1200,
+    "payment_fee_cents": 202,
+    "other_cents": 0,
+    "landed_cents": 15287
+   },
+   "net_proceeds": 402.21,
+   "scenarios": [
+    {
+     "name": "pessimistic",
+     "net_proceeds_cents": 13999,
+     "profit_cents": -1288,
+     "roi": -0.0843,
+     "units_sold": 0,
+     "residual_cents": 14736,
+     "profit": -12.88,
+     "net_proceeds": 139.99
+    },
+    {
+     "name": "base",
+     "net_proceeds_cents": 40221,
+     "profit_cents": 24934,
+     "roi": 1.6311,
+     "units_sold": 2,
+     "residual_cents": 9824,
+     "profit": 249.34,
+     "net_proceeds": 402.21
+    },
+    {
+     "name": "optimistic",
+     "net_proceeds_cents": 58414,
+     "profit_cents": 43127,
+     "roi": 2.8212,
+     "units_sold": 3,
+     "residual_cents": 7368,
+     "profit": 431.27,
+     "net_proceeds": 584.14
+    }
+   ],
+   "sell_through": 0.45,
+   "demand_ratio": null,
+   "evidence_count": 5,
+   "evidence": [
+    {
+     "id": "demo:f3:179:25",
+     "source": "demo",
+     "kind": "CONFIRMED_SALE",
+     "title": "Fluke 179 multimeter",
+     "price": 219.0,
+     "currency": "EUR",
+     "condition": "used_tested",
+     "country": "de",
+     "date": "2026-11-05T21:55:12+00:00",
+     "url": "",
+     "verified": true
+    },
+    {
+     "id": "demo:f5:179:40",
+     "source": "demo",
+     "kind": "CONFIRMED_SALE",
+     "title": "Fluke 179 multimeter",
+     "price": 210.0,
+     "currency": "EUR",
+     "condition": "used_tested",
+     "country": "de",
+     "date": "2026-10-21T21:55:12+00:00",
+     "url": "",
+     "verified": true
+    },
+    {
+     "id": "demo:f1:179:10",
+     "source": "demo",
+     "kind": "CONFIRMED_SALE",
+     "title": "Fluke 179 multimeter",
+     "price": 205.0,
+     "currency": "EUR",
+     "condition": "used_tested",
+     "country": "de",
+     "date": "2026-11-20T21:55:12+00:00",
+     "url": "",
+     "verified": true
+    },
+    {
+     "id": "demo:f4:179:33",
+     "source": "demo",
+     "kind": "CONFIRMED_SALE",
+     "title": "Fluke 179 multimeter",
+     "price": 199.0,
+     "currency": "EUR",
+     "condition": "used_tested",
+     "country": "de",
+     "date": "2026-10-28T21:55:12+00:00",
+     "url": "",
+     "verified": true
+    },
+    {
+     "id": "demo:f2:179:18",
+     "source": "demo",
+     "kind": "CONFIRMED_SALE",
+     "title": "Fluke 179 multimeter",
+     "price": 189.0,
+     "currency": "EUR",
+     "condition": "used_tested",
+     "country": "de",
+     "date": "2026-11-12T21:55:12+00:00",
+     "url": "",
+     "verified": true
+    }
+   ],
+   "gates": [],
+   "warnings": [
+    "Salvage value estimated at 12% of normal resale"
+   ],
+   "reasons": [
+    "Conservative net proceeds 402 EUR vs landed 153 EUR at the current bid",
+    "2 expected sale(s) in 90 days at 45% sell-through",
+    "Ceiling 175 EUR (limited by roi)"
+   ],
+   "images": [],
+   "auction_name": "Synthetic demo auction",
+   "category": "Tools / Measuring instruments",
+   "computed_at": "2026-11-30T21:55:12+00:00"
+  },
+  {
+   "id": "demo:4:resale",
+   "status": "VALUED",
+   "strategy": "resale",
+   "score": 49.3,
+   "title": "Mitutoyo 500-196-30 ABSOLUTE Digimatic caliper",
+   "url": "https://example.invalid/demo",
+   "source": "demo",
+   "country": "nl",
+   "city": "Demo City",
+   "closing_at": "2026-12-03T21:55:12+00:00",
+   "hours_left": 72.0,
+   "current_bid": 90.0,
+   "next_bid": 95.0,
+   "max_bid": 140.0,
+   "max_bid_raw": 150.27,
+   "profit": 191.69,
+   "roi": 1.155,
+   "headroom": 0.357,
+   "confidence": 0.529,
+   "identification_confidence": 0.94,
+   "score_parts": {
+    "valuation": 0.529,
+    "identification": 0.94,
+    "velocity": 0.45,
+    "logistics": 0.94
+   },
+   "quantity": 10,
+   "condition": "new",
+   "product": {
+    "brand": "Mitutoyo",
+    "family": "500-196-30",
+    "mpn": "500-196-30",
+    "candidate_mpns": [
+     "500-196-30"
+    ],
+    "quantity_min": 10,
+    "quantity_max": 10,
+    "condition": "new",
+    "identity_confidence": 0.94,
+    "evidence": [
+     "brand match: Mitutoyo ('mitutoyo')",
+     "part number candidate: 500-196-30",
+     "model family: 500-196-30"
+    ],
+    "missing_information": [],
+    "category": "Tools / Measuring instruments"
+   },
+   "views": {
+    "salvage_cents": 1416,
+    "buyback_cents": null,
+    "quick_cents": 11800,
+    "normal_cents": 11800,
+    "replacement_cents": null,
+    "p25_cents": 11800,
+    "p50_cents": 11800,
+    "p75_cents": 11800,
+    "sample_size": 1,
+    "sellers": 1,
+    "effective_sample_size": 1.0,
+    "dispersion": 0.0,
+    "confidence": 0.529,
+    "tier": 2,
+    "evidence_ids": [
+     "demo:m1:500-196-30:12"
+    ],
+    "as_of": "2026-11-30T21:55:12+00:00",
+    "warnings": [
+     "Salvage value estimated at 12% of normal resale",
+     "Only 1 comparable(s); minimum is 5",
+     "Only 1 independent seller(s)"
+    ]
+   },
+   "costs": {
+    "bid_cents": 9000,
+    "premium_cents": 1620,
+    "vat_cents": 0,
+    "inbound_cents": 3775,
+    "handling_cents": 2000,
+    "payment_fee_cents": 202,
+    "other_cents": 0,
+    "landed_cents": 16597
+   },
+   "net_proceeds": 357.66,
+   "scenarios": [
+    {
+     "name": "pessimistic",
+     "net_proceeds_cents": 24915,
+     "profit_cents": 8318,
+     "roi": 0.5012,
+     "units_sold": 3,
+     "residual_cents": 9912,
+     "profit": 83.18,
+     "net_proceeds": 249.15
+    },
+    {
+     "name": "base",
+     "net_proceeds_cents": 35766,
+     "profit_cents": 19169,
+     "roi": 1.155,
+     "units_sold": 4,
+     "residual_cents": 8496,
+     "profit": 191.69,
+     "net_proceeds": 357.66
+    },
+    {
+     "name": "optimistic",
+     "net_proceeds_cents": 46227,
+     "profit_cents": 29630,
+     "roi": 1.7853,
+     "units_sold": 5,
+     "residual_cents": 7080,
+     "profit": 296.3,
+     "net_proceeds": 462.27
+    }
+   ],
+   "sell_through": 0.45,
+   "demand_ratio": null,
+   "evidence_count": 1,
+   "evidence": [
+    {
+     "id": "demo:m1:500-196-30:12",
+     "source": "demo",
+     "kind": "CONFIRMED_SALE",
+     "title": "Mitutoyo 500-196-30 caliper",
+     "price": 118.0,
+     "currency": "EUR",
+     "condition": "new",
+     "country": "de",
+     "date": "2026-11-18T21:55:12+00:00",
+     "url": "",
+     "verified": true
+    }
+   ],
+   "gates": [
+    "only 1 comparable(s); minimum is 5"
+   ],
+   "warnings": [
+    "Salvage value estimated at 12% of normal resale",
+    "Only 1 comparable(s); minimum is 5",
+    "Only 1 independent seller(s)"
+   ],
+   "reasons": [],
+   "images": [],
+   "auction_name": "Synthetic demo auction",
+   "category": "Tools / Measuring instruments",
+   "computed_at": "2026-11-30T21:55:12+00:00"
+  },
+  {
+   "id": "demo:1:resale",
+   "status": "ACTIONABLE",
+   "strategy": "resale",
+   "score": 46.8,
+   "title": "Siemens SIMATIC S7-1200 CPU 1214C 6ES7214-1AG40-0XB0, 4 units",
+   "url": "https://example.invalid/demo",
+   "source": "demo",
+   "country": "de",
+   "city": "Demo City",
+   "closing_at": "2026-12-02T03:55:12+00:00",
+   "hours_left": 30.0,
+   "current_bid": 100.0,
+   "next_bid": 105.0,
+   "max_bid": 115.0,
+   "max_bid_raw": 123.48,
+   "profit": 121.54,
+   "roi": 0.7676,
+   "headroom": 0.13,
+   "confidence": 0.924,
+   "identification_confidence": 0.88,
+   "score_parts": {
+    "valuation": 0.924,
+    "identification": 0.88,
+    "velocity": 0.45,
+    "logistics": 0.94
+   },
+   "quantity": 4,
+   "condition": "used_untested",
+   "product": {
+    "brand": "Siemens",
+    "family": "S7-1200",
+    "mpn": "6ES7214-1AG40-0XB0",
+    "candidate_mpns": [
+     "6ES7214-1AG40-0XB0"
+    ],
+    "quantity_min": 4,
+    "quantity_max": 4,
+    "condition": "used_untested",
+    "identity_confidence": 0.88,
+    "evidence": [
+     "brand match: Siemens ('siemens')",
+     "part number candidate: 6ES7214-1AG40-0XB0",
+     "model family: S7-1200"
+    ],
+    "missing_information": [],
+    "category": "Industrial / Automation"
+   },
+   "views": {
+    "salvage_cents": 2993,
+    "buyback_cents": 19000,
+    "quick_cents": 23817,
+    "normal_cents": 24939,
+    "replacement_cents": null,
+    "p25_cents": 23817,
+    "p50_cents": 24939,
+    "p75_cents": 25902,
+    "sample_size": 5,
+    "sellers": 5,
+    "effective_sample_size": 4.95,
+    "dispersion": 0.084,
+    "confidence": 0.924,
+    "tier": 1,
+    "evidence_ids": [
+     "demo:s1:6ES7214-1AG40-0XB0:8",
+     "demo:s2:6ES7214-1AG40-0XB0:14",
+     "demo:s3:6ES7214-1AG40-0XB0:21",
+     "demo:s4:6ES7214-1AG40-0XB0:30",
+     "demo:s5:6ES7214-1AG40-0XB0:45",
+     "demo:quote:siemens"
+    ],
+    "as_of": "2026-11-30T21:55:12+00:00",
+    "warnings": [
+     "Salvage value estimated at 12% of normal resale"
+    ]
+   },
+   "costs": {
+    "bid_cents": 10000,
+    "premium_cents": 1800,
+    "vat_cents": 0,
+    "inbound_cents": 3010,
+    "handling_cents": 800,
+    "payment_fee_cents": 224,
+    "other_cents": 0,
+    "landed_cents": 15834
+   },
+   "net_proceeds": 279.88,
+   "scenarios": [
+    {
+     "name": "pessimistic",
+     "net_proceeds_cents": 11373,
+     "profit_cents": -4461,
+     "roi": -0.2817,
+     "units_sold": 0,
+     "residual_cents": 11972,
+     "profit": -44.61,
+     "net_proceeds": 113.73
+    },
+    {
+     "name": "base",
+     "net_proceeds_cents": 27988,
+     "profit_cents": 12154,
+     "roi": 0.7676,
+     "units_sold": 1,
+     "residual_cents": 8979,
+     "profit": 121.54,
+     "net_proceeds": 279.88
+    },
+    {
+     "name": "optimistic",
+     "net_proceeds_cents": 48729,
+     "profit_cents": 32895,
+     "roi": 2.0775,
+     "units_sold": 2,
+     "residual_cents": 5986,
+     "profit": 328.95,
+     "net_proceeds": 487.29
+    }
+   ],
+   "sell_through": 0.45,
+   "demand_ratio": null,
+   "evidence_count": 6,
+   "evidence": [
+    {
+     "id": "demo:quote:siemens",
+     "source": "demo",
+     "kind": "BUYBACK_QUOTE",
+     "title": "Synthetic dealer quote for 4x CPU 1214C",
+     "price": 190.0,
+     "currency": "EUR",
+     "condition": "used_untested",
+     "country": "",
+     "date": "2026-11-28T21:55:12+00:00",
+     "url": "",
+     "verified": true
+    },
+    {
+     "id": "demo:s3:6ES7214-1AG40-0XB0:21",
+     "source": "demo",
+     "kind": "CONFIRMED_SALE",
+     "title": "Siemens CPU 1214C 6ES7214-1AG40-0XB0",
+     "price": 268.0,
+     "currency": "EUR",
+     "condition": "used_tested",
+     "country": "de",
+     "date": "2026-11-09T21:55:12+00:00",
+     "url": "",
+     "verified": true
+    },
+    {
+     "id": "demo:s1:6ES7214-1AG40-0XB0:8",
+     "source": "demo",
+     "kind": "CONFIRMED_SALE",
+     "title": "Siemens CPU 1214C 6ES7214-1AG40-0XB0",
+     "price": 255.0,
+     "currency": "EUR",
+     "condition": "used_tested",
+     "country": "de",
+     "date": "2026-11-22T21:55:12+00:00",
+     "url": "",
+     "verified": true
+    },
+    {
+     "id": "demo:s5:6ES7214-1AG40-0XB0:45",
+     "source": "demo",
+     "kind": "CONFIRMED_SALE",
+     "title": "Siemens CPU 1214C 6ES7214-1AG40-0XB0",
+     "price": 249.0,
+     "currency": "EUR",
+     "condition": "used_tested",
+     "country": "de",
+     "date": "2026-10-16T21:55:12+00:00",
+     "url": "",
+     "verified": true
+    },
+    {
+     "id": "demo:s2:6ES7214-1AG40-0XB0:14",
+     "source": "demo",
+     "kind": "CONFIRMED_SALE",
+     "title": "Siemens CPU 1214C 6ES7214-1AG40-0XB0",
+     "price": 240.0,
+     "currency": "EUR",
+     "condition": "used_tested",
+     "country": "de",
+     "date": "2026-11-16T21:55:12+00:00",
+     "url": "",
+     "verified": true
+    },
+    {
+     "id": "demo:s4:6ES7214-1AG40-0XB0:30",
+     "source": "demo",
+     "kind": "CONFIRMED_SALE",
+     "title": "Siemens CPU 1214C 6ES7214-1AG40-0XB0",
+     "price": 232.0,
+     "currency": "EUR",
+     "condition": "used_tested",
+     "country": "de",
+     "date": "2026-10-31T21:55:12+00:00",
+     "url": "",
+     "verified": true
+    }
+   ],
+   "gates": [],
+   "warnings": [
+    "Salvage value estimated at 12% of normal resale"
+   ],
+   "reasons": [
+    "Conservative net proceeds 280 EUR vs landed 158 EUR at the current bid",
+    "1 expected sale(s) in 90 days at 45% sell-through",
+    "Ceiling 115 EUR (limited by roi)"
+   ],
+   "images": [],
+   "auction_name": "Synthetic demo auction",
+   "category": "Industrial / Automation",
+   "computed_at": "2026-11-30T21:55:12+00:00"
+  },
+  {
+   "id": "demo:6:resale",
+   "status": "REJECTED",
+   "strategy": "resale",
+   "score": 31.8,
+   "title": "Knipex 87 01 250 Cobra water pump pliers, 20 pcs",
+   "url": "https://example.invalid/demo",
+   "source": "demo",
+   "country": "cz",
+   "city": "Demo City",
+   "closing_at": "2026-12-02T13:55:12+00:00",
+   "hours_left": 40.0,
+   "current_bid": 60.0,
+   "next_bid": 65.0,
+   "max_bid": 0.0,
+   "max_bid_raw": 0.0,
+   "profit": -119.81,
+   "roi": -0.7366,
+   "headroom": 0.0,
+   "confidence": 0.898,
+   "identification_confidence": 0.94,
+   "score_parts": {
+    "valuation": 0.898,
+    "identification": 0.94,
+    "velocity": 0.45,
+    "logistics": 0.94
+   },
+   "quantity": 20,
+   "condition": "new",
+   "product": {
+    "brand": "Knipex",
+    "family": "",
+    "mpn": "87 01 250",
+    "candidate_mpns": [
+     "87 01 250"
+    ],
+    "quantity_min": 20,
+    "quantity_max": 20,
+    "condition": "new",
+    "identity_confidence": 0.94,
+    "evidence": [
+     "brand match: Knipex ('knipex')",
+     "part number candidate: 87 01 250"
+    ],
+    "missing_information": [
+     "model family"
+    ],
+    "category": "Tools / Manual tools"
+   },
+   "views": {
+    "salvage_cents": 410,
+    "buyback_cents": null,
+    "quick_cents": 3266,
+    "normal_cents": 3419,
+    "replacement_cents": null,
+    "p25_cents": 3266,
+    "p50_cents": 3419,
+    "p75_cents": 3660,
+    "sample_size": 5,
+    "sellers": 5,
+    "effective_sample_size": 4.9,
+    "dispersion": 0.115,
+    "confidence": 0.898,
+    "tier": 2,
+    "evidence_ids": [
+     "demo:k1:8701250:9",
+     "demo:k2:8701250:20",
+     "demo:k3:8701250:30",
+     "demo:k4:8701250:44",
+     "demo:k5:8701250:60"
+    ],
+    "as_of": "2026-11-30T21:55:12+00:00",
+    "warnings": [
+     "Salvage value estimated at 12% of normal resale"
+    ]
+   },
+   "costs": {
+    "bid_cents": 6000,
+    "premium_cents": 1080,
+    "vat_cents": 0,
+    "inbound_cents": 5050,
+    "handling_cents": 4000,
+    "payment_fee_cents": 135,
+    "other_cents": 0,
+    "landed_cents": 16265
+   },
+   "net_proceeds": 42.84,
+   "scenarios": [
+    {
+     "name": "pessimistic",
+     "net_proceeds_cents": 6232,
+     "profit_cents": -10033,
+     "roi": -0.6168,
+     "units_sold": 4,
+     "residual_cents": 6560,
+     "profit": -100.33,
+     "net_proceeds": 62.32
+    },
+    {
+     "name": "base",
+     "net_proceeds_cents": 4284,
+     "profit_cents": -11981,
+     "roi": -0.7366,
+     "units_sold": 9,
+     "residual_cents": 4510,
+     "profit": -119.81,
+     "net_proceeds": 42.84
+    },
+    {
+     "name": "optimistic",
+     "net_proceeds_cents": 3895,
+     "profit_cents": -12370,
+     "roi": -0.7605,
+     "units_sold": 10,
+     "residual_cents": 4100,
+     "profit": -123.7,
+     "net_proceeds": 38.95
+    }
+   ],
+   "sell_through": 0.45,
+   "demand_ratio": null,
+   "evidence_count": 5,
+   "evidence": [
+    {
+     "id": "demo:k2:8701250:20",
+     "source": "demo",
+     "kind": "CONFIRMED_SALE",
+     "title": "Knipex Cobra 87 01 250",
+     "price": 38.0,
+     "currency": "EUR",
+     "condition": "new",
+     "country": "de",
+     "date": "2026-11-10T21:55:12+00:00",
+     "url": "",
+     "verified": true
+    },
+    {
+     "id": "demo:k4:8701250:44",
+     "source": "demo",
+     "kind": "CONFIRMED_SALE",
+     "title": "Knipex Cobra 87 01 250",
+     "price": 36.0,
+     "currency": "EUR",
+     "condition": "new",
+     "country": "de",
+     "date": "2026-10-17T21:55:12+00:00",
+     "url": "",
+     "verified": true
+    },
+    {
+     "id": "demo:k1:8701250:9",
+     "source": "demo",
+     "kind": "CONFIRMED_SALE",
+     "title": "Knipex Cobra 87 01 250",
+     "price": 34.0,
+     "currency": "EUR",
+     "condition": "new",
+     "country": "de",
+     "date": "2026-11-21T21:55:12+00:00",
+     "url": "",
+     "verified": true
+    },
+    {
+     "id": "demo:k5:8701250:60",
+     "source": "demo",
+     "kind": "CONFIRMED_SALE",
+     "title": "Knipex Cobra 87 01 250",
+     "price": 33.0,
+     "currency": "EUR",
+     "condition": "new",
+     "country": "de",
+     "date": "2026-10-01T21:55:12+00:00",
+     "url": "",
+     "verified": true
+    },
+    {
+     "id": "demo:k3:8701250:30",
+     "source": "demo",
+     "kind": "CONFIRMED_SALE",
+     "title": "Knipex Cobra 87 01 250",
+     "price": 31.0,
+     "currency": "EUR",
+     "condition": "new",
+     "country": "de",
+     "date": "2026-10-31T21:55:12+00:00",
+     "url": "",
+     "verified": true
+    }
+   ],
+   "gates": [
+    "profit below €75",
+    "ROI -74% below target 50%",
+    "no positive bid ceiling"
+   ],
+   "warnings": [
+    "Salvage value estimated at 12% of normal resale"
+   ],
+   "reasons": [],
+   "images": [],
+   "auction_name": "Synthetic demo auction",
+   "category": "Tools / Manual tools",
+   "computed_at": "2026-11-30T21:55:12+00:00"
+  },
+  {
+   "id": "demo:5:resale",
+   "status": "DISCOVERY",
+   "strategy": "resale",
+   "score": 23.2,
+   "title": "Siemens S7-1200 PLC module",
+   "url": "https://example.invalid/demo",
+   "source": "demo",
+   "country": "de",
+   "city": "Demo City",
+   "closing_at": "2026-12-01T05:55:12+00:00",
+   "hours_left": 8.0,
+   "current_bid": 120.0,
+   "next_bid": 125.0,
+   "max_bid": 0.0,
+   "max_bid_raw": 0.0,
+   "profit": 0.0,
+   "roi": 0.0,
+   "headroom": 0.0,
+   "confidence": 0.1,
+   "identification_confidence": 0.66,
+   "score_parts": {
+    "valuation": 0.1,
+    "identification": 0.66,
+    "velocity": 0.45,
+    "logistics": 0.94
+   },
+   "quantity": 1,
+   "condition": "unknown",
+   "product": {
+    "brand": "Siemens",
+    "family": "S7-1200",
+    "mpn": null,
+    "candidate_mpns": [],
+    "quantity_min": 1,
+    "quantity_max": 1,
+    "condition": "unknown",
+    "identity_confidence": 0.66,
+    "evidence": [
+     "brand match: Siemens ('siemens')",
+     "model family: S7-1200"
+    ],
+    "missing_information": [
+     "exact part number (MPN)",
+     "condition"
+    ],
+    "category": "Industrial / Automation"
+   },
+   "views": {
+    "salvage_cents": null,
+    "buyback_cents": null,
+    "quick_cents": null,
+    "normal_cents": null,
+    "replacement_cents": null,
+    "p25_cents": null,
+    "p50_cents": null,
+    "p75_cents": null,
+    "sample_size": 0,
+    "sellers": 0,
+    "effective_sample_size": 0.0,
+    "dispersion": 0.0,
+    "confidence": 0.1,
+    "tier": 7,
+    "evidence_ids": [],
+    "as_of": "2026-11-30T21:55:12+00:00",
+    "warnings": [
+     "No comparable market evidence",
+     "Only 0 comparable(s); minimum is 5"
+    ]
+   },
+   "costs": {
+    "bid_cents": 12000,
+    "premium_cents": 2160,
+    "vat_cents": 0,
+    "inbound_cents": 2627,
+    "handling_cents": 200,
+    "payment_fee_cents": 269,
+    "other_cents": 0,
+    "landed_cents": 17256
+   },
+   "net_proceeds": 0.0,
+   "scenarios": [
+    {
+     "name": "pessimistic",
+     "net_proceeds_cents": 0,
+     "profit_cents": -17256,
+     "roi": -1.0,
+     "units_sold": 0,
+     "residual_cents": 0,
+     "profit": -172.56,
+     "net_proceeds": 0.0
+    },
+    {
+     "name": "base",
+     "net_proceeds_cents": 0,
+     "profit_cents": -17256,
+     "roi": -1.0,
+     "units_sold": 0,
+     "residual_cents": 0,
+     "profit": -172.56,
+     "net_proceeds": 0.0
+    },
+    {
+     "name": "optimistic",
+     "net_proceeds_cents": 0,
+     "profit_cents": -17256,
+     "roi": -1.0,
+     "units_sold": 1,
+     "residual_cents": 0,
+     "profit": -172.56,
+     "net_proceeds": 0.0
+    }
+   ],
+   "sell_through": 0.45,
+   "demand_ratio": null,
+   "evidence_count": 0,
+   "evidence": [
+    {
+     "id": "demo:quote:siemens",
+     "source": "demo",
+     "kind": "BUYBACK_QUOTE",
+     "title": "Synthetic dealer quote for 4x CPU 1214C",
+     "price": 190.0,
+     "currency": "EUR",
+     "condition": "used_untested",
+     "country": "",
+     "date": "2026-11-28T21:55:12+00:00",
+     "url": "",
+     "verified": true
+    },
+    {
+     "id": "demo:s3:6ES7214-1AG40-0XB0:21",
+     "source": "demo",
+     "kind": "CONFIRMED_SALE",
+     "title": "Siemens CPU 1214C 6ES7214-1AG40-0XB0",
+     "price": 268.0,
+     "currency": "EUR",
+     "condition": "used_tested",
+     "country": "de",
+     "date": "2026-11-09T21:55:12+00:00",
+     "url": "",
+     "verified": true
+    },
+    {
+     "id": "demo:s1:6ES7214-1AG40-0XB0:8",
+     "source": "demo",
+     "kind": "CONFIRMED_SALE",
+     "title": "Siemens CPU 1214C 6ES7214-1AG40-0XB0",
+     "price": 255.0,
+     "currency": "EUR",
+     "condition": "used_tested",
+     "country": "de",
+     "date": "2026-11-22T21:55:12+00:00",
+     "url": "",
+     "verified": true
+    },
+    {
+     "id": "demo:s5:6ES7214-1AG40-0XB0:45",
+     "source": "demo",
+     "kind": "CONFIRMED_SALE",
+     "title": "Siemens CPU 1214C 6ES7214-1AG40-0XB0",
+     "price": 249.0,
+     "currency": "EUR",
+     "condition": "used_tested",
+     "country": "de",
+     "date": "2026-10-16T21:55:12+00:00",
+     "url": "",
+     "verified": true
+    },
+    {
+     "id": "demo:s2:6ES7214-1AG40-0XB0:14",
+     "source": "demo",
+     "kind": "CONFIRMED_SALE",
+     "title": "Siemens CPU 1214C 6ES7214-1AG40-0XB0",
+     "price": 240.0,
+     "currency": "EUR",
+     "condition": "used_tested",
+     "country": "de",
+     "date": "2026-11-16T21:55:12+00:00",
+     "url": "",
+     "verified": true
+    },
+    {
+     "id": "demo:s4:6ES7214-1AG40-0XB0:30",
+     "source": "demo",
+     "kind": "CONFIRMED_SALE",
+     "title": "Siemens CPU 1214C 6ES7214-1AG40-0XB0",
+     "price": 232.0,
+     "currency": "EUR",
+     "condition": "used_tested",
+     "country": "de",
+     "date": "2026-10-31T21:55:12+00:00",
+     "url": "",
+     "verified": true
+    }
+   ],
+   "gates": [
+    "valuation confidence below policy minimum",
+    "no confirmed sale or buyer quote",
+    "profit below €75",
+    "ROI 0% below target 50%",
+    "no positive bid ceiling",
+    "no linked market evidence"
+   ],
+   "warnings": [
+    "No comparable market evidence",
+    "Only 0 comparable(s); minimum is 5",
+    "Not valued yet: no market evidence for this exact product"
+   ],
+   "reasons": [],
+   "images": [],
+   "auction_name": "Synthetic demo auction",
+   "category": "Industrial / Automation",
+   "computed_at": "2026-11-30T21:55:12+00:00"
+  },
+  {
+   "id": "demo:3:resale",
+   "status": "NEEDS_REVIEW",
+   "strategy": "resale",
+   "score": 18.1,
+   "title": "Pallet with various industrial components",
+   "url": "https://example.invalid/demo",
+   "source": "demo",
+   "country": "nl",
+   "city": "Demo City",
+   "closing_at": "2026-12-02T23:55:12+00:00",
+   "hours_left": 50.0,
+   "current_bid": 40.0,
+   "next_bid": 45.0,
+   "max_bid": 0.0,
+   "max_bid_raw": 0.0,
+   "profit": 0.0,
+   "roi": 0.0,
+   "headroom": 0.0,
+   "confidence": 0.1,
+   "identification_confidence": 0.15,
+   "score_parts": {
+    "valuation": 0.1,
+    "identification": 0.15,
+    "velocity": 0.45,
+    "logistics": 0.94
+   },
+   "quantity": 1,
+   "condition": "unknown",
+   "product": {
+    "brand": "",
+    "family": "",
+    "mpn": null,
+    "candidate_mpns": [],
+    "quantity_min": 1,
+    "quantity_max": 1,
+    "condition": "unknown",
+    "identity_confidence": 0.15,
+    "evidence": [],
+    "missing_information": [
+     "manufacturer",
+     "exact part number (MPN)",
+     "model family",
+     "condition"
+    ],
+    "category": "Bulk trade / Batches"
+   },
+   "views": {
+    "salvage_cents": null,
+    "buyback_cents": null,
+    "quick_cents": null,
+    "normal_cents": null,
+    "replacement_cents": null,
+    "p25_cents": null,
+    "p50_cents": null,
+    "p75_cents": null,
+    "sample_size": 0,
+    "sellers": 0,
+    "effective_sample_size": 0.0,
+    "dispersion": 0.0,
+    "confidence": 0.1,
+    "tier": 7,
+    "evidence_ids": [],
+    "as_of": "2026-11-30T21:55:12+00:00",
+    "warnings": [
+     "No comparable market evidence",
+     "Only 0 comparable(s); minimum is 5"
+    ]
+   },
+   "costs": {
+    "bid_cents": 4000,
+    "premium_cents": 720,
+    "vat_cents": 0,
+    "inbound_cents": 2627,
+    "handling_cents": 200,
+    "payment_fee_cents": 90,
+    "other_cents": 0,
+    "landed_cents": 7637
+   },
+   "net_proceeds": 0.0,
+   "scenarios": [
+    {
+     "name": "pessimistic",
+     "net_proceeds_cents": 0,
+     "profit_cents": -7637,
+     "roi": -1.0,
+     "units_sold": 0,
+     "residual_cents": 0,
+     "profit": -76.37,
+     "net_proceeds": 0.0
+    },
+    {
+     "name": "base",
+     "net_proceeds_cents": 0,
+     "profit_cents": -7637,
+     "roi": -1.0,
+     "units_sold": 0,
+     "residual_cents": 0,
+     "profit": -76.37,
+     "net_proceeds": 0.0
+    },
+    {
+     "name": "optimistic",
+     "net_proceeds_cents": 0,
+     "profit_cents": -7637,
+     "roi": -1.0,
+     "units_sold": 1,
+     "residual_cents": 0,
+     "profit": -76.37,
+     "net_proceeds": 0.0
+    }
+   ],
+   "sell_through": 0.45,
+   "demand_ratio": null,
+   "evidence_count": 0,
+   "evidence": [],
+   "gates": [
+    "product identity too uncertain",
+    "mixed lot needs manual decomposition",
+    "valuation confidence below policy minimum",
+    "no confirmed sale or buyer quote",
+    "profit below €75",
+    "ROI 0% below target 50%",
+    "no positive bid ceiling",
+    "no linked market evidence"
+   ],
+   "warnings": [
+    "No comparable market evidence",
+    "Only 0 comparable(s); minimum is 5",
+    "Not valued yet: no market evidence for this exact product"
+   ],
+   "reasons": [],
+   "images": [],
+   "auction_name": "Synthetic demo auction",
+   "category": "Bulk trade / Batches",
+   "computed_at": "2026-11-30T21:55:12+00:00"
+  }
+ ]
+}

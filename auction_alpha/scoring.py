@@ -86,10 +86,10 @@ def evaluate_gates(
     # Distinguish "worth watching" from "cannot value" and "blocked".
     if opp.next_bid_cents is not None and opp.max_bid_cents and opp.next_bid_cents > opp.max_bid_cents:
         return failures, warnings, "WATCHING"
-    if opp.valuation_confidence < 0.3 or opp.identification_confidence < 0.35:
+    if opp.identification_confidence < 0.35 or mixed_lot:
         return failures, warnings, "NEEDS_REVIEW"
-    if mixed_lot:
-        return failures, warnings, "NEEDS_REVIEW"
-    if opp.profit_cents > 0 and opp.roi > 0:
+    if opp.evidence_count and opp.profit_cents > 0:
         return failures, warnings, "VALUED"
-    return failures, warnings, "REJECTED"
+    if opp.evidence_count:
+        return failures, warnings, "REJECTED"
+    return failures, warnings, "NEEDS_REVIEW"

@@ -14,6 +14,18 @@ on:
       details:
         description: "Max lot detail pages"
         default: "40"
+      all:
+        description: "Discover the full auction catalog (all auctions)"
+        default: "false"
+      max_auctions:
+        description: "Max auctions to walk in --all mode"
+        default: "200"
+      auction_pages:
+        description: "Lot pages per auction in --all mode"
+        default: "1"
+      all_regions:
+        description: "Keep lots outside the target collection region"
+        default: "false"
 
 permissions:
   contents: write
@@ -49,6 +61,10 @@ jobs:
           python -m auction_alpha.cli run \
             --pages "${{ github.event.inputs.pages || '1' }}" \
             --details "${{ github.event.inputs.details || '40' }}" \
+            ${{ github.event.inputs.all == 'true' && '--all' || '' }} \
+            --max-auctions "${{ github.event.inputs.max_auctions || '200' }}" \
+            --auction-pages "${{ github.event.inputs.auction_pages || '1' }}" \
+            ${{ github.event.inputs.all_regions == 'true' && '--all-regions' || '' }} \
             --retail --retail-queries 12 \
             --ebay --ebay-queries 12
 

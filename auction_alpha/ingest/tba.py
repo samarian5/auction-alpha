@@ -105,13 +105,102 @@ class TbaAdapter:
         url = f"{self.base_url}/{self.locale}/a/{slug}?{urlencode({'page': page})}"
         data = self._next_data(url, ttl=900)
         props = data["props"]["pageProps"]
-        for key in ("lotsData", "auctionLots", "lots"):
-            obj = props.get(key)
-            if isinstance(obj, dict) and (obj.get("results") or obj.get("lots")):
-                return obj.get("results") or obj.get("lots"), obj.get("totalSize") or obj.get("total")
-            if isinstance(obj, list) and obj:
-                return obj, props.get("totalSize")
-        return [], 0
+        listing = props.get("auctionListing") or {}
+        ip = listing.get("initialPage") or {}
+        results = ip.get("items") or []
+        total = ip.get("totalCount")
+        return results, total
+
+    def list_auctions(self, max_pages: int = 20, max_auctions: int = 1000) -> list[dict[str, Any]]:
+        """Every live auction on the host (paginated, robots-allowed)."""
+        out: list[dict[str, Any]] = []
+        seen: set[str] = set()
+        for page in range(1, max_pages + 1):
+            url = f"{self.base_url}/{self.locale}/auctions?{urlencode({'page': page})}"
+            data = self._next_data(url, ttl=1800)
+            ip = (data["props"]["pageProps"].get("allAuctionsListing") or {}).get("initialPage") or {}
+            items = ip.get("items") or []
+            if not items:
+                break
+            for it in items:
+                key = it.get("urlSlug") or it.get("displayId") or it.get("id")
+                if not key or key in seen:
+                    continue
+                seen.add(key)
+                out.append(it)
+                if len(out) >= max_auctions:
+                    return out
+            total = ip.get("totalCount")
+            if total and len(out) >= int(total):
+                break
+        return out
+
+    def iter_auction_lots(
+        self, slug: str, max_pages: int = 3, max_lots: int = 500
+    ) -> Iterable[dict[str, Any]]:
+        seen = 0
+        for page in range(1, max_pages + 1):
+            results, total = self.auction_page(slug, page)
+            if not results:
+                return
+            for row in results:
+                yield row
+                seen += 1
+                if seen >= max_lots:
+                    return
+            if total and seen >= int(total):
+                return
+
+    def discover_all(
+        self,
+        max_auctions: int = 500,
+        max_pages_per_auction: int = 1,
+        max_lots_per_auction: int = 200,
+        max_lots: int = 50000,
+        category_targets: list[dict[str, Any]] | None = None,
+        max_pages_per_category: int = 1,
+        include_categories: bool = True,
+    ) -> list[dict[str, Any]]:
+        """Full-catalog discovery: every live auction, plus (optionally) target categories."""
+        rows: list[dict] = []
+        seen: set[str] = set()
+
+        def add(row: dict, tag: str) -> bool:
+            key = row.get("displayId") or row.get("id")
+            if not key or key in seen:
+                return False
+            seen.add(key)
+            row["_discovery"] = tag
+            rows.append(row)
+            return len(rows) < max_lots
+
+        for auction in self.list_auctions(max_auctions=max_auctions):
+            slug = auction.get("urlSlug")
+            if not slug:
+                continue
+            try:
+                for row in self.iter_auction_lots(
+                    slug, max_pages=max_pages_per_auction, max_lots=max_lots_per_auction
+                ):
+                    if not add(row, "auction"):
+                        return rows
+            except Exception as exc:
+                log.warning("%s: auction %s failed: %s", self.source, slug, exc)
+            if len(rows) >= max_lots:
+                return rows
+
+        if include_categories and category_targets:
+            for cat in self.find_categories(category_targets):
+                try:
+                    for row in self.iter_category_lots(
+                        cat["slug"], max_pages=max_pages_per_category, max_lots=max_lots_per_auction
+                    ):
+                        add(row, "category")
+                        if len(rows) >= max_lots:
+                            return rows
+                except Exception as exc:
+                    log.warning("%s: category %s failed: %s", self.source, cat["title"], exc)
+        return rows
 
     def iter_category_lots(
         self, slug: str, max_pages: int = 3, max_lots: int = 500
