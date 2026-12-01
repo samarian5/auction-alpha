@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-01T10:04:17+00:00",
+  "generated_at": "2026-12-01T11:49:55+00:00",
   "model_version": "0.1.0",
   "currency": "EUR",
   "horizon_days": 90,
@@ -11,30 +11,50 @@
   "evidence_policy": "ACTIONABLE requires confirmed sale or verified buyer quote"
  },
  "stats": {
-  "lots": 15139,
+  "lots": 19097,
   "shown": 400,
   "actionable": 0,
   "review": 0,
   "watching": 0,
   "valued": 1,
-  "discovery": 389,
-  "rejected": 10,
+  "discovery": 388,
+  "rejected": 11,
   "capital_at_ceilings": 0,
   "expected_profit": 0,
   "median_confidence": 0.1,
   "status_counts": {
-   "REJECTED": 10,
+   "REJECTED": 11,
    "VALUED": 1,
-   "DISCOVERY": 389
+   "DISCOVERY": 388
   },
   "sources": {
-   "troostwijk": 244,
-   "vavato": 60,
-   "surplex": 96
+   "troostwijk": 318,
+   "vavato": 54,
+   "surplex": 28
   },
-  "auctions": 374
+  "auctions": 471
  },
  "top": [
+  {
+   "id": "troostwijk:A1-50471-13:resale",
+   "title": "Fluke Dual Display 45 Digital Multimeter",
+   "max_bid": 0.0,
+   "profit": -227.42,
+   "roi": -0.9774,
+   "score": 29.0,
+   "status": "REJECTED",
+   "closing_at": "2026-12-03T18:39:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-50471-25:resale",
+   "title": "FLUKE 1507 Insulation Resistance Tester",
+   "max_bid": 0.0,
+   "profit": -311.59,
+   "roi": -0.9834,
+   "score": 29.0,
+   "status": "REJECTED",
+   "closing_at": "2026-12-03T19:23:00+00:00"
+  },
   {
    "id": "troostwijk:A1-47884-145:resale",
    "title": "Makita DMP180Z Compressor on battery",
@@ -114,26 +134,6 @@
    "score": 26.2,
    "status": "REJECTED",
    "closing_at": "2026-12-03T18:26:00+00:00"
-  },
-  {
-   "id": "vavato:A1-52339-81:resale",
-   "title": "Fluke 922 Airflow Meter",
-   "max_bid": 0.0,
-   "profit": -241.82,
-   "roi": -0.8998,
-   "score": 26.2,
-   "status": "REJECTED",
-   "closing_at": "2026-12-09T09:34:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-50471-25:resale",
-   "title": "FLUKE 1507 Insulation Resistance Tester",
-   "max_bid": 0.0,
-   "profit": -289.92,
-   "roi": -0.915,
-   "score": 26.2,
-   "status": "REJECTED",
-   "closing_at": "2026-12-03T19:23:00+00:00"
   }
  ]
 }
