@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-01T08:29:37+00:00",
+  "generated_at": "2026-12-01T09:06:43+00:00",
   "model_version": "0.1.0",
   "currency": "EUR",
   "horizon_days": 90,
@@ -11,44 +11,56 @@
   "evidence_policy": "ACTIONABLE requires confirmed sale or verified buyer quote"
  },
  "stats": {
-  "lots": 1895,
+  "lots": 12191,
   "shown": 400,
   "actionable": 0,
-  "review": 0,
+  "review": 13,
   "watching": 0,
-  "valued": 0,
-  "discovery": 396,
-  "rejected": 4,
+  "valued": 1,
+  "discovery": 377,
+  "rejected": 9,
   "capital_at_ceilings": 0,
   "expected_profit": 0,
   "median_confidence": 0.1,
   "status_counts": {
-   "REJECTED": 4,
-   "DISCOVERY": 396
+   "REJECTED": 9,
+   "VALUED": 1,
+   "DISCOVERY": 377,
+   "NEEDS_REVIEW": 13
   },
   "sources": {
-   "vavato": 92,
-   "troostwijk": 276,
-   "surplex": 32
+   "troostwijk": 225,
+   "vavato": 77,
+   "surplex": 98
   }
  },
  "top": [
   {
-   "id": "vavato:A1-47884-145:resale",
+   "id": "troostwijk:A1-47884-145:resale",
    "title": "Makita DMP180Z Compressor on battery",
    "max_bid": 0.0,
-   "profit": -80.45,
-   "roi": -0.9102,
+   "profit": -83.72,
+   "roi": -0.9472,
    "score": 28.2,
    "status": "REJECTED",
    "closing_at": "2026-12-01T19:14:00+00:00"
   },
   {
-   "id": "vavato:A1-47884-116:resale",
+   "id": "vavato:A1-47884-131:resale",
    "title": "Makita DMP180Z Compressor on battery",
    "max_bid": 0.0,
    "profit": -92.48,
    "roi": -0.9209,
+   "score": 28.2,
+   "status": "REJECTED",
+   "closing_at": "2026-12-01T20:35:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-47884-116:resale",
+   "title": "Makita DMP180Z Compressor on battery",
+   "max_bid": 0.0,
+   "profit": -95.75,
+   "roi": -0.9535,
    "score": 28.2,
    "status": "REJECTED",
    "closing_at": "2026-12-01T19:25:00+00:00"
@@ -57,8 +69,8 @@
    "id": "troostwijk:A1-47884-132:resale",
    "title": "Makita DGA452Z Battery grinder / angle grinder",
    "max_bid": 0.0,
-   "profit": -127.09,
-   "roi": -0.9311,
+   "profit": -130.96,
+   "roi": -0.9595,
    "score": 28.2,
    "status": "REJECTED",
    "closing_at": "2026-12-01T18:09:00+00:00"
@@ -67,71 +79,61 @@
    "id": "troostwijk:A1-47884-149:resale",
    "title": "Makita DGA452Z Battery grinder / angle grinder",
    "max_bid": 0.0,
-   "profit": -127.09,
-   "roi": -0.9311,
+   "profit": -130.96,
+   "roi": -0.9595,
    "score": 28.2,
    "status": "REJECTED",
    "closing_at": "2026-12-01T18:12:00+00:00"
   },
   {
-   "id": "troostwijk:A1-51911-294:resale",
-   "title": "TOPCON DT-10SP Digital Theodolite",
+   "id": "troostwijk:A1-47884-126:resale",
+   "title": "Makita DGA452Z Battery grinder / angle grinder",
    "max_bid": 0.0,
-   "profit": 0.0,
-   "roi": 0.0,
-   "score": 25.4,
-   "status": "DISCOVERY",
-   "closing_at": "2026-12-01T15:44:00+00:00"
+   "profit": -130.96,
+   "roi": -0.9595,
+   "score": 28.2,
+   "status": "REJECTED",
+   "closing_at": "2026-12-01T20:03:00+00:00"
   },
   {
-   "id": "troostwijk:A1-51911-197:resale",
-   "title": "Nikon NE-10L Digital Theodolite",
-   "max_bid": 0.0,
-   "profit": 0.0,
-   "roi": 0.0,
-   "score": 25.4,
-   "status": "DISCOVERY",
-   "closing_at": "2026-12-01T16:13:00+00:00"
+   "id": "vavato:A1-52339-144:resale",
+   "title": "Fluke Miscellaneous Measuring Equipment (4x)",
+   "max_bid": 105.0,
+   "profit": 62.87,
+   "roi": 0.3234,
+   "score": 26.6,
+   "status": "VALUED",
+   "closing_at": "2026-12-09T09:09:00+00:00"
   },
   {
-   "id": "troostwijk:A1-51911-293:resale",
-   "title": "Nikon NE-20S Digital Theodolite",
+   "id": "troostwijk:A1-51227-33:resale",
+   "title": "Fluke 1652C Installation Test Device",
    "max_bid": 0.0,
-   "profit": 0.0,
-   "roi": 0.0,
-   "score": 25.4,
-   "status": "DISCOVERY",
-   "closing_at": "2026-12-01T16:41:00+00:00"
+   "profit": -241.82,
+   "roi": -0.8998,
+   "score": 26.2,
+   "status": "REJECTED",
+   "closing_at": "2026-12-03T18:26:00+00:00"
   },
   {
-   "id": "troostwijk:A1-52109-58:resale",
-   "title": "Bosch Professional GLM40 Rangefinder",
+   "id": "vavato:A1-52339-81:resale",
+   "title": "Fluke 922 Airflow Meter",
    "max_bid": 0.0,
-   "profit": 0.0,
-   "roi": 0.0,
-   "score": 25.4,
-   "status": "DISCOVERY",
-   "closing_at": "2026-12-02T11:31:00+00:00"
+   "profit": -241.82,
+   "roi": -0.8998,
+   "score": 26.2,
+   "status": "REJECTED",
+   "closing_at": "2026-12-09T09:34:00+00:00"
   },
   {
-   "id": "troostwijk:A1-51581-47:resale",
-   "title": "Mitutoyo 368-369 3-point inner micrometer",
+   "id": "vavato:A1-52339-135:resale",
+   "title": "Fluke 1663 Multifunction Installation Tester",
    "max_bid": 0.0,
-   "profit": 0.0,
-   "roi": 0.0,
-   "score": 25.4,
-   "status": "DISCOVERY",
-   "closing_at": "2026-12-02T18:19:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-51271-112:resale",
-   "title": "2025 Milwaukee M18 FSAG125XB Angle grinder",
-   "max_bid": 0.0,
-   "profit": 0.0,
-   "roi": 0.0,
-   "score": 25.4,
-   "status": "DISCOVERY",
-   "closing_at": "2026-12-01T13:03:00+00:00"
+   "profit": -518.38,
+   "roi": -0.9506,
+   "score": 26.2,
+   "status": "REJECTED",
+   "closing_at": "2026-12-09T09:17:00+00:00"
   }
  ]
 }

@@ -1,34 +1,34 @@
-# Auction Alpha — 2026-12-01 08:29 UTC
+# Auction Alpha — 2026-12-01 09:06 UTC
 
-1895 lots evaluated · **0 actionable** · 0 need review · 0 watching
+12191 lots evaluated · **0 actionable** · 13 need review · 0 watching
 
-1. **Makita DMP180Z Compressor on battery** — REJECTED · score 28 · bid €50 → ceiling €0 · profit €-80 (-91%) · conf 28%
-   - Inferred from cheapest retail offer (EUR 82) at 85% of new price for condition 'new'; no transaction evidence; Salvage value estimated at 12% of normal resale
-   - https://www.vavato.com/en/l/makita-dmp180z-compressor-on-battery-A1-47884-145
+1. **Makita DMP180Z Compressor on battery** — REJECTED · score 28 · bid €50 → ceiling €0 · profit €-84 (-95%) · conf 28%
+   - Inferred from cheapest retail offer (EUR 82) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
+   - https://www.troostwijkauctions.com/en/l/makita-dmp180z-compressor-on-battery-A1-47884-145
 2. **Makita DMP180Z Compressor on battery** — REJECTED · score 28 · bid €60 → ceiling €0 · profit €-92 (-92%) · conf 28%
    - Inferred from cheapest retail offer (EUR 82) at 85% of new price for condition 'new'; no transaction evidence; Salvage value estimated at 12% of normal resale
-   - https://www.vavato.com/en/l/makita-dmp180z-compressor-on-battery-A1-47884-116
-3. **Makita DGA452Z Battery grinder / angle grinder** — REJECTED · score 28 · bid €90 → ceiling €0 · profit €-127 (-93%) · conf 28%
-   - Inferred from cheapest retail offer (EUR 97) at 85% of new price for condition 'new'; no transaction evidence; Salvage value estimated at 12% of normal resale
+   - https://www.vavato.com/en/l/makita-dmp180z-compressor-on-battery-A1-47884-131
+3. **Makita DMP180Z Compressor on battery** — REJECTED · score 28 · bid €60 → ceiling €0 · profit €-96 (-95%) · conf 28%
+   - Inferred from cheapest retail offer (EUR 82) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
+   - https://www.troostwijkauctions.com/en/l/makita-dmp180z-compressor-on-battery-A1-47884-116
+4. **Makita DGA452Z Battery grinder / angle grinder** — REJECTED · score 28 · bid €90 → ceiling €0 · profit €-131 (-96%) · conf 28%
+   - Inferred from cheapest retail offer (EUR 97) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
    - https://www.troostwijkauctions.com/en/l/makita-dga452z-battery-grinder-angle-grinder-A1-47884-132
-4. **Makita DGA452Z Battery grinder / angle grinder** — REJECTED · score 28 · bid €90 → ceiling €0 · profit €-127 (-93%) · conf 28%
-   - Inferred from cheapest retail offer (EUR 97) at 85% of new price for condition 'new'; no transaction evidence; Salvage value estimated at 12% of normal resale
+5. **Makita DGA452Z Battery grinder / angle grinder** — REJECTED · score 28 · bid €90 → ceiling €0 · profit €-131 (-96%) · conf 28%
+   - Inferred from cheapest retail offer (EUR 97) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
    - https://www.troostwijkauctions.com/en/l/makita-dga452z-battery-grinder-angle-grinder-A1-47884-149
-5. **TOPCON DT-10SP Digital Theodolite** — DISCOVERY · score 25 · bid €10 → ceiling €0 · profit €0 (0%) · conf 10%
-   - No comparable market evidence; Only 0 comparable(s); minimum is 5
-   - https://www.troostwijkauctions.com/en/l/topcon-dt-10sp-digital-theodolite-A1-51911-294
-6. **Nikon NE-10L Digital Theodolite** — DISCOVERY · score 25 · bid €10 → ceiling €0 · profit €0 (0%) · conf 10%
-   - No comparable market evidence; Only 0 comparable(s); minimum is 5
-   - https://www.troostwijkauctions.com/en/l/nikon-ne-10l-digital-theodolite-A1-51911-197
-7. **Nikon NE-20S Digital Theodolite** — DISCOVERY · score 25 · bid €10 → ceiling €0 · profit €0 (0%) · conf 10%
-   - No comparable market evidence; Only 0 comparable(s); minimum is 5
-   - https://www.troostwijkauctions.com/en/l/nikon-ne-20s-digital-theodolite-A1-51911-293
-8. **Bosch Professional GLM40 Rangefinder** — DISCOVERY · score 25 · bid €20 → ceiling €0 · profit €0 (0%) · conf 10%
-   - No comparable market evidence; Only 0 comparable(s); minimum is 5
-   - https://www.troostwijkauctions.com/en/l/bosch-professional-glm40-rangefinder-A1-52109-58
-9. **Mitutoyo 368-369 3-point inner micrometer** — DISCOVERY · score 25 · bid €20 → ceiling €0 · profit €0 (0%) · conf 10%
-   - No comparable market evidence; Only 0 comparable(s); minimum is 5
-   - https://www.troostwijkauctions.com/en/l/mitutoyo-368-369-3-point-inner-micrometer-A1-51581-47
-10. **2025 Milwaukee M18 FSAG125XB Angle grinder** — DISCOVERY · score 25 · bid €55 → ceiling €0 · profit €0 (0%) · conf 10%
-   - No comparable market evidence; Only 0 comparable(s); minimum is 5
-   - https://www.troostwijkauctions.com/en/l/2025-milwaukee-m18-fsag125xb-angle-grinder-A1-51271-112
+6. **Makita DGA452Z Battery grinder / angle grinder** — REJECTED · score 28 · bid €90 → ceiling €0 · profit €-131 (-96%) · conf 28%
+   - Inferred from cheapest retail offer (EUR 97) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
+   - https://www.troostwijkauctions.com/en/l/makita-dga452z-battery-grinder-angle-grinder-A1-47884-126
+7. **Fluke Miscellaneous Measuring Equipment (4x)** — VALUED · score 27 · bid €130 → ceiling €105 · profit €63 (32%) · conf 30%
+   - Inferred from cheapest retail offer (EUR 472) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
+   - https://www.vavato.com/en/l/fluke-miscellaneous-measuring-equipment-%284x%29-A1-52339-144
+8. **Fluke 1652C Installation Test Device** — REJECTED · score 26 · bid €200 → ceiling €0 · profit €-242 (-90%) · conf 30%
+   - Inferred from cheapest retail offer (EUR 472) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
+   - https://www.troostwijkauctions.com/en/l/fluke-1652c-installation-test-device-A1-51227-33
+9. **Fluke 922 Airflow Meter** — REJECTED · score 26 · bid €200 → ceiling €0 · profit €-242 (-90%) · conf 30%
+   - Inferred from cheapest retail offer (EUR 472) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
+   - https://www.vavato.com/en/l/fluke-922-airflow-meter-A1-52339-81
+10. **Fluke 1663 Multifunction Installation Tester** — REJECTED · score 26 · bid €430 → ceiling €0 · profit €-518 (-95%) · conf 30%
+   - Inferred from cheapest retail offer (EUR 472) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
+   - https://www.vavato.com/en/l/fluke-1663-multifunction-installation-tester-A1-52339-135
