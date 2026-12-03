@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-03T04:11:51+00:00",
+  "generated_at": "2026-12-03T15:12:02+00:00",
   "model_version": "0.1.0",
   "currency": "EUR",
   "horizon_days": 90,
@@ -11,7 +11,7 @@
   "evidence_policy": "ACTIONABLE requires confirmed sale or verified buyer quote"
  },
  "stats": {
-  "lots": 24855,
+  "lots": 23524,
   "shown": 400,
   "actionable": 0,
   "review": 0,
@@ -28,11 +28,11 @@
    "DISCOVERY": 388
   },
   "sources": {
-   "vavato": 50,
-   "troostwijk": 217,
-   "surplex": 133
+   "vavato": 45,
+   "troostwijk": 219,
+   "surplex": 136
   },
-  "auctions": 406
+  "auctions": 382
  },
  "top": [
   {
@@ -49,8 +49,8 @@
    "id": "troostwijk:A1-50471-13:resale",
    "title": "Fluke Dual Display 45 Digital Multimeter",
    "max_bid": 0.0,
-   "profit": -227.42,
-   "roi": -0.9774,
+   "profit": -239.45,
+   "roi": -0.9785,
    "score": 29.0,
    "status": "REJECTED",
    "closing_at": "2026-12-03T18:39:00+00:00"

@@ -1,11 +1,11 @@
-# Auction Alpha — 2026-12-03 04:11 UTC
+# Auction Alpha — 2026-12-03 15:12 UTC
 
-24855 lots evaluated · **0 actionable** · 0 need review · 0 watching
+23524 lots evaluated · **0 actionable** · 0 need review · 0 watching
 
 1. **Fluke - 175 - Multimeter** — REJECTED · score 29 · bid €100 → ceiling €0 · profit €-146 (-98%) · conf 30%
    - Inferred from cheapest retail offer (EUR 51) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
    - https://www.vavato.com/en/l/fluke-175-multimeter-A1-52682-130
-2. **Fluke Dual Display 45 Digital Multimeter** — REJECTED · score 29 · bid €170 → ceiling €0 · profit €-227 (-98%) · conf 30%
+2. **Fluke Dual Display 45 Digital Multimeter** — REJECTED · score 29 · bid €180 → ceiling €0 · profit €-239 (-98%) · conf 30%
    - Inferred from cheapest retail offer (EUR 92) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
    - https://www.troostwijkauctions.com/en/l/fluke-dual-display-45-digital-multimeter-A1-50471-13
 3. **FLUKE 1507 Insulation Resistance Tester** — REJECTED · score 29 · bid €240 → ceiling €0 · profit €-312 (-98%) · conf 30%
