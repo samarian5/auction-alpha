@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-02T10:56:36+00:00",
+  "generated_at": "2026-12-03T04:11:51+00:00",
   "model_version": "0.1.0",
   "currency": "EUR",
   "horizon_days": 90,
@@ -11,30 +11,40 @@
   "evidence_policy": "ACTIONABLE requires confirmed sale or verified buyer quote"
  },
  "stats": {
-  "lots": 16722,
+  "lots": 24855,
   "shown": 400,
   "actionable": 0,
   "review": 0,
   "watching": 0,
   "valued": 1,
-  "discovery": 394,
-  "rejected": 5,
+  "discovery": 388,
+  "rejected": 11,
   "capital_at_ceilings": 0,
   "expected_profit": 0,
   "median_confidence": 0.1,
   "status_counts": {
-   "REJECTED": 5,
+   "REJECTED": 11,
    "VALUED": 1,
-   "DISCOVERY": 394
+   "DISCOVERY": 388
   },
   "sources": {
-   "troostwijk": 286,
-   "vavato": 46,
-   "surplex": 68
+   "vavato": 50,
+   "troostwijk": 217,
+   "surplex": 133
   },
-  "auctions": 426
+  "auctions": 406
  },
  "top": [
+  {
+   "id": "vavato:A1-52682-130:resale",
+   "title": "Fluke - 175 - Multimeter",
+   "max_bid": 0.0,
+   "profit": -145.62,
+   "roi": -0.9805,
+   "score": 29.0,
+   "status": "REJECTED",
+   "closing_at": "2026-12-10T14:40:00+00:00"
+  },
   {
    "id": "troostwijk:A1-50471-13:resale",
    "title": "Fluke Dual Display 45 Digital Multimeter",
@@ -56,6 +66,56 @@
    "closing_at": "2026-12-03T19:23:00+00:00"
   },
   {
+   "id": "vavato:A1-52682-133:resale",
+   "title": "Fluke - ESA615 - Electrical safety analyzer",
+   "max_bid": 0.0,
+   "profit": -1222.2,
+   "roi": -0.9931,
+   "score": 29.0,
+   "status": "REJECTED",
+   "closing_at": "2026-12-10T13:53:00+00:00"
+  },
+  {
+   "id": "vavato:A1-52682-134:resale",
+   "title": "Fluke - ESA615 - Electrical safety analyzer",
+   "max_bid": 0.0,
+   "profit": -1222.2,
+   "roi": -0.9931,
+   "score": 29.0,
+   "status": "REJECTED",
+   "closing_at": "2026-12-10T14:01:00+00:00"
+  },
+  {
+   "id": "vavato:A1-52682-135:resale",
+   "title": "Fluke - ESA615 - Electrical safety analyzer",
+   "max_bid": 0.0,
+   "profit": -1222.2,
+   "roi": -0.9931,
+   "score": 29.0,
+   "status": "REJECTED",
+   "closing_at": "2026-12-10T14:05:00+00:00"
+  },
+  {
+   "id": "vavato:A1-52682-136:resale",
+   "title": "Fluke - ESA615 - Electrical safety analyzer",
+   "max_bid": 0.0,
+   "profit": -1222.2,
+   "roi": -0.9931,
+   "score": 29.0,
+   "status": "REJECTED",
+   "closing_at": "2026-12-10T14:08:00+00:00"
+  },
+  {
+   "id": "vavato:A1-52682-131:resale",
+   "title": "Fluke - 54 IIB - Thermometer",
+   "max_bid": 0.0,
+   "profit": -322.57,
+   "roi": -0.9808,
+   "score": 28.8,
+   "status": "REJECTED",
+   "closing_at": "2026-12-10T13:21:00+00:00"
+  },
+  {
    "id": "vavato:A1-52339-144:resale",
    "title": "Fluke Miscellaneous Measuring Equipment (4x)",
    "max_bid": 105.0,
@@ -66,74 +126,14 @@
    "closing_at": "2026-12-09T09:09:00+00:00"
   },
   {
-   "id": "troostwijk:A1-51227-33:resale",
-   "title": "Fluke 1652C Installation Test Device",
-   "max_bid": 0.0,
-   "profit": -241.82,
-   "roi": -0.8998,
-   "score": 26.2,
-   "status": "REJECTED",
-   "closing_at": "2026-12-03T18:26:00+00:00"
-  },
-  {
-   "id": "vavato:A1-52339-81:resale",
-   "title": "Fluke 922 Airflow Meter",
-   "max_bid": 0.0,
-   "profit": -241.82,
-   "roi": -0.8998,
-   "score": 26.2,
-   "status": "REJECTED",
-   "closing_at": "2026-12-09T09:34:00+00:00"
-  },
-  {
-   "id": "vavato:A1-52339-135:resale",
-   "title": "Fluke 1663 Multifunction Installation Tester",
-   "max_bid": 0.0,
-   "profit": -518.38,
-   "roi": -0.9506,
-   "score": 26.2,
-   "status": "REJECTED",
-   "closing_at": "2026-12-09T09:17:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-52169-38:resale",
-   "title": "Festool TS 75 EQB-Plus Recessed Circular Saw",
+   "id": "vavato:A1-47429-2203:resale",
+   "title": "2012 Volkswagen Crafter 35 harness truck with Kuiper PLD – 163 hp – 201,411 km – 5,000 kg",
    "max_bid": 0.0,
    "profit": 0.0,
    "roi": 0.0,
-   "score": 26.0,
+   "score": 26.5,
    "status": "DISCOVERY",
-   "closing_at": "2026-12-08T14:42:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-52169-39:resale",
-   "title": "Festool TS 75 EQB-Plus Recessed Circular Saw",
-   "max_bid": 0.0,
-   "profit": 0.0,
-   "roi": 0.0,
-   "score": 26.0,
-   "status": "DISCOVERY",
-   "closing_at": "2026-12-08T15:09:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-52169-42:resale",
-   "title": "Festool PS 300 EQ Jigsaw",
-   "max_bid": 0.0,
-   "profit": 0.0,
-   "roi": 0.0,
-   "score": 26.0,
-   "status": "DISCOVERY",
-   "closing_at": "2026-12-08T15:03:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-52339-56:resale",
-   "title": "Fluke 709H Digital HART Process Calibrator",
-   "max_bid": 0.0,
-   "profit": 0.0,
-   "roi": 0.0,
-   "score": 26.0,
-   "status": "DISCOVERY",
-   "closing_at": "2026-12-09T10:27:00+00:00"
+   "closing_at": "2026-12-10T19:55:00+00:00"
   }
  ]
 }
