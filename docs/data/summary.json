@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-03T15:12:02+00:00",
+  "generated_at": "2026-12-04T08:55:27+00:00",
   "model_version": "0.1.0",
   "currency": "EUR",
   "horizon_days": 90,
@@ -11,28 +11,28 @@
   "evidence_policy": "ACTIONABLE requires confirmed sale or verified buyer quote"
  },
  "stats": {
-  "lots": 23524,
+  "lots": 22011,
   "shown": 400,
   "actionable": 0,
   "review": 0,
   "watching": 0,
   "valued": 1,
-  "discovery": 388,
-  "rejected": 11,
+  "discovery": 391,
+  "rejected": 8,
   "capital_at_ceilings": 0,
   "expected_profit": 0,
   "median_confidence": 0.1,
   "status_counts": {
-   "REJECTED": 11,
+   "REJECTED": 8,
    "VALUED": 1,
-   "DISCOVERY": 388
+   "DISCOVERY": 391
   },
   "sources": {
-   "vavato": 45,
-   "troostwijk": 219,
-   "surplex": 136
+   "vavato": 42,
+   "troostwijk": 227,
+   "surplex": 131
   },
-  "auctions": 382
+  "auctions": 352
  },
  "top": [
   {
@@ -46,24 +46,14 @@
    "closing_at": "2026-12-10T14:40:00+00:00"
   },
   {
-   "id": "troostwijk:A1-50471-13:resale",
-   "title": "Fluke Dual Display 45 Digital Multimeter",
+   "id": "vavato:A1-52682-131:resale",
+   "title": "Fluke - 54 IIB - Thermometer",
    "max_bid": 0.0,
-   "profit": -239.45,
-   "roi": -0.9785,
+   "profit": -322.57,
+   "roi": -0.9808,
    "score": 29.0,
    "status": "REJECTED",
-   "closing_at": "2026-12-03T18:39:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-50471-25:resale",
-   "title": "FLUKE 1507 Insulation Resistance Tester",
-   "max_bid": 0.0,
-   "profit": -311.59,
-   "roi": -0.9834,
-   "score": 29.0,
-   "status": "REJECTED",
-   "closing_at": "2026-12-03T19:23:00+00:00"
+   "closing_at": "2026-12-10T13:21:00+00:00"
   },
   {
    "id": "vavato:A1-52682-133:resale",
@@ -106,16 +96,6 @@
    "closing_at": "2026-12-10T14:08:00+00:00"
   },
   {
-   "id": "vavato:A1-52682-131:resale",
-   "title": "Fluke - 54 IIB - Thermometer",
-   "max_bid": 0.0,
-   "profit": -322.57,
-   "roi": -0.9808,
-   "score": 28.8,
-   "status": "REJECTED",
-   "closing_at": "2026-12-10T13:21:00+00:00"
-  },
-  {
    "id": "vavato:A1-52339-144:resale",
    "title": "Fluke Miscellaneous Measuring Equipment (4x)",
    "max_bid": 105.0,
@@ -134,6 +114,26 @@
    "score": 26.5,
    "status": "DISCOVERY",
    "closing_at": "2026-12-10T19:55:00+00:00"
+  },
+  {
+   "id": "vavato:A1-52339-81:resale",
+   "title": "Fluke 922 Airflow Meter",
+   "max_bid": 0.0,
+   "profit": -241.82,
+   "roi": -0.8998,
+   "score": 26.2,
+   "status": "REJECTED",
+   "closing_at": "2026-12-09T09:34:00+00:00"
+  },
+  {
+   "id": "vavato:A1-52339-135:resale",
+   "title": "Fluke 1663 Multifunction Installation Tester",
+   "max_bid": 0.0,
+   "profit": -566.48,
+   "roi": -0.9546,
+   "score": 26.2,
+   "status": "REJECTED",
+   "closing_at": "2026-12-09T09:17:00+00:00"
   }
  ]
 }
