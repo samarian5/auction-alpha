@@ -1,6 +1,6 @@
-# Auction Alpha — 2026-12-05 13:58 UTC
+# Auction Alpha — 2026-12-05 20:33 UTC
 
-21072 lots evaluated · **0 actionable** · 0 need review · 0 watching
+20910 lots evaluated · **0 actionable** · 0 need review · 0 watching
 
 1. **Fluke - 175 - Multimeter** — REJECTED · score 29 · bid €100 → ceiling €0 · profit €-146 (-98%) · conf 30%
    - Inferred from cheapest retail offer (EUR 51) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale

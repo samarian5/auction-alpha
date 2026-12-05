@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-05T13:58:50+00:00",
+  "generated_at": "2026-12-05T20:33:03+00:00",
   "model_version": "0.1.0",
   "currency": "EUR",
   "horizon_days": 90,
@@ -11,7 +11,7 @@
   "evidence_policy": "ACTIONABLE requires confirmed sale or verified buyer quote"
  },
  "stats": {
-  "lots": 21072,
+  "lots": 20910,
   "shown": 400,
   "actionable": 0,
   "review": 0,
@@ -29,10 +29,10 @@
   },
   "sources": {
    "vavato": 42,
-   "troostwijk": 230,
-   "surplex": 128
+   "troostwijk": 229,
+   "surplex": 129
   },
-  "auctions": 340
+  "auctions": 336
  },
  "top": [
   {
