@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-04T18:02:43+00:00",
+  "generated_at": "2026-12-05T01:01:58+00:00",
   "model_version": "0.1.0",
   "currency": "EUR",
   "horizon_days": 90,
@@ -11,7 +11,7 @@
   "evidence_policy": "ACTIONABLE requires confirmed sale or verified buyer quote"
  },
  "stats": {
-  "lots": 21263,
+  "lots": 21216,
   "shown": 400,
   "actionable": 0,
   "review": 0,
@@ -32,7 +32,7 @@
    "troostwijk": 221,
    "surplex": 137
   },
-  "auctions": 342
+  "auctions": 341
  },
  "top": [
   {
@@ -59,8 +59,8 @@
    "id": "vavato:A1-52682-133:resale",
    "title": "Fluke - ESA615 - Electrical safety analyzer",
    "max_bid": 0.0,
-   "profit": -1222.2,
-   "roi": -0.9931,
+   "profit": -1223.12,
+   "roi": -0.9938,
    "score": 29.0,
    "status": "REJECTED",
    "closing_at": "2026-12-10T13:53:00+00:00"
@@ -69,8 +69,8 @@
    "id": "vavato:A1-52682-134:resale",
    "title": "Fluke - ESA615 - Electrical safety analyzer",
    "max_bid": 0.0,
-   "profit": -1222.2,
-   "roi": -0.9931,
+   "profit": -1223.12,
+   "roi": -0.9938,
    "score": 29.0,
    "status": "REJECTED",
    "closing_at": "2026-12-10T14:01:00+00:00"
@@ -79,8 +79,8 @@
    "id": "vavato:A1-52682-135:resale",
    "title": "Fluke - ESA615 - Electrical safety analyzer",
    "max_bid": 0.0,
-   "profit": -1222.2,
-   "roi": -0.9931,
+   "profit": -1223.12,
+   "roi": -0.9938,
    "score": 29.0,
    "status": "REJECTED",
    "closing_at": "2026-12-10T14:05:00+00:00"
@@ -89,8 +89,8 @@
    "id": "vavato:A1-52682-136:resale",
    "title": "Fluke - ESA615 - Electrical safety analyzer",
    "max_bid": 0.0,
-   "profit": -1222.2,
-   "roi": -0.9931,
+   "profit": -1223.12,
+   "roi": -0.9938,
    "score": 29.0,
    "status": "REJECTED",
    "closing_at": "2026-12-10T14:08:00+00:00"
