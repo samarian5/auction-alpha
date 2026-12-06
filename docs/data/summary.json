@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-06T02:26:02+00:00",
+  "generated_at": "2026-12-06T14:15:36+00:00",
   "model_version": "0.1.0",
   "currency": "EUR",
   "horizon_days": 90,
@@ -11,32 +11,52 @@
   "evidence_policy": "ACTIONABLE requires confirmed sale or verified buyer quote"
  },
  "stats": {
-  "lots": 20910,
+  "lots": 40874,
   "shown": 400,
   "actionable": 0,
   "review": 0,
   "watching": 0,
-  "valued": 1,
-  "discovery": 391,
-  "rejected": 8,
+  "valued": 2,
+  "discovery": 383,
+  "rejected": 15,
   "capital_at_ceilings": 0,
   "expected_profit": 0,
   "median_confidence": 0.1,
   "status_counts": {
-   "REJECTED": 8,
-   "VALUED": 1,
-   "DISCOVERY": 391
+   "VALUED": 2,
+   "REJECTED": 15,
+   "DISCOVERY": 383
   },
   "sources": {
-   "vavato": 42,
-   "troostwijk": 229,
-   "surplex": 129
+   "surplex": 64,
+   "troostwijk": 332,
+   "vavato": 4
   },
-  "auctions": 336
+  "auctions": 469
  },
  "top": [
   {
-   "id": "vavato:A1-52682-130:resale",
+   "id": "surplex:A1-52339-143:resale",
+   "title": "Fluke Miscellaneous Measuring Equipment (7x)",
+   "max_bid": 1040.0,
+   "profit": 545.25,
+   "roi": 0.3628,
+   "score": 39.5,
+   "status": "VALUED",
+   "closing_at": "2026-12-09T10:00:00+00:00"
+  },
+  {
+   "id": "surplex:A1-52339-126:resale",
+   "title": "Fluke Measuring Equipment (2x)",
+   "max_bid": 190.0,
+   "profit": 105.94,
+   "roi": 0.3438,
+   "score": 32.9,
+   "status": "VALUED",
+   "closing_at": "2026-12-09T09:45:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-52682-130:resale",
    "title": "Fluke - 175 - Multimeter",
    "max_bid": 0.0,
    "profit": -145.62,
@@ -46,94 +66,74 @@
    "closing_at": "2026-12-10T14:40:00+00:00"
   },
   {
-   "id": "vavato:A1-52682-131:resale",
-   "title": "Fluke - 54 IIB - Thermometer",
+   "id": "surplex:A1-52339-99:resale",
+   "title": "Fluke TiS20+ MAX Thermal Imager Warmtebeeldcamera",
    "max_bid": 0.0,
-   "profit": -322.57,
-   "roi": -0.9808,
+   "profit": -656.48,
+   "roi": -0.9864,
    "score": 29.0,
    "status": "REJECTED",
-   "closing_at": "2026-12-10T13:21:00+00:00"
+   "closing_at": "2026-12-09T10:50:00+00:00"
   },
   {
-   "id": "vavato:A1-52682-133:resale",
-   "title": "Fluke - ESA615 - Electrical safety analyzer",
+   "id": "troostwijk:A1-52368-53:resale",
+   "title": "Makita DGA452 Angle Grinder",
    "max_bid": 0.0,
-   "profit": -1223.12,
-   "roi": -0.9938,
-   "score": 29.0,
+   "profit": -46.79,
+   "roi": -0.8943,
+   "score": 28.4,
    "status": "REJECTED",
-   "closing_at": "2026-12-10T13:53:00+00:00"
+   "closing_at": "2026-12-14T14:03:00+00:00"
   },
   {
-   "id": "vavato:A1-52682-134:resale",
-   "title": "Fluke - ESA615 - Electrical safety analyzer",
+   "id": "troostwijk:A1-47887-123:resale",
+   "title": "Makita DGA452Z Cordless Grinder / Angle Grinder",
    "max_bid": 0.0,
-   "profit": -1223.12,
-   "roi": -0.9938,
-   "score": 29.0,
+   "profit": -130.96,
+   "roi": -0.9595,
+   "score": 28.4,
    "status": "REJECTED",
-   "closing_at": "2026-12-10T14:01:00+00:00"
+   "closing_at": "2026-12-15T18:49:00+00:00"
   },
   {
-   "id": "vavato:A1-52682-135:resale",
-   "title": "Fluke - ESA615 - Electrical safety analyzer",
+   "id": "troostwijk:A1-47887-126:resale",
+   "title": "Makita DGA452Z Cordless Grinder / Angle Grinder",
    "max_bid": 0.0,
-   "profit": -1223.12,
-   "roi": -0.9938,
-   "score": 29.0,
+   "profit": -130.96,
+   "roi": -0.9595,
+   "score": 28.4,
    "status": "REJECTED",
-   "closing_at": "2026-12-10T14:05:00+00:00"
+   "closing_at": "2026-12-15T19:30:00+00:00"
   },
   {
-   "id": "vavato:A1-52682-136:resale",
-   "title": "Fluke - ESA615 - Electrical safety analyzer",
+   "id": "troostwijk:A1-47887-132:resale",
+   "title": "Makita DGA452Z Cordless Grinder / Angle Grinder",
    "max_bid": 0.0,
-   "profit": -1223.12,
-   "roi": -0.9938,
-   "score": 29.0,
+   "profit": -130.96,
+   "roi": -0.9595,
+   "score": 28.4,
    "status": "REJECTED",
-   "closing_at": "2026-12-10T14:08:00+00:00"
+   "closing_at": "2026-12-15T19:33:00+00:00"
   },
   {
-   "id": "vavato:A1-52339-144:resale",
-   "title": "Fluke Miscellaneous Measuring Equipment (4x)",
-   "max_bid": 105.0,
-   "profit": 62.87,
-   "roi": 0.3234,
-   "score": 26.6,
-   "status": "VALUED",
-   "closing_at": "2026-12-09T09:09:00+00:00"
-  },
-  {
-   "id": "vavato:A1-47429-2203:resale",
-   "title": "2012 Volkswagen Crafter 35 harness truck with Kuiper PLD – 163 hp – 201,411 km – 5,000 kg",
+   "id": "troostwijk:A1-47887-149:resale",
+   "title": "Makita DGA452Z Cordless Grinder / Angle Grinder",
    "max_bid": 0.0,
-   "profit": 0.0,
-   "roi": 0.0,
-   "score": 26.5,
-   "status": "DISCOVERY",
-   "closing_at": "2026-12-10T19:55:00+00:00"
-  },
-  {
-   "id": "vavato:A1-52339-81:resale",
-   "title": "Fluke 922 Airflow Meter",
-   "max_bid": 0.0,
-   "profit": -241.82,
-   "roi": -0.8998,
-   "score": 26.2,
+   "profit": -136.97,
+   "roi": -0.9612,
+   "score": 28.4,
    "status": "REJECTED",
-   "closing_at": "2026-12-09T09:34:00+00:00"
+   "closing_at": "2026-12-15T19:53:00+00:00"
   },
   {
-   "id": "vavato:A1-52339-135:resale",
-   "title": "Fluke 1663 Multifunction Installation Tester",
+   "id": "vavato:A1-40903-127:resale",
+   "title": "Makita DMP180Z battery air pump 18V",
    "max_bid": 0.0,
-   "profit": -566.48,
-   "roi": -0.9546,
-   "score": 26.2,
+   "profit": -47.65,
+   "roi": -0.9107,
+   "score": 28.1,
    "status": "REJECTED",
-   "closing_at": "2026-12-09T09:17:00+00:00"
+   "closing_at": "2026-12-12T20:12:00+00:00"
   }
  ]
 }
