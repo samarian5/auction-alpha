@@ -1,11 +1,11 @@
-# Auction Alpha — 2026-12-06 20:31 UTC
+# Auction Alpha — 2026-12-07 02:36 UTC
 
-39402 lots evaluated · **0 actionable** · 0 need review · 0 watching
+39363 lots evaluated · **0 actionable** · 0 need review · 0 watching
 
-1. **Fluke Miscellaneous Measuring Equipment (7x)** — VALUED · score 40 · bid €1210 → ceiling €1040 · profit €545 (36%) · conf 28%
+1. **Fluke Miscellaneous Measuring Equipment (7x)** — VALUED · score 40 · bid €1210 → ceiling €1040 · profit €545 (36%) · conf 30%
    - Inferred from cheapest retail offer (EUR 1,884) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
    - https://www.surplex.com/en/l/fluke-miscellaneous-measuring-equipment-%287x%29-A1-52339-143
-2. **Fluke Measuring Equipment (2x)** — VALUED · score 33 · bid €230 → ceiling €190 · profit €106 (34%) · conf 28%
+2. **Fluke Measuring Equipment (2x)** — VALUED · score 33 · bid €230 → ceiling €190 · profit €106 (34%) · conf 30%
    - Inferred from cheapest retail offer (EUR 913) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
    - https://www.surplex.com/en/l/fluke-measuring-equipment-%282x%29-A1-52339-126
 3. **Fluke - 175 - Multimeter** — REJECTED · score 29 · bid €100 → ceiling €0 · profit €-146 (-98%) · conf 30%
