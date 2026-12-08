@@ -1,6 +1,6 @@
-# Auction Alpha — 2026-12-07 14:24 UTC
+# Auction Alpha — 2026-12-08 04:28 UTC
 
-37946 lots evaluated · **0 actionable** · 0 need review · 0 watching
+35028 lots evaluated · **0 actionable** · 0 need review · 0 watching
 
 1. **Fluke Miscellaneous Measuring Equipment (7x)** — VALUED · score 40 · bid €1210 → ceiling €1040 · profit €545 (36%) · conf 30%
    - Inferred from cheapest retail offer (EUR 1,884) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
