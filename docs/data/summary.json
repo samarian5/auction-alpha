@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-08T04:28:15+00:00",
+  "generated_at": "2026-12-08T18:29:00+00:00",
   "model_version": "0.1.0",
   "currency": "EUR",
   "horizon_days": 90,
@@ -11,32 +11,32 @@
   "evidence_policy": "ACTIONABLE requires confirmed sale or verified buyer quote"
  },
  "stats": {
-  "lots": 35028,
+  "lots": 31347,
   "shown": 400,
   "actionable": 0,
   "review": 0,
   "watching": 0,
   "valued": 2,
-  "discovery": 383,
-  "rejected": 15,
+  "discovery": 374,
+  "rejected": 24,
   "capital_at_ceilings": 0,
   "expected_profit": 0,
   "median_confidence": 0.1,
   "status_counts": {
    "VALUED": 2,
-   "REJECTED": 15,
-   "DISCOVERY": 383
+   "REJECTED": 24,
+   "DISCOVERY": 374
   },
   "sources": {
-   "surplex": 65,
-   "troostwijk": 296,
-   "vavato": 39
+   "troostwijk": 339,
+   "surplex": 25,
+   "vavato": 36
   },
-  "auctions": 407
+  "auctions": 379
  },
  "top": [
   {
-   "id": "surplex:A1-52339-143:resale",
+   "id": "troostwijk:A1-52339-143:resale",
    "title": "Fluke Miscellaneous Measuring Equipment (7x)",
    "max_bid": 1040.0,
    "profit": 545.25,
@@ -46,7 +46,7 @@
    "closing_at": "2026-12-09T10:00:00+00:00"
   },
   {
-   "id": "surplex:A1-52339-126:resale",
+   "id": "troostwijk:A1-52339-126:resale",
    "title": "Fluke Measuring Equipment (2x)",
    "max_bid": 190.0,
    "profit": 105.94,
@@ -86,6 +86,46 @@
    "closing_at": "2026-12-14T14:03:00+00:00"
   },
   {
+   "id": "surplex:A1-40903-164:resale",
+   "title": "Makita DGA452Z 18V Li-ion Cordless Angle Grinder Body",
+   "max_bid": 0.0,
+   "profit": -76.85,
+   "roi": -0.9329,
+   "score": 28.4,
+   "status": "REJECTED",
+   "closing_at": "2026-12-12T18:36:00+00:00"
+  },
+  {
+   "id": "surplex:A1-40903-529:resale",
+   "title": "Makita DGA452Z 18V Li-ion Cordless Angle Grinder Body",
+   "max_bid": 0.0,
+   "profit": -88.87,
+   "roi": -0.9414,
+   "score": 28.4,
+   "status": "REJECTED",
+   "closing_at": "2026-12-12T19:03:00+00:00"
+  },
+  {
+   "id": "surplex:A1-40903-528:resale",
+   "title": "Makita DGA452Z 18V Li-ion Cordless Angle Grinder Body",
+   "max_bid": 0.0,
+   "profit": -94.89,
+   "roi": -0.9449,
+   "score": 28.4,
+   "status": "REJECTED",
+   "closing_at": "2026-12-12T18:02:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-47885-177:resale",
+   "title": "Makita DGA452Z Cordless Grinder / Angle Grinder",
+   "max_bid": 0.0,
+   "profit": -127.09,
+   "roi": -0.9311,
+   "score": 28.4,
+   "status": "REJECTED",
+   "closing_at": "2026-12-08T18:40:00+00:00"
+  },
+  {
    "id": "troostwijk:A1-47887-123:resale",
    "title": "Makita DGA452Z Cordless Grinder / Angle Grinder",
    "max_bid": 0.0,
@@ -94,46 +134,6 @@
    "score": 28.4,
    "status": "REJECTED",
    "closing_at": "2026-12-15T18:49:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-47887-126:resale",
-   "title": "Makita DGA452Z Cordless Grinder / Angle Grinder",
-   "max_bid": 0.0,
-   "profit": -130.96,
-   "roi": -0.9595,
-   "score": 28.4,
-   "status": "REJECTED",
-   "closing_at": "2026-12-15T19:30:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-47887-132:resale",
-   "title": "Makita DGA452Z Cordless Grinder / Angle Grinder",
-   "max_bid": 0.0,
-   "profit": -130.96,
-   "roi": -0.9595,
-   "score": 28.4,
-   "status": "REJECTED",
-   "closing_at": "2026-12-15T19:33:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-47887-149:resale",
-   "title": "Makita DGA452Z Cordless Grinder / Angle Grinder",
-   "max_bid": 0.0,
-   "profit": -136.97,
-   "roi": -0.9612,
-   "score": 28.4,
-   "status": "REJECTED",
-   "closing_at": "2026-12-15T19:53:00+00:00"
-  },
-  {
-   "id": "vavato:A1-40903-127:resale",
-   "title": "Makita DMP180Z battery air pump 18V",
-   "max_bid": 0.0,
-   "profit": -47.65,
-   "roi": -0.9107,
-   "score": 28.1,
-   "status": "REJECTED",
-   "closing_at": "2026-12-12T20:12:00+00:00"
   }
  ]
 }
