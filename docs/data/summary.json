@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-09T05:48:09+00:00",
+  "generated_at": "2026-12-09T21:00:23+00:00",
   "model_version": "0.1.0",
   "currency": "EUR",
   "horizon_days": 90,
@@ -11,50 +11,29 @@
   "evidence_policy": "ACTIONABLE requires confirmed sale or verified buyer quote"
  },
  "stats": {
-  "lots": 30300,
+  "lots": 25904,
   "shown": 400,
   "actionable": 0,
   "review": 0,
   "watching": 0,
-  "valued": 2,
-  "discovery": 380,
-  "rejected": 18,
+  "valued": 0,
+  "discovery": 385,
+  "rejected": 15,
   "capital_at_ceilings": 0,
   "expected_profit": 0,
   "median_confidence": 0.1,
   "status_counts": {
-   "VALUED": 2,
-   "REJECTED": 18,
-   "DISCOVERY": 380
+   "REJECTED": 15,
+   "DISCOVERY": 385
   },
   "sources": {
-   "troostwijk": 342,
-   "surplex": 24,
-   "vavato": 34
+   "troostwijk": 358,
+   "surplex": 9,
+   "vavato": 33
   },
-  "auctions": 356
+  "auctions": 316
  },
  "top": [
-  {
-   "id": "troostwijk:A1-52339-143:resale",
-   "title": "Fluke Miscellaneous Measuring Equipment (7x)",
-   "max_bid": 1040.0,
-   "profit": 485.13,
-   "roi": 0.3104,
-   "score": 37.7,
-   "status": "VALUED",
-   "closing_at": "2026-12-09T10:00:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-52339-126:resale",
-   "title": "Fluke Measuring Equipment (2x)",
-   "max_bid": 190.0,
-   "profit": 81.9,
-   "roi": 0.2466,
-   "score": 31.0,
-   "status": "VALUED",
-   "closing_at": "2026-12-09T09:45:00+00:00"
-  },
   {
    "id": "troostwijk:A1-52682-130:resale",
    "title": "Fluke - 175 - Multimeter",
@@ -64,16 +43,6 @@
    "score": 29.0,
    "status": "REJECTED",
    "closing_at": "2026-12-10T14:40:00+00:00"
-  },
-  {
-   "id": "surplex:A1-52339-99:resale",
-   "title": "Fluke TiS20+ MAX Thermal Imager Warmtebeeldcamera",
-   "max_bid": 0.0,
-   "profit": -656.48,
-   "roi": -0.9864,
-   "score": 29.0,
-   "status": "REJECTED",
-   "closing_at": "2026-12-09T10:50:00+00:00"
   },
   {
    "id": "troostwijk:A1-52368-53:resale",
@@ -86,27 +55,7 @@
    "closing_at": "2026-12-14T14:03:00+00:00"
   },
   {
-   "id": "surplex:A1-40903-164:resale",
-   "title": "Makita DGA452Z 18V Li-ion Cordless Angle Grinder Body",
-   "max_bid": 0.0,
-   "profit": -76.85,
-   "roi": -0.9329,
-   "score": 28.4,
-   "status": "REJECTED",
-   "closing_at": "2026-12-12T18:36:00+00:00"
-  },
-  {
-   "id": "surplex:A1-40903-529:resale",
-   "title": "Makita DGA452Z 18V Li-ion Cordless Angle Grinder Body",
-   "max_bid": 0.0,
-   "profit": -88.87,
-   "roi": -0.9414,
-   "score": 28.4,
-   "status": "REJECTED",
-   "closing_at": "2026-12-12T19:03:00+00:00"
-  },
-  {
-   "id": "surplex:A1-40903-528:resale",
+   "id": "troostwijk:A1-40903-528:resale",
    "title": "Makita DGA452Z 18V Li-ion Cordless Angle Grinder Body",
    "max_bid": 0.0,
    "profit": -94.89,
@@ -114,6 +63,36 @@
    "score": 28.4,
    "status": "REJECTED",
    "closing_at": "2026-12-12T18:02:00+00:00"
+  },
+  {
+   "id": "surplex:A1-40903-529:resale",
+   "title": "Makita DGA452Z 18V Li-ion Cordless Angle Grinder Body",
+   "max_bid": 0.0,
+   "profit": -94.89,
+   "roi": -0.9449,
+   "score": 28.4,
+   "status": "REJECTED",
+   "closing_at": "2026-12-12T19:03:00+00:00"
+  },
+  {
+   "id": "surplex:A1-40903-164:resale",
+   "title": "Makita DGA452Z 18V Li-ion Cordless Angle Grinder Body",
+   "max_bid": 0.0,
+   "profit": -106.91,
+   "roi": -0.9508,
+   "score": 28.4,
+   "status": "REJECTED",
+   "closing_at": "2026-12-12T18:36:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-47886-231:resale",
+   "title": "Makita DGA452Z Cordless Grinder / Angle Grinder",
+   "max_bid": 0.0,
+   "profit": -127.09,
+   "roi": -0.9311,
+   "score": 28.4,
+   "status": "REJECTED",
+   "closing_at": "2026-12-12T18:12:00+00:00"
   },
   {
    "id": "troostwijk:A1-47887-123:resale",
@@ -134,6 +113,26 @@
    "score": 28.4,
    "status": "REJECTED",
    "closing_at": "2026-12-15T19:30:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-47887-132:resale",
+   "title": "Makita DGA452Z Cordless Grinder / Angle Grinder",
+   "max_bid": 0.0,
+   "profit": -130.96,
+   "roi": -0.9595,
+   "score": 28.4,
+   "status": "REJECTED",
+   "closing_at": "2026-12-15T19:33:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-47887-149:resale",
+   "title": "Makita DGA452Z Cordless Grinder / Angle Grinder",
+   "max_bid": 0.0,
+   "profit": -136.97,
+   "roi": -0.9612,
+   "score": 28.4,
+   "status": "REJECTED",
+   "closing_at": "2026-12-15T19:53:00+00:00"
   }
  ]
 }
