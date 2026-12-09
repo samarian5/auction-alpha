@@ -1,11 +1,11 @@
-# Auction Alpha — 2026-12-08 18:29 UTC
+# Auction Alpha — 2026-12-09 05:48 UTC
 
-31347 lots evaluated · **0 actionable** · 0 need review · 0 watching
+30300 lots evaluated · **0 actionable** · 0 need review · 0 watching
 
-1. **Fluke Miscellaneous Measuring Equipment (7x)** — VALUED · score 40 · bid €1210 → ceiling €1040 · profit €545 (36%) · conf 30%
+1. **Fluke Miscellaneous Measuring Equipment (7x)** — VALUED · score 38 · bid €1260 → ceiling €1040 · profit €485 (31%) · conf 30%
    - Inferred from cheapest retail offer (EUR 1,884) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
    - https://www.troostwijkauctions.com/en/l/fluke-miscellaneous-measuring-equipment-%287x%29-A1-52339-143
-2. **Fluke Measuring Equipment (2x)** — VALUED · score 33 · bid €230 → ceiling €190 · profit €106 (34%) · conf 30%
+2. **Fluke Measuring Equipment (2x)** — VALUED · score 31 · bid €250 → ceiling €190 · profit €82 (25%) · conf 30%
    - Inferred from cheapest retail offer (EUR 913) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
    - https://www.troostwijkauctions.com/en/l/fluke-measuring-equipment-%282x%29-A1-52339-126
 3. **Fluke - 175 - Multimeter** — REJECTED · score 29 · bid €100 → ceiling €0 · profit €-146 (-98%) · conf 30%
@@ -26,9 +26,9 @@
 8. **Makita DGA452Z 18V Li-ion Cordless Angle Grinder Body** — REJECTED · score 28 · bid €60 → ceiling €0 · profit €-95 (-94%) · conf 30%
    - Inferred from cheapest retail offer (EUR 97) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
    - https://www.surplex.com/en/l/makita-dga452z-18v-li-ion-cordless-angle-grinder-body-A1-40903-528
-9. **Makita DGA452Z Cordless Grinder / Angle Grinder** — REJECTED · score 28 · bid €90 → ceiling €0 · profit €-127 (-93%) · conf 30%
-   - Inferred from cheapest retail offer (EUR 97) at 85% of new price for condition 'new'; no transaction evidence; Salvage value estimated at 12% of normal resale
-   - https://www.troostwijkauctions.com/en/l/makita-dga452z-cordless-grinder-angle-grinder-A1-47885-177
-10. **Makita DGA452Z Cordless Grinder / Angle Grinder** — REJECTED · score 28 · bid €90 → ceiling €0 · profit €-131 (-96%) · conf 30%
+9. **Makita DGA452Z Cordless Grinder / Angle Grinder** — REJECTED · score 28 · bid €90 → ceiling €0 · profit €-131 (-96%) · conf 30%
    - Inferred from cheapest retail offer (EUR 97) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
    - https://www.troostwijkauctions.com/en/l/makita-dga452z-cordless-grinder-angle-grinder-A1-47887-123
+10. **Makita DGA452Z Cordless Grinder / Angle Grinder** — REJECTED · score 28 · bid €90 → ceiling €0 · profit €-131 (-96%) · conf 30%
+   - Inferred from cheapest retail offer (EUR 97) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
+   - https://www.troostwijkauctions.com/en/l/makita-dga452z-cordless-grinder-angle-grinder-A1-47887-126
