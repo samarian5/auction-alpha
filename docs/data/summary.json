@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-09T21:00:23+00:00",
+  "generated_at": "2026-12-10T09:41:36+00:00",
   "model_version": "0.1.0",
   "currency": "EUR",
   "horizon_days": 90,
@@ -11,7 +11,7 @@
   "evidence_policy": "ACTIONABLE requires confirmed sale or verified buyer quote"
  },
  "stats": {
-  "lots": 25904,
+  "lots": 25693,
   "shown": 400,
   "actionable": 0,
   "review": 0,
@@ -27,11 +27,11 @@
    "DISCOVERY": 385
   },
   "sources": {
-   "troostwijk": 358,
+   "troostwijk": 359,
    "surplex": 9,
-   "vavato": 33
+   "vavato": 32
   },
-  "auctions": 316
+  "auctions": 315
  },
  "top": [
   {
@@ -55,26 +55,6 @@
    "closing_at": "2026-12-14T14:03:00+00:00"
   },
   {
-   "id": "troostwijk:A1-40903-528:resale",
-   "title": "Makita DGA452Z 18V Li-ion Cordless Angle Grinder Body",
-   "max_bid": 0.0,
-   "profit": -94.89,
-   "roi": -0.9449,
-   "score": 28.4,
-   "status": "REJECTED",
-   "closing_at": "2026-12-12T18:02:00+00:00"
-  },
-  {
-   "id": "surplex:A1-40903-529:resale",
-   "title": "Makita DGA452Z 18V Li-ion Cordless Angle Grinder Body",
-   "max_bid": 0.0,
-   "profit": -94.89,
-   "roi": -0.9449,
-   "score": 28.4,
-   "status": "REJECTED",
-   "closing_at": "2026-12-12T19:03:00+00:00"
-  },
-  {
    "id": "surplex:A1-40903-164:resale",
    "title": "Makita DGA452Z 18V Li-ion Cordless Angle Grinder Body",
    "max_bid": 0.0,
@@ -83,6 +63,26 @@
    "score": 28.4,
    "status": "REJECTED",
    "closing_at": "2026-12-12T18:36:00+00:00"
+  },
+  {
+   "id": "surplex:A1-40903-529:resale",
+   "title": "Makita DGA452Z 18V Li-ion Cordless Angle Grinder Body",
+   "max_bid": 0.0,
+   "profit": -106.91,
+   "roi": -0.9508,
+   "score": 28.4,
+   "status": "REJECTED",
+   "closing_at": "2026-12-12T19:03:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-40903-528:resale",
+   "title": "Makita DGA452Z 18V Li-ion Cordless Angle Grinder Body",
+   "max_bid": 0.0,
+   "profit": -112.92,
+   "roi": -0.9533,
+   "score": 28.4,
+   "status": "REJECTED",
+   "closing_at": "2026-12-12T18:02:00+00:00"
   },
   {
    "id": "troostwijk:A1-47886-231:resale",
