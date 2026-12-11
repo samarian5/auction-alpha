@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-10T09:41:36+00:00",
+  "generated_at": "2026-12-11T05:58:07+00:00",
   "model_version": "0.1.0",
   "currency": "EUR",
   "horizon_days": 90,
@@ -11,39 +11,29 @@
   "evidence_policy": "ACTIONABLE requires confirmed sale or verified buyer quote"
  },
  "stats": {
-  "lots": 25693,
+  "lots": 21114,
   "shown": 400,
   "actionable": 0,
   "review": 0,
   "watching": 0,
   "valued": 0,
-  "discovery": 385,
-  "rejected": 15,
+  "discovery": 384,
+  "rejected": 16,
   "capital_at_ceilings": 0,
   "expected_profit": 0,
   "median_confidence": 0.1,
   "status_counts": {
-   "REJECTED": 15,
-   "DISCOVERY": 385
+   "REJECTED": 16,
+   "DISCOVERY": 384
   },
   "sources": {
-   "troostwijk": 359,
-   "surplex": 9,
-   "vavato": 32
+   "troostwijk": 348,
+   "surplex": 11,
+   "vavato": 41
   },
-  "auctions": 315
+  "auctions": 276
  },
  "top": [
-  {
-   "id": "troostwijk:A1-52682-130:resale",
-   "title": "Fluke - 175 - Multimeter",
-   "max_bid": 0.0,
-   "profit": -145.62,
-   "roi": -0.9805,
-   "score": 29.0,
-   "status": "REJECTED",
-   "closing_at": "2026-12-10T14:40:00+00:00"
-  },
   {
    "id": "troostwijk:A1-52368-53:resale",
    "title": "Makita DGA452 Angle Grinder",
@@ -123,6 +113,16 @@
    "score": 28.4,
    "status": "REJECTED",
    "closing_at": "2026-12-15T19:33:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-47886-149:resale",
+   "title": "Makita DGA452Z Cordless Grinder / Angle Grinder",
+   "max_bid": 0.0,
+   "profit": -133.1,
+   "roi": -0.934,
+   "score": 28.4,
+   "status": "REJECTED",
+   "closing_at": "2026-12-12T18:26:00+00:00"
   },
   {
    "id": "troostwijk:A1-47887-149:resale",
