@@ -1,6 +1,6 @@
-# Auction Alpha — 2026-12-13 06:05 UTC
+# Auction Alpha — 2026-12-13 21:37 UTC
 
-19532 lots evaluated · **0 actionable** · 0 need review · 0 watching
+18895 lots evaluated · **0 actionable** · 0 need review · 0 watching
 
 1. **Makita DGA452 Angle Grinder** — REJECTED · score 28 · bid €25 → ceiling €0 · profit €-53 (-91%) · conf 30%
    - Inferred from cheapest retail offer (EUR 97) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
