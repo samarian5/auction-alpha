@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-12T14:53:50+00:00",
+  "generated_at": "2026-12-13T06:05:18+00:00",
   "model_version": "0.1.0",
   "currency": "EUR",
   "horizon_days": 90,
@@ -11,78 +11,38 @@
   "evidence_policy": "ACTIONABLE requires confirmed sale or verified buyer quote"
  },
  "stats": {
-  "lots": 19945,
+  "lots": 19532,
   "shown": 400,
   "actionable": 0,
   "review": 0,
   "watching": 0,
   "valued": 0,
-  "discovery": 384,
-  "rejected": 16,
+  "discovery": 392,
+  "rejected": 8,
   "capital_at_ceilings": 0,
   "expected_profit": 0,
   "median_confidence": 0.1,
   "status_counts": {
-   "REJECTED": 16,
-   "DISCOVERY": 384
+   "REJECTED": 8,
+   "DISCOVERY": 392
   },
   "sources": {
-   "troostwijk": 334,
-   "surplex": 21,
-   "vavato": 45
+   "troostwijk": 350,
+   "vavato": 46,
+   "surplex": 4
   },
-  "auctions": 259
+  "auctions": 255
  },
  "top": [
   {
    "id": "troostwijk:A1-52368-53:resale",
    "title": "Makita DGA452 Angle Grinder",
    "max_bid": 0.0,
-   "profit": -46.79,
-   "roi": -0.8943,
+   "profit": -52.8,
+   "roi": -0.9052,
    "score": 28.4,
    "status": "REJECTED",
    "closing_at": "2026-12-14T14:03:00+00:00"
-  },
-  {
-   "id": "surplex:A1-40903-164:resale",
-   "title": "Makita DGA452Z 18V Li-ion Cordless Angle Grinder Body",
-   "max_bid": 0.0,
-   "profit": -118.93,
-   "roi": -0.9556,
-   "score": 28.4,
-   "status": "REJECTED",
-   "closing_at": "2026-12-12T18:36:00+00:00"
-  },
-  {
-   "id": "surplex:A1-40903-529:resale",
-   "title": "Makita DGA452Z 18V Li-ion Cordless Angle Grinder Body",
-   "max_bid": 0.0,
-   "profit": -118.93,
-   "roi": -0.9556,
-   "score": 28.4,
-   "status": "REJECTED",
-   "closing_at": "2026-12-12T19:03:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-40903-528:resale",
-   "title": "Makita DGA452Z 18V Li-ion Cordless Angle Grinder Body",
-   "max_bid": 0.0,
-   "profit": -124.95,
-   "roi": -0.9576,
-   "score": 28.4,
-   "status": "REJECTED",
-   "closing_at": "2026-12-12T18:02:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-47886-231:resale",
-   "title": "Makita DGA452Z Cordless Grinder / Angle Grinder",
-   "max_bid": 0.0,
-   "profit": -127.09,
-   "roi": -0.9311,
-   "score": 28.4,
-   "status": "REJECTED",
-   "closing_at": "2026-12-12T18:12:00+00:00"
   },
   {
    "id": "troostwijk:A1-47887-123:resale",
@@ -115,16 +75,6 @@
    "closing_at": "2026-12-15T19:33:00+00:00"
   },
   {
-   "id": "troostwijk:A1-47886-149:resale",
-   "title": "Makita DGA452Z Cordless Grinder / Angle Grinder",
-   "max_bid": 0.0,
-   "profit": -133.1,
-   "roi": -0.934,
-   "score": 28.4,
-   "status": "REJECTED",
-   "closing_at": "2026-12-12T18:26:00+00:00"
-  },
-  {
    "id": "troostwijk:A1-47887-149:resale",
    "title": "Makita DGA452Z Cordless Grinder / Angle Grinder",
    "max_bid": 0.0,
@@ -133,6 +83,56 @@
    "score": 28.4,
    "status": "REJECTED",
    "closing_at": "2026-12-15T19:53:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-47887-116:resale",
+   "title": "Makita DMP180Z Battery-powered Compressor",
+   "max_bid": 0.0,
+   "profit": -89.73,
+   "roi": -0.9505,
+   "score": 28.0,
+   "status": "REJECTED",
+   "closing_at": "2026-12-15T19:21:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-47887-145:resale",
+   "title": "Makita DMP180Z Battery-powered Compressor",
+   "max_bid": 0.0,
+   "profit": -95.75,
+   "roi": -0.9535,
+   "score": 28.0,
+   "status": "REJECTED",
+   "closing_at": "2026-12-15T19:04:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-53365-916:resale",
+   "title": "Fluke 9040 Meter",
+   "max_bid": 0.0,
+   "profit": -37.41,
+   "roi": -0.5814,
+   "score": 26.2,
+   "status": "REJECTED",
+   "closing_at": "2026-12-28T19:18:00+00:00"
+  },
+  {
+   "id": "troostwijk:A7-53120-9:resale",
+   "title": "FESTO - MS9/MS12 - Modular compressed air maintenance unit",
+   "max_bid": 0.0,
+   "profit": 0.0,
+   "roi": 0.0,
+   "score": 26.0,
+   "status": "DISCOVERY",
+   "closing_at": "2026-12-15T14:09:00+00:00"
+  },
+  {
+   "id": "vavato:A1-53374-267:resale",
+   "title": "HILTI - DD 130 - Coring Machine",
+   "max_bid": 0.0,
+   "profit": 0.0,
+   "roi": 0.0,
+   "score": 26.0,
+   "status": "DISCOVERY",
+   "closing_at": "2026-12-16T16:22:00+00:00"
   }
  ]
 }
