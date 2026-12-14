@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-13T21:37:21+00:00",
+  "generated_at": "2026-12-14T14:07:22+00:00",
   "model_version": "0.1.0",
   "currency": "EUR",
   "horizon_days": 90,
@@ -11,39 +11,29 @@
   "evidence_policy": "ACTIONABLE requires confirmed sale or verified buyer quote"
  },
  "stats": {
-  "lots": 18895,
+  "lots": 18073,
   "shown": 400,
   "actionable": 0,
   "review": 0,
   "watching": 0,
   "valued": 0,
-  "discovery": 392,
-  "rejected": 8,
+  "discovery": 393,
+  "rejected": 7,
   "capital_at_ceilings": 0,
   "expected_profit": 0,
   "median_confidence": 0.1,
   "status_counts": {
-   "REJECTED": 8,
-   "DISCOVERY": 392
+   "REJECTED": 7,
+   "DISCOVERY": 393
   },
   "sources": {
-   "troostwijk": 351,
-   "vavato": 43,
+   "troostwijk": 358,
+   "vavato": 36,
    "surplex": 6
   },
-  "auctions": 245
+  "auctions": 240
  },
  "top": [
-  {
-   "id": "troostwijk:A1-52368-53:resale",
-   "title": "Makita DGA452 Angle Grinder",
-   "max_bid": 0.0,
-   "profit": -52.8,
-   "roi": -0.9052,
-   "score": 28.4,
-   "status": "REJECTED",
-   "closing_at": "2026-12-14T14:03:00+00:00"
-  },
   {
    "id": "troostwijk:A1-47887-123:resale",
    "title": "Makita DGA452Z Cordless Grinder / Angle Grinder",
@@ -133,6 +123,16 @@
    "score": 26.0,
    "status": "DISCOVERY",
    "closing_at": "2026-12-16T16:22:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-52852-26:resale",
+   "title": "Fluke 116 Kit (20636-I) HVAC Multimeter",
+   "max_bid": 0.0,
+   "profit": 0.0,
+   "roi": 0.0,
+   "score": 26.0,
+   "status": "DISCOVERY",
+   "closing_at": "2026-12-28T19:25:00+00:00"
   }
  ]
 }
