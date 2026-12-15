@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-14T14:07:22+00:00",
+  "generated_at": "2026-12-15T12:05:18+00:00",
   "model_version": "0.1.0",
   "currency": "EUR",
   "horizon_days": 90,
@@ -11,7 +11,7 @@
   "evidence_policy": "ACTIONABLE requires confirmed sale or verified buyer quote"
  },
  "stats": {
-  "lots": 18073,
+  "lots": 15077,
   "shown": 400,
   "actionable": 0,
   "review": 0,
@@ -27,19 +27,19 @@
    "DISCOVERY": 393
   },
   "sources": {
-   "troostwijk": 358,
-   "vavato": 36,
-   "surplex": 6
+   "troostwijk": 350,
+   "vavato": 43,
+   "surplex": 7
   },
-  "auctions": 240
+  "auctions": 205
  },
  "top": [
   {
    "id": "troostwijk:A1-47887-123:resale",
    "title": "Makita DGA452Z Cordless Grinder / Angle Grinder",
    "max_bid": 0.0,
-   "profit": -130.96,
-   "roi": -0.9595,
+   "profit": -127.09,
+   "roi": -0.9311,
    "score": 28.4,
    "status": "REJECTED",
    "closing_at": "2026-12-15T18:49:00+00:00"
@@ -78,8 +78,8 @@
    "id": "troostwijk:A1-47887-116:resale",
    "title": "Makita DMP180Z Battery-powered Compressor",
    "max_bid": 0.0,
-   "profit": -89.73,
-   "roi": -0.9505,
+   "profit": -86.46,
+   "roi": -0.9159,
    "score": 28.0,
    "status": "REJECTED",
    "closing_at": "2026-12-15T19:21:00+00:00"
@@ -88,8 +88,8 @@
    "id": "troostwijk:A1-47887-145:resale",
    "title": "Makita DMP180Z Battery-powered Compressor",
    "max_bid": 0.0,
-   "profit": -95.75,
-   "roi": -0.9535,
+   "profit": -92.48,
+   "roi": -0.9209,
    "score": 28.0,
    "status": "REJECTED",
    "closing_at": "2026-12-15T19:04:00+00:00"
