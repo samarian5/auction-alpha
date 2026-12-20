@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-15T12:05:18+00:00",
+  "generated_at": "2026-12-20T17:21:32+00:00",
   "model_version": "0.1.0",
   "currency": "EUR",
   "horizon_days": 90,
@@ -11,89 +11,29 @@
   "evidence_policy": "ACTIONABLE requires confirmed sale or verified buyer quote"
  },
  "stats": {
-  "lots": 15077,
+  "lots": 4089,
   "shown": 400,
   "actionable": 0,
-  "review": 0,
+  "review": 5,
   "watching": 0,
   "valued": 0,
-  "discovery": 393,
-  "rejected": 7,
+  "discovery": 394,
+  "rejected": 1,
   "capital_at_ceilings": 0,
   "expected_profit": 0,
   "median_confidence": 0.1,
   "status_counts": {
-   "REJECTED": 7,
-   "DISCOVERY": 393
+   "REJECTED": 1,
+   "DISCOVERY": 394,
+   "NEEDS_REVIEW": 5
   },
   "sources": {
-   "troostwijk": 350,
-   "vavato": 43,
-   "surplex": 7
+   "troostwijk": 374,
+   "surplex": 26
   },
-  "auctions": 205
+  "auctions": 66
  },
  "top": [
-  {
-   "id": "troostwijk:A1-47887-123:resale",
-   "title": "Makita DGA452Z Cordless Grinder / Angle Grinder",
-   "max_bid": 0.0,
-   "profit": -127.09,
-   "roi": -0.9311,
-   "score": 28.4,
-   "status": "REJECTED",
-   "closing_at": "2026-12-15T18:49:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-47887-126:resale",
-   "title": "Makita DGA452Z Cordless Grinder / Angle Grinder",
-   "max_bid": 0.0,
-   "profit": -130.96,
-   "roi": -0.9595,
-   "score": 28.4,
-   "status": "REJECTED",
-   "closing_at": "2026-12-15T19:30:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-47887-132:resale",
-   "title": "Makita DGA452Z Cordless Grinder / Angle Grinder",
-   "max_bid": 0.0,
-   "profit": -130.96,
-   "roi": -0.9595,
-   "score": 28.4,
-   "status": "REJECTED",
-   "closing_at": "2026-12-15T19:33:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-47887-149:resale",
-   "title": "Makita DGA452Z Cordless Grinder / Angle Grinder",
-   "max_bid": 0.0,
-   "profit": -136.97,
-   "roi": -0.9612,
-   "score": 28.4,
-   "status": "REJECTED",
-   "closing_at": "2026-12-15T19:53:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-47887-116:resale",
-   "title": "Makita DMP180Z Battery-powered Compressor",
-   "max_bid": 0.0,
-   "profit": -86.46,
-   "roi": -0.9159,
-   "score": 28.0,
-   "status": "REJECTED",
-   "closing_at": "2026-12-15T19:21:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-47887-145:resale",
-   "title": "Makita DMP180Z Battery-powered Compressor",
-   "max_bid": 0.0,
-   "profit": -92.48,
-   "roi": -0.9209,
-   "score": 28.0,
-   "status": "REJECTED",
-   "closing_at": "2026-12-15T19:04:00+00:00"
-  },
   {
    "id": "troostwijk:A1-53365-916:resale",
    "title": "Fluke 9040 Meter",
@@ -105,26 +45,6 @@
    "closing_at": "2026-12-28T19:18:00+00:00"
   },
   {
-   "id": "troostwijk:A7-53120-9:resale",
-   "title": "FESTO - MS9/MS12 - Modular compressed air maintenance unit",
-   "max_bid": 0.0,
-   "profit": 0.0,
-   "roi": 0.0,
-   "score": 26.0,
-   "status": "DISCOVERY",
-   "closing_at": "2026-12-15T14:09:00+00:00"
-  },
-  {
-   "id": "vavato:A1-53374-267:resale",
-   "title": "HILTI - DD 130 - Coring Machine",
-   "max_bid": 0.0,
-   "profit": 0.0,
-   "roi": 0.0,
-   "score": 26.0,
-   "status": "DISCOVERY",
-   "closing_at": "2026-12-16T16:22:00+00:00"
-  },
-  {
    "id": "troostwijk:A1-52852-26:resale",
    "title": "Fluke 116 Kit (20636-I) HVAC Multimeter",
    "max_bid": 0.0,
@@ -133,6 +53,86 @@
    "score": 26.0,
    "status": "DISCOVERY",
    "closing_at": "2026-12-28T19:25:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-52852-31:resale",
+   "title": "Fluke 116 Kit (20636-I) HVAC Multimeter",
+   "max_bid": 0.0,
+   "profit": 0.0,
+   "roi": 0.0,
+   "score": 26.0,
+   "status": "DISCOVERY",
+   "closing_at": "2026-12-28T18:05:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-52852-39:resale",
+   "title": "Fluke 116 Kit (20636-I) HVAC Multimeter",
+   "max_bid": 0.0,
+   "profit": 0.0,
+   "roi": 0.0,
+   "score": 26.0,
+   "status": "DISCOVERY",
+   "closing_at": "2026-12-28T19:09:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-52856-28:resale",
+   "title": "Dewalt DW743N-QS Saw Table Setup",
+   "max_bid": 0.0,
+   "profit": 0.0,
+   "roi": 0.0,
+   "score": 25.4,
+   "status": "DISCOVERY",
+   "closing_at": "2026-12-29T11:32:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-52856-30:resale",
+   "title": "Dewalt DW743N-QS Saw Table Setup",
+   "max_bid": 0.0,
+   "profit": 0.0,
+   "roi": 0.0,
+   "score": 25.4,
+   "status": "DISCOVERY",
+   "closing_at": "2026-12-29T10:24:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-52856-31:resale",
+   "title": "Dewalt DW743N-QS Saw Table Setup",
+   "max_bid": 0.0,
+   "profit": 0.0,
+   "roi": 0.0,
+   "score": 25.4,
+   "status": "DISCOVERY",
+   "closing_at": "2026-12-29T11:39:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-52856-35:resale",
+   "title": "Dewalt DW743N-QS Saw Table",
+   "max_bid": 0.0,
+   "profit": 0.0,
+   "roi": 0.0,
+   "score": 25.4,
+   "status": "DISCOVERY",
+   "closing_at": "2026-12-29T09:22:00+00:00"
+  },
+  {
+   "id": "troostwijk:A7-52859-4:resale",
+   "title": "HP OMEN 30L – AMD Ryzen 9 5900X, MSI GeForce RTX 3070 8GB, 16GB DDR4, 512GB NVMe SSD + 1TB HDD, Liquid Cooled",
+   "max_bid": 0.0,
+   "profit": 0.0,
+   "roi": 0.0,
+   "score": 25.4,
+   "status": "DISCOVERY",
+   "closing_at": "2026-12-29T11:04:00+00:00"
+  },
+  {
+   "id": "troostwijk:A7-52859-16:resale",
+   "title": "Custom High-End Gaming & Workstation PC – Intel Core i9-10900K, ASUS ROG Strix RTX 3090 24GB, 128GB G.Skill Trident Z Royal, MSI MEG Z490 GODLIKE, HYTE Y70 Touch Infinite",
+   "max_bid": 0.0,
+   "profit": 0.0,
+   "roi": 0.0,
+   "score": 25.4,
+   "status": "DISCOVERY",
+   "closing_at": "2026-12-29T11:16:00+00:00"
   }
  ]
 }
