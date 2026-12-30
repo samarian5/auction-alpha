@@ -1,34 +1,34 @@
-# Auction Alpha — 2026-12-20 17:21 UTC
+# Auction Alpha — 2026-12-30 23:38 UTC
 
-4089 lots evaluated · **0 actionable** · 5 need review · 0 watching
+277 lots evaluated · **0 actionable** · 215 need review · 0 watching
 
-1. **Fluke 9040 Meter** — REJECTED · score 26 · bid €30 → ceiling €0 · profit €-37 (-58%) · conf 30%
-   - Inferred from cheapest retail offer (EUR 472) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
-   - https://www.troostwijkauctions.com/en/l/fluke-9040-meter-A1-53365-916
-2. **Fluke 116 Kit (20636-I) HVAC Multimeter** — DISCOVERY · score 26 · bid €35 → ceiling €0 · profit €0 (0%) · conf 10%
+1. **Dell C4140 GPU AI Server – 2x Xeon Gold 6138, 4x NVIDIA Tesla V100 32GB SXM2 NVL** — DISCOVERY · score 22 · bid €2700 → ceiling €0 · profit €0 (0%) · conf 10%
    - No comparable market evidence; Only 0 comparable(s); minimum is 5
-   - https://www.troostwijkauctions.com/en/l/fluke-116-kit-%2820636-i%29-hvac-multimeter-A1-52852-26
-3. **Fluke 116 Kit (20636-I) HVAC Multimeter** — DISCOVERY · score 26 · bid €35 → ceiling €0 · profit €0 (0%) · conf 10%
+   - https://www.surplex.com/en/l/dell-c4140-gpu-ai-server-%E2%80%93-2x-xeon-gold-6138-4x-nvidia-tesla-v100-32gb-sxm2-nvlink-%28128gb-vram%29-256gb-ddr4-ecc-2-25tb-nvme-2x-2000w-psus-idrac9-enterprise-A7-52859-2
+2. **Hewlett Packard 8114A Pulse Generator** — DISCOVERY · score 21 · bid €70 → ceiling €0 · profit €0 (0%) · conf 10%
    - No comparable market evidence; Only 0 comparable(s); minimum is 5
-   - https://www.troostwijkauctions.com/en/l/fluke-116-kit-%2820636-i%29-hvac-multimeter-A1-52852-31
-4. **Fluke 116 Kit (20636-I) HVAC Multimeter** — DISCOVERY · score 26 · bid €35 → ceiling €0 · profit €0 (0%) · conf 10%
+   - https://www.surplex.com/en/l/hewlett-packard-8114a-pulse-generator-A1-52106-39
+3. **BRown Boveri BBC M2042 Multimeter** — DISCOVERY · score 21 · bid €10 → ceiling €0 · profit €0 (0%) · conf 10%
    - No comparable market evidence; Only 0 comparable(s); minimum is 5
-   - https://www.troostwijkauctions.com/en/l/fluke-116-kit-%2820636-i%29-hvac-multimeter-A1-52852-39
-5. **Dewalt DW743N-QS Saw Table Setup** — DISCOVERY · score 25 · bid €30 → ceiling €0 · profit €0 (0%) · conf 10%
+   - https://www.surplex.com/en/l/brown-boveri-bbc-m2042-multimeter-A1-52106-67
+4. **HP Z420 Intel Xeon Inside Desktop** — DISCOVERY · score 21 · bid €20 → ceiling €0 · profit €0 (0%) · conf 10%
    - No comparable market evidence; Only 0 comparable(s); minimum is 5
-   - https://www.troostwijkauctions.com/en/l/dewalt-dw743n-qs-saw-table-setup-A1-52856-28
-6. **Dewalt DW743N-QS Saw Table Setup** — DISCOVERY · score 25 · bid €20 → ceiling €0 · profit €0 (0%) · conf 10%
+   - https://www.surplex.com/en/l/hp-z420-intel-xeon-inside-desktop-A1-52106-79
+5. **2021 - Flora - TX-2000EP - Digital Textile Printing Machine** — DISCOVERY · score 20 · bid €1100 → ceiling €0 · profit €0 (0%) · conf 10%
    - No comparable market evidence; Only 0 comparable(s); minimum is 5
-   - https://www.troostwijkauctions.com/en/l/dewalt-dw743n-qs-saw-table-setup-A1-52856-30
-7. **Dewalt DW743N-QS Saw Table Setup** — DISCOVERY · score 25 · bid €15 → ceiling €0 · profit €0 (0%) · conf 10%
+   - https://www.surplex.com/en/l/2021-flora-tx-2000ep-digital-textile-printing-machine-A1-52106-1
+6. **2021 - Homer - HM1800B-TK24-A1 - Digital Textile Printing Machine including Drye** — DISCOVERY · score 20 · bid €1000 → ceiling €0 · profit €0 (0%) · conf 10%
    - No comparable market evidence; Only 0 comparable(s); minimum is 5
-   - https://www.troostwijkauctions.com/en/l/dewalt-dw743n-qs-saw-table-setup-A1-52856-31
-8. **Dewalt DW743N-QS Saw Table** — DISCOVERY · score 25 · bid €45 → ceiling €0 · profit €0 (0%) · conf 10%
+   - https://www.surplex.com/en/l/2021-homer-hm1800b-tk24-a1-digital-textile-printing-machine-including-dryer-A1-52106-2
+7. **2020 Orix FD1900 Textile Print Plotter with Dryer** — DISCOVERY · score 20 · bid €300 → ceiling €0 · profit €0 (0%) · conf 10%
    - No comparable market evidence; Only 0 comparable(s); minimum is 5
-   - https://www.troostwijkauctions.com/en/l/dewalt-dw743n-qs-saw-table-A1-52856-35
-9. **HP OMEN 30L – AMD Ryzen 9 5900X, MSI GeForce RTX 3070 8GB, 16GB DDR4, 512GB NVMe** — DISCOVERY · score 25 · bid €390 → ceiling €0 · profit €0 (0%) · conf 10%
+   - https://www.surplex.com/en/l/2020-orix-fd1900-textile-print-plotter-with-dryer-A1-52106-4
+8. **SMC HRS018-AF-20 Thermo Chiller** — DISCOVERY · score 20 · bid €100 → ceiling €0 · profit €0 (0%) · conf 10%
    - No comparable market evidence; Only 0 comparable(s); minimum is 5
-   - https://www.troostwijkauctions.com/en/l/hp-omen-30l-%E2%80%93-amd-ryzen-9-5900x-msi-geforce-rtx-3070-8gb-16gb-ddr4-512gb-nvme-ssd-%2B-1tb-hdd-liquid-cooled-A7-52859-4
-10. **Custom High-End Gaming & Workstation PC – Intel Core i9-10900K, ASUS ROG Strix R** — DISCOVERY · score 25 · bid €1550 → ceiling €0 · profit €0 (0%) · conf 10%
+   - https://www.surplex.com/en/l/smc-hrs018-af-20-thermo-chiller-A1-52106-7
+9. **SMC HRS018-AF-20 Thermo Chiller** — DISCOVERY · score 20 · bid €100 → ceiling €0 · profit €0 (0%) · conf 10%
    - No comparable market evidence; Only 0 comparable(s); minimum is 5
-   - https://www.troostwijkauctions.com/en/l/custom-high-end-gaming-workstation-pc-%E2%80%93-intel-core-i9-10900k-asus-rog-strix-rtx-3090-24gb-128gb-g-skill-trident-z-royal-msi-meg-z490-godlike-hyte-y70-touch-infinite-A7-52859-16
+   - https://www.surplex.com/en/l/smc-hrs018-af-20-thermo-chiller-A1-52106-8
+10. **SMC HRS018-AF-20 Thermo Chiller** — DISCOVERY · score 20 · bid €100 → ceiling €0 · profit €0 (0%) · conf 10%
+   - No comparable market evidence; Only 0 comparable(s); minimum is 5
+   - https://www.surplex.com/en/l/smc-hrs018-af-20-thermo-chiller-A1-52106-9
