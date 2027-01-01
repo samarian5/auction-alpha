@@ -1,34 +1,34 @@
-# Auction Alpha — 2027-01-01 06:57 UTC
+# Auction Alpha — 2027-01-01 12:08 UTC
 
-1433 lots evaluated · **0 actionable** · 0 need review · 0 watching
+41590 lots evaluated · **0 actionable** · 0 need review · 0 watching
 
-1. **FLUKE Ti9 thermal imaging camera** — REJECTED · score 29 · bid €410 → ceiling €0 · profit €-516 (-99%) · conf 30%
-   - Inferred from cheapest retail offer (EUR 92) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
-   - https://www.surplex.com/en/l/fluke-ti9-thermal-imaging-camera-A1-51476-215
-2. **Fluke 971 Temperature Humidity Meter** — REJECTED · score 26 · bid €10 → ceiling €0 · profit €-13 (-33%) · conf 30%
-   - Inferred from cheapest retail offer (EUR 472) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
+1. **Fluke DSP-100 Mobile Measuring Equipment & Test Equipment** — REJECTED · score 29 · bid €5 → ceiling €0 · profit €-32 (-92%) · conf 30%
+   - Inferred from cheapest retail offer (EUR 48) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
+   - https://www.troostwijkauctions.com/en/l/fluke-dsp-100-mobile-measuring-equipment-test-equipment-A1-55255-228
+2. **Fluke 175 Multimeter** — REJECTED · score 29 · bid €10 → ceiling €0 · profit €-37 (-93%) · conf 30%
+   - Inferred from cheapest retail offer (EUR 51) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
+   - https://www.troostwijkauctions.com/en/l/fluke-175-multimeter-A1-55549-116
+3. **Fluke Networks IntelliTone Pro 200 Toner / 200 Probe Meet Set** — REJECTED · score 29 · bid €110 → ceiling €0 · profit €-158 (-98%) · conf 30%
+   - Inferred from cheapest retail offer (EUR 48) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
+   - https://www.troostwijkauctions.com/en/l/fluke-networks-intellitone-pro-200-toner-200-probe-meet-set-A1-54913-19
+4. **Fluke 715 Volt/mA loop calibrator** — REJECTED · score 29 · bid €150 → ceiling €0 · profit €-208 (-100%) · conf 30%
+   - Inferred from cheapest retail offer (EUR 7) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
+   - https://www.troostwijkauctions.com/en/l/fluke-715-volt-ma-loop-calibrator-A1-51476-216
+5. **Fluke 114, 89 and 10 Multimeter** — REJECTED · score 29 · bid €15 → ceiling €0 · profit €-32 (-69%) · conf 28%
+   - Inferred from cheapest retail offer (EUR 254) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
+   - https://www.troostwijkauctions.com/en/l/fluke-114-89-and-10-multimeter-A1-55549-121
+6. **Makita DGA452Z 18V Li-ion Cordless Angle Grinder Body** — REJECTED · score 28 · bid €10 → ceiling €0 · profit €-35 (-86%) · conf 30%
+   - Inferred from cheapest retail offer (EUR 97) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
+   - https://www.troostwijkauctions.com/en/l/makita-dga452z-18v-li-ion-cordless-angle-grinder-body-A1-54472-164
+7. **Makita DGA452Z Cordless Grinder / Angle Grinder** — REJECTED · score 28 · bid €90 → ceiling €0 · profit €-131 (-96%) · conf 30%
+   - Inferred from cheapest retail offer (EUR 97) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
+   - https://www.troostwijkauctions.com/en/l/makita-dga452z-cordless-grinder-angle-grinder-A1-53715-103
+8. **Makita DMP180Z battery air pump 18V** — REJECTED · score 28 · bid €10 → ceiling €0 · profit €-36 (-88%) · conf 26%
+   - Inferred from cheapest retail offer (EUR 82) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
+   - https://www.troostwijkauctions.com/en/l/makita-dmp180z-battery-air-pump-18v-A1-54472-127
+9. **Makita DMP180Z Battery-powered Compressor** — REJECTED · score 28 · bid €60 → ceiling €0 · profit €-96 (-95%) · conf 26%
+   - Inferred from cheapest retail offer (EUR 82) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
+   - https://www.troostwijkauctions.com/en/l/makita-dmp180z-battery-powered-compressor-A1-53715-99
+10. **Fluke 971 Temperature Humidity Meter** — REJECTED · score 26 · bid €10 → ceiling €0 · profit €-40 (-99%) · conf 30%
+   - Inferred from cheapest retail offer (EUR 7) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
    - https://www.troostwijkauctions.com/en/l/fluke-971-temperature-humidity-meter-A1-40524-6409
-3. **Fluke 971 Temperature Humidity Meter** — REJECTED · score 26 · bid €10 → ceiling €0 · profit €-13 (-33%) · conf 30%
-   - Inferred from cheapest retail offer (EUR 472) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale
-   - https://www.troostwijkauctions.com/en/l/fluke-971-temperature-humidity-meter-A1-40524-6408
-4. **Fluke 715 Volt/mA loop calibrator** — DISCOVERY · score 26 · bid €150 → ceiling €0 · profit €0 (0%) · conf 10%
-   - No comparable market evidence; Only 0 comparable(s); minimum is 5
-   - https://www.surplex.com/en/l/fluke-715-volt-ma-loop-calibrator-A1-51476-216
-5. **Trimble HV302-4 Rotary Laser** — DISCOVERY · score 25 · bid €35 → ceiling €0 · profit €0 (0%) · conf 10%
-   - No comparable market evidence; Only 0 comparable(s); minimum is 5
-   - https://www.troostwijkauctions.com/en/l/trimble-hv302-4-rotary-laser-A1-55343-1862
-6. **Leica NA720 leveler** — DISCOVERY · score 25 · bid €50 → ceiling €0 · profit €0 (0%) · conf 10%
-   - No comparable market evidence; Only 0 comparable(s); minimum is 5
-   - https://www.troostwijkauctions.com/en/l/leica-na720-leveler-A1-55343-1947
-7. **Bosch GRL 400H + BT 170HD Rotary Laser with Tripod** — DISCOVERY · score 25 · bid €45 → ceiling €0 · profit €0 (0%) · conf 10%
-   - No comparable market evidence; Only 0 comparable(s); minimum is 5
-   - https://www.troostwijkauctions.com/en/l/bosch-grl-400h-%2B-bt-170hd-rotary-laser-with-tripod-A1-55343-1863
-8. **Milwaukee M18 FPP6H3 Tool Set** — DISCOVERY · score 25 · bid €825 → ceiling €0 · profit €0 (0%) · conf 10%
-   - No comparable market evidence; Only 0 comparable(s); minimum is 5
-   - https://www.troostwijkauctions.com/en/l/milwaukee-m18-fpp6h3-tool-set-A1-53490-7
-9. **Dewalt - DE7024-XJ - Chassis for saw machine** — DISCOVERY · score 25 · bid €30 → ceiling €0 · profit €0 (0%) · conf 10%
-   - No comparable market evidence; Only 0 comparable(s); minimum is 5
-   - https://www.troostwijkauctions.com/en/l/dewalt-de7024-xj-chassis-for-saw-machine-A1-53664-271
-10. **Sony WW541200 camera** — DISCOVERY · score 25 · bid €400 → ceiling €0 · profit €0 (0%) · conf 10%
-   - No comparable market evidence; Only 0 comparable(s); minimum is 5
-   - https://www.troostwijkauctions.com/en/l/sony-ww541200-camera-A1-54240-44

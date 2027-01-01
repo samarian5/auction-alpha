@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2027-01-01T06:57:50+00:00",
+  "generated_at": "2027-01-01T12:08:43+00:00",
   "model_version": "0.1.0",
   "currency": "EUR",
   "horizon_days": 90,
@@ -11,128 +11,126 @@
   "evidence_policy": "ACTIONABLE requires confirmed sale or verified buyer quote"
  },
  "stats": {
-  "lots": 1433,
+  "lots": 41590,
   "shown": 400,
   "actionable": 0,
   "review": 0,
   "watching": 0,
   "valued": 0,
-  "discovery": 397,
-  "rejected": 3,
+  "discovery": 385,
+  "rejected": 15,
   "capital_at_ceilings": 0,
   "expected_profit": 0,
   "median_confidence": 0.1,
   "status_counts": {
-   "REJECTED": 3,
-   "DISCOVERY": 397
+   "REJECTED": 15,
+   "DISCOVERY": 385
   },
   "sources": {
-   "surplex": 129,
-   "troostwijk": 237,
-   "vavato": 34
+   "troostwijk": 400
   },
-  "auctions": 108
+  "auctions": 355
  },
  "top": [
   {
-   "id": "surplex:A1-51476-215:resale",
-   "title": "FLUKE Ti9 thermal imaging camera",
+   "id": "troostwijk:A1-55255-228:resale",
+   "title": "Fluke DSP-100 Mobile Measuring Equipment & Test Equipment",
    "max_bid": 0.0,
-   "profit": -516.0,
-   "roi": -0.9899,
+   "profit": -31.56,
+   "roi": -0.9207,
    "score": 29.0,
    "status": "REJECTED",
-   "closing_at": "2027-01-18T10:10:00+00:00"
+   "closing_at": "2027-01-14T15:57:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-55549-116:resale",
+   "title": "Fluke 175 Multimeter",
+   "max_bid": 0.0,
+   "profit": -37.4,
+   "roi": -0.9283,
+   "score": 29.0,
+   "status": "REJECTED",
+   "closing_at": "2027-01-14T10:13:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-54913-19:resale",
+   "title": "Fluke Networks IntelliTone Pro 200 Toner / 200 Probe Meet Set",
+   "max_bid": 0.0,
+   "profit": -157.82,
+   "roi": -0.9831,
+   "score": 29.0,
+   "status": "REJECTED",
+   "closing_at": "2027-01-21T11:44:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-51476-216:resale",
+   "title": "Fluke 715 Volt/mA loop calibrator",
+   "max_bid": 0.0,
+   "profit": -208.23,
+   "roi": -0.9981,
+   "score": 29.0,
+   "status": "REJECTED",
+   "closing_at": "2027-01-18T11:25:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-55549-121:resale",
+   "title": "Fluke 114, 89 and 10 Multimeter",
+   "max_bid": 0.0,
+   "profit": -31.86,
+   "roi": -0.688,
+   "score": 28.8,
+   "status": "REJECTED",
+   "closing_at": "2027-01-14T09:03:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-54472-164:resale",
+   "title": "Makita DGA452Z 18V Li-ion Cordless Angle Grinder Body",
+   "max_bid": 0.0,
+   "profit": -34.76,
+   "roi": -0.8627,
+   "score": 28.4,
+   "status": "REJECTED",
+   "closing_at": "2027-01-09T19:09:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-53715-103:resale",
+   "title": "Makita DGA452Z Cordless Grinder / Angle Grinder",
+   "max_bid": 0.0,
+   "profit": -130.96,
+   "roi": -0.9595,
+   "score": 28.4,
+   "status": "REJECTED",
+   "closing_at": "2027-01-09T19:16:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-54472-127:resale",
+   "title": "Makita DMP180Z battery air pump 18V",
+   "max_bid": 0.0,
+   "profit": -35.62,
+   "roi": -0.8841,
+   "score": 27.8,
+   "status": "REJECTED",
+   "closing_at": "2027-01-09T19:57:00+00:00"
+  },
+  {
+   "id": "troostwijk:A1-53715-99:resale",
+   "title": "Makita DMP180Z Battery-powered Compressor",
+   "max_bid": 0.0,
+   "profit": -95.75,
+   "roi": -0.9535,
+   "score": 27.8,
+   "status": "REJECTED",
+   "closing_at": "2027-01-09T18:48:00+00:00"
   },
   {
    "id": "troostwijk:A1-40524-6409:resale",
    "title": "Fluke 971 Temperature Humidity Meter",
    "max_bid": 0.0,
-   "profit": -13.36,
-   "roi": -0.3316,
+   "profit": -39.89,
+   "roi": -0.9901,
    "score": 26.2,
    "status": "REJECTED",
    "closing_at": "2027-01-08T14:17:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-40524-6408:resale",
-   "title": "Fluke 971 Temperature Humidity Meter",
-   "max_bid": 0.0,
-   "profit": -13.36,
-   "roi": -0.3316,
-   "score": 26.2,
-   "status": "REJECTED",
-   "closing_at": "2027-01-08T14:20:00+00:00"
-  },
-  {
-   "id": "surplex:A1-51476-216:resale",
-   "title": "Fluke 715 Volt/mA loop calibrator",
-   "max_bid": 0.0,
-   "profit": 0.0,
-   "roi": 0.0,
-   "score": 26.0,
-   "status": "DISCOVERY",
-   "closing_at": "2027-01-18T11:25:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-55343-1862:resale",
-   "title": "Trimble HV302-4 Rotary Laser",
-   "max_bid": 0.0,
-   "profit": 0.0,
-   "roi": 0.0,
-   "score": 25.4,
-   "status": "DISCOVERY",
-   "closing_at": "2027-01-05T15:17:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-55343-1947:resale",
-   "title": "Leica NA720 leveler",
-   "max_bid": 0.0,
-   "profit": 0.0,
-   "roi": 0.0,
-   "score": 25.4,
-   "status": "DISCOVERY",
-   "closing_at": "2027-01-05T15:55:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-55343-1863:resale",
-   "title": "Bosch GRL 400H + BT 170HD Rotary Laser with Tripod",
-   "max_bid": 0.0,
-   "profit": 0.0,
-   "roi": 0.0,
-   "score": 25.4,
-   "status": "DISCOVERY",
-   "closing_at": "2027-01-05T16:36:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-53490-7:resale",
-   "title": "Milwaukee M18 FPP6H3 Tool Set",
-   "max_bid": 0.0,
-   "profit": 0.0,
-   "roi": 0.0,
-   "score": 25.4,
-   "status": "DISCOVERY",
-   "closing_at": "2027-01-03T18:40:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-53664-271:resale",
-   "title": "Dewalt - DE7024-XJ - Chassis for saw machine",
-   "max_bid": 0.0,
-   "profit": 0.0,
-   "roi": 0.0,
-   "score": 25.4,
-   "status": "DISCOVERY",
-   "closing_at": "2027-01-04T09:07:00+00:00"
-  },
-  {
-   "id": "troostwijk:A1-54240-44:resale",
-   "title": "Sony WW541200 camera",
-   "max_bid": 0.0,
-   "profit": 0.0,
-   "roi": 0.0,
-   "score": 25.4,
-   "status": "DISCOVERY",
-   "closing_at": "2027-01-11T09:07:00+00:00"
   }
  ]
 }
