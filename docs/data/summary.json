@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-30T23:38:52+00:00",
+  "generated_at": "2027-01-01T06:57:50+00:00",
   "model_version": "0.1.0",
   "currency": "EUR",
   "horizon_days": 90,
@@ -11,127 +11,128 @@
   "evidence_policy": "ACTIONABLE requires confirmed sale or verified buyer quote"
  },
  "stats": {
-  "lots": 277,
-  "shown": 277,
+  "lots": 1433,
+  "shown": 400,
   "actionable": 0,
-  "review": 215,
+  "review": 0,
   "watching": 0,
   "valued": 0,
-  "discovery": 62,
-  "rejected": 0,
+  "discovery": 397,
+  "rejected": 3,
   "capital_at_ceilings": 0,
   "expected_profit": 0,
   "median_confidence": 0.1,
   "status_counts": {
-   "DISCOVERY": 62,
-   "NEEDS_REVIEW": 215
+   "REJECTED": 3,
+   "DISCOVERY": 397
   },
   "sources": {
-   "surplex": 191,
-   "troostwijk": 86
+   "surplex": 129,
+   "troostwijk": 237,
+   "vavato": 34
   },
-  "auctions": 9
+  "auctions": 108
  },
  "top": [
   {
-   "id": "surplex:A7-52859-2:resale",
-   "title": "Dell C4140 GPU AI Server – 2x Xeon Gold 6138, 4x NVIDIA Tesla V100 32GB SXM2 NVLink (128GB VRAM), 256GB DDR4 ECC, 2.25TB NVMe, 2x 2000W PSUs, iDRAC9 Enterprise",
+   "id": "surplex:A1-51476-215:resale",
+   "title": "FLUKE Ti9 thermal imaging camera",
    "max_bid": 0.0,
-   "profit": 0.0,
-   "roi": 0.0,
-   "score": 21.7,
-   "status": "DISCOVERY",
-   "closing_at": "2027-01-08T11:02:00+00:00"
+   "profit": -516.0,
+   "roi": -0.9899,
+   "score": 29.0,
+   "status": "REJECTED",
+   "closing_at": "2027-01-18T10:10:00+00:00"
   },
   {
-   "id": "surplex:A1-52106-39:resale",
-   "title": "Hewlett Packard 8114A Pulse Generator",
+   "id": "troostwijk:A1-40524-6409:resale",
+   "title": "Fluke 971 Temperature Humidity Meter",
    "max_bid": 0.0,
-   "profit": 0.0,
-   "roi": 0.0,
-   "score": 20.8,
-   "status": "DISCOVERY",
-   "closing_at": "2027-01-05T09:37:00+00:00"
+   "profit": -13.36,
+   "roi": -0.3316,
+   "score": 26.2,
+   "status": "REJECTED",
+   "closing_at": "2027-01-08T14:17:00+00:00"
   },
   {
-   "id": "surplex:A1-52106-67:resale",
-   "title": "BRown Boveri BBC M2042 Multimeter",
+   "id": "troostwijk:A1-40524-6408:resale",
+   "title": "Fluke 971 Temperature Humidity Meter",
    "max_bid": 0.0,
-   "profit": 0.0,
-   "roi": 0.0,
-   "score": 20.8,
-   "status": "DISCOVERY",
-   "closing_at": "2027-01-05T10:07:00+00:00"
+   "profit": -13.36,
+   "roi": -0.3316,
+   "score": 26.2,
+   "status": "REJECTED",
+   "closing_at": "2027-01-08T14:20:00+00:00"
   },
   {
-   "id": "surplex:A1-52106-79:resale",
-   "title": "HP Z420 Intel Xeon Inside Desktop",
+   "id": "surplex:A1-51476-216:resale",
+   "title": "Fluke 715 Volt/mA loop calibrator",
    "max_bid": 0.0,
    "profit": 0.0,
    "roi": 0.0,
-   "score": 20.8,
+   "score": 26.0,
    "status": "DISCOVERY",
-   "closing_at": "2027-01-05T09:58:00+00:00"
+   "closing_at": "2027-01-18T11:25:00+00:00"
   },
   {
-   "id": "surplex:A1-52106-1:resale",
-   "title": "2021 - Flora - TX-2000EP - Digital Textile Printing Machine",
+   "id": "troostwijk:A1-55343-1862:resale",
+   "title": "Trimble HV302-4 Rotary Laser",
    "max_bid": 0.0,
    "profit": 0.0,
    "roi": 0.0,
-   "score": 20.1,
+   "score": 25.4,
    "status": "DISCOVERY",
-   "closing_at": "2027-01-05T10:07:00+00:00"
+   "closing_at": "2027-01-05T15:17:00+00:00"
   },
   {
-   "id": "surplex:A1-52106-2:resale",
-   "title": "2021 - Homer - HM1800B-TK24-A1 - Digital Textile Printing Machine including Dryer",
+   "id": "troostwijk:A1-55343-1947:resale",
+   "title": "Leica NA720 leveler",
    "max_bid": 0.0,
    "profit": 0.0,
    "roi": 0.0,
-   "score": 20.1,
+   "score": 25.4,
    "status": "DISCOVERY",
-   "closing_at": "2027-01-05T11:01:00+00:00"
+   "closing_at": "2027-01-05T15:55:00+00:00"
   },
   {
-   "id": "surplex:A1-52106-4:resale",
-   "title": "2020 Orix FD1900 Textile Print Plotter with Dryer",
+   "id": "troostwijk:A1-55343-1863:resale",
+   "title": "Bosch GRL 400H + BT 170HD Rotary Laser with Tripod",
    "max_bid": 0.0,
    "profit": 0.0,
    "roi": 0.0,
-   "score": 20.1,
+   "score": 25.4,
    "status": "DISCOVERY",
-   "closing_at": "2027-01-05T09:25:00+00:00"
+   "closing_at": "2027-01-05T16:36:00+00:00"
   },
   {
-   "id": "surplex:A1-52106-7:resale",
-   "title": "SMC HRS018-AF-20 Thermo Chiller",
+   "id": "troostwijk:A1-53490-7:resale",
+   "title": "Milwaukee M18 FPP6H3 Tool Set",
    "max_bid": 0.0,
    "profit": 0.0,
    "roi": 0.0,
-   "score": 20.1,
+   "score": 25.4,
    "status": "DISCOVERY",
-   "closing_at": "2027-01-05T09:25:00+00:00"
+   "closing_at": "2027-01-03T18:40:00+00:00"
   },
   {
-   "id": "surplex:A1-52106-8:resale",
-   "title": "SMC HRS018-AF-20 Thermo Chiller",
+   "id": "troostwijk:A1-53664-271:resale",
+   "title": "Dewalt - DE7024-XJ - Chassis for saw machine",
    "max_bid": 0.0,
    "profit": 0.0,
    "roi": 0.0,
-   "score": 20.1,
+   "score": 25.4,
    "status": "DISCOVERY",
-   "closing_at": "2027-01-05T09:52:00+00:00"
+   "closing_at": "2027-01-04T09:07:00+00:00"
   },
   {
-   "id": "surplex:A1-52106-9:resale",
-   "title": "SMC HRS018-AF-20 Thermo Chiller",
+   "id": "troostwijk:A1-54240-44:resale",
+   "title": "Sony WW541200 camera",
    "max_bid": 0.0,
    "profit": 0.0,
    "roi": 0.0,
-   "score": 20.1,
+   "score": 25.4,
    "status": "DISCOVERY",
-   "closing_at": "2027-01-05T09:40:00+00:00"
+   "closing_at": "2027-01-11T09:07:00+00:00"
   }
  ]
 }
