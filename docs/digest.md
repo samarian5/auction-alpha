@@ -1,6 +1,6 @@
-# Auction Alpha — 2027-01-02 06:14 UTC
+# Auction Alpha — 2027-01-02 11:21 UTC
 
-41590 lots evaluated · **0 actionable** · 0 need review · 0 watching
+41313 lots evaluated · **0 actionable** · 0 need review · 0 watching
 
 1. **Fluke DSP-100 Mobile Measuring Equipment & Test Equipment** — REJECTED · score 29 · bid €5 → ceiling €0 · profit €-32 (-92%) · conf 30%
    - Inferred from cheapest retail offer (EUR 48) at 50% of new price for condition 'unknown'; no transaction evidence; Salvage value estimated at 12% of normal resale

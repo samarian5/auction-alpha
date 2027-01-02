@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2027-01-02T06:14:33+00:00",
+  "generated_at": "2027-01-02T11:21:04+00:00",
   "model_version": "0.1.0",
   "currency": "EUR",
   "horizon_days": 90,
@@ -11,7 +11,7 @@
   "evidence_policy": "ACTIONABLE requires confirmed sale or verified buyer quote"
  },
  "stats": {
-  "lots": 41590,
+  "lots": 41313,
   "shown": 400,
   "actionable": 0,
   "review": 0,
@@ -29,7 +29,7 @@
   "sources": {
    "troostwijk": 400
   },
-  "auctions": 355
+  "auctions": 354
  },
  "top": [
   {
